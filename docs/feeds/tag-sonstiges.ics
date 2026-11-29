@@ -5,13 +5,13 @@ BEGIN:VEVENT
 SUMMARY:Quartiers Brunch
 DTSTART:20261129T100000Z
 DTEND:20261129T120000Z
-DTSTAMP:20261128T141326Z
+DTSTAMP:20261129T141655Z
 UID:665a7cad37dd@event-collector
 DESCRIPTION:Monatlicher Quartiersbrunch mit Beratung für Kreative & Proje
- kte in Wehringhausen! Wir wollen mehr Gemeinschaft in Wehringhausen\, desw
- egen laden wir einmal monatlich zum Quatsch und Brunch ins WirrWarr ein.\n
- https://www.wirrwarr-wehringhausen.de/events/quartiersfruestuec-juli-kreat
- ive-projekte-d6npk-mt6ms-sc4ab-y65h9-hay5l-y3d9s-nedr2-yn8mz-swcn5
+ kte in Wehringhausen! Leckere Happen vom Café Gegenüber\, Austausch mit 
+ Menschen und Kreativ- und Kulturorganisationen.\nhttps://www.wirrwarr-wehr
+ inghausen.de/events/quartiersfruestuec-juli-kreative-projekte-d6npk-mt6ms-
+ sc4ab-y65h9-hay5l-y3d9s-nedr2-yn8mz-swcn5
 LOCATION:WirrWarr\, Hagen
 URL:https://www.wirrwarr-wehringhausen.de/events/quartiersfruestuec-juli-k
  reative-projekte-d6npk-mt6ms-sc4ab-y65h9-hay5l-y3d9s-nedr2-yn8mz-swcn5
@@ -20,7 +20,7 @@ BEGIN:VEVENT
 SUMMARY:Reset Pelmke
 DTSTART:20261206T170000Z
 DTEND:20261206T190000Z
-DTSTAMP:20261128T141326Z
+DTSTAMP:20261129T141655Z
 UID:8dcc1ce84db1@event-collector
 DESCRIPTION:https://www.pelmke.de/veranstaltungen/reset-pelmke-22/
 LOCATION:Pelmke\, Hagen
@@ -30,7 +30,7 @@ BEGIN:VEVENT
 SUMMARY:Erwin-Kostedde-Kickerturnier 2026
 DTSTART:20261218T183000Z
 DTEND:20261218T203000Z
-DTSTAMP:20261128T141326Z
+DTSTAMP:20261129T141655Z
 UID:cc52c6857db4@event-collector
 DESCRIPTION:https://www.pelmke.de/veranstaltungen/kickerturnier-2026/
 LOCATION:Pelmke\, Hagen
@@ -40,7 +40,7 @@ BEGIN:VEVENT
 SUMMARY:Mit »Pelmke kulinarisch« um die Welt – Ägypten
 DTSTART:20261220T170000Z
 DTEND:20261220T190000Z
-DTSTAMP:20261128T141326Z
+DTSTAMP:20261129T141655Z
 UID:a80fe59c05b6@event-collector
 DESCRIPTION:https://www.pelmke.de/veranstaltungen/mit-pelmke-kulinarisch-u
  m-die-welt-aegypten/
@@ -52,7 +52,7 @@ BEGIN:VEVENT
 SUMMARY:F(L)OCHMARKT
 DTSTART:20270110T110000Z
 DTEND:20270110T130000Z
-DTSTAMP:20261128T141326Z
+DTSTAMP:20261129T141655Z
 UID:3d44dd904528@event-collector
 DESCRIPTION:Markt\nhttps://loch-wuppertal.de/programm/kalender/f-l-ochmark
  t-3214
@@ -63,7 +63,7 @@ BEGIN:VEVENT
 SUMMARY:Nightflow Markt – Nachttrödel
 DTSTART:20270306T170000Z
 DTEND:20270306T190000Z
-DTSTAMP:20261128T141326Z
+DTSTAMP:20261129T141655Z
 UID:f6269084ad8b@event-collector
 DESCRIPTION:https://www.pelmke.de/veranstaltungen/nightflow-markt-nachttro
  edel-5/
