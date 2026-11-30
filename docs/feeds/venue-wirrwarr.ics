@@ -2,43 +2,15 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//event-collector//DE
 BEGIN:VEVENT
-SUMMARY:Quartiers Brunch
-DTSTART:20261129T100000Z
-DTEND:20261129T120000Z
-DTSTAMP:20261129T141655Z
-UID:665a7cad37dd@event-collector
-DESCRIPTION:Monatlicher Quartiersbrunch mit Beratung für Kreative & Proje
- kte in Wehringhausen! Leckere Happen vom Café Gegenüber\, Austausch mit 
- Menschen und Kreativ- und Kulturorganisationen.\nhttps://www.wirrwarr-wehr
- inghausen.de/events/quartiersfruestuec-juli-kreative-projekte-d6npk-mt6ms-
- sc4ab-y65h9-hay5l-y3d9s-nedr2-yn8mz-swcn5
-LOCATION:WirrWarr\, Hagen
-URL:https://www.wirrwarr-wehringhausen.de/events/quartiersfruestuec-juli-k
- reative-projekte-d6npk-mt6ms-sc4ab-y65h9-hay5l-y3d9s-nedr2-yn8mz-swcn5
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:KUNSTLEBEN Filmsalon
-DTSTART:20261129T140000Z
-DTEND:20261129T160000Z
-DTSTAMP:20261129T141655Z
-UID:29ccd8d0dd02@event-collector
-DESCRIPTION:Filme über Kunst und Gespräche über das Leben! Im Kino Baby
- lon\, in Kooperation mit dem Fliegenden Salon. Salon-Gastgeberin Kimberly 
- Hardt lädt anschließend zum Gespräch ein.\nhttps://www.wirrwarr-wehring
- hausen.de/events/kunstleben-film-salon-hagen-nov26
-LOCATION:Kino Babylon\, Pelmkestraße 14
-URL:https://www.wirrwarr-wehringhausen.de/events/kunstleben-film-salon-hag
- en-nov26
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:abschied & Neuanfang
 DTSTART:20261211T180000Z
 DTEND:20261211T200000Z
-DTSTAMP:20261129T141655Z
+DTSTAMP:20261130T165624Z
 UID:7ac550485064@event-collector
-DESCRIPTION:In den letzten drei Jahren ist viel passiert. Rückblick auf d
- ie letzten drei Jahre im WirrWarr und Vorfreude auf neue Abenteuer.\nhttps
- ://www.wirrwarr-wehringhausen.de/events/jahresabschluss-sober-dancefloor
+DESCRIPTION:In den letzten drei Jahren ist viel passiert. Wir haben das Wi
+ rrWarr gemeinsam zu einem Ort gemacht\, an dem wir uns wohlfühlen\, uns a
+ usprobieren und unsere kreativen Visionen verwirklichen können.\nhttps://
+ www.wirrwarr-wehringhausen.de/events/jahresabschluss-sober-dancefloor
 LOCATION:WirrWarr\, Hagen
 URL:https://www.wirrwarr-wehringhausen.de/events/jahresabschluss-sober-dan
  cefloor
