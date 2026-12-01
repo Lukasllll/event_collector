@@ -5,7 +5,7 @@ BEGIN:VEVENT
 SUMMARY:EhrenKlub #31
 DTSTART:20261204T220000Z
 DTEND:20261205T000000Z
-DTSTAMP:20261130T165624Z
+DTSTAMP:20261201T235359Z
 UID:178246ca3808@event-collector
 DESCRIPTION:https://odonien.de/veranstaltungen/ehrenklub-31
 LOCATION:Odonien\, Köln
@@ -15,7 +15,7 @@ BEGIN:VEVENT
 SUMMARY:Odonien Records invites Berlin Sound Therapy
 DTSTART:20261205T220000Z
 DTEND:20261206T000000Z
-DTSTAMP:20261130T165624Z
+DTSTAMP:20261201T235359Z
 UID:78f7017ab8b2@event-collector
 DESCRIPTION:https://odonien.de/veranstaltungen/odonien-records-berlin-soun
  d-therapy
@@ -27,7 +27,7 @@ BEGIN:VEVENT
 SUMMARY:árbol
 DTSTART:20261211T220000Z
 DTEND:20261212T000000Z
-DTSTAMP:20261130T165624Z
+DTSTAMP:20261201T235359Z
 UID:80a106aef02b@event-collector
 DESCRIPTION:https://odonien.de/veranstaltungen/arbol-2
 LOCATION:Odonien\, Köln
@@ -37,18 +37,37 @@ BEGIN:VEVENT
 SUMMARY:Wyldhearts - Last Trance of the Year
 DTSTART:20261212T220000Z
 DTEND:20261213T000000Z
-DTSTAMP:20261130T165624Z
+DTSTAMP:20261201T235359Z
 UID:717761bd0a4c@event-collector
-DESCRIPTION:Last Trance of the Year\nhttps://odonien.de/veranstaltungen/wy
- ldhearts-last-trance
+DESCRIPTION:https://odonien.de/veranstaltungen/wyldhearts-last-trance
 LOCATION:Odonien\, Köln
 URL:https://odonien.de/veranstaltungen/wyldhearts-last-trance
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:NYE · Odonien Records & klangheimlich
+SUMMARY:TOWNSHIP REBELLION Invites
+DTSTART:20261219T220000Z
+DTEND:20261220T000000Z
+DTSTAMP:20261201T235359Z
+UID:dcb10e849764@event-collector
+DESCRIPTION:https://odonien.de/veranstaltungen/township-rebellion-invites
+LOCATION:Odonien\, Köln
+URL:https://odonien.de/veranstaltungen/township-rebellion-invites
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:EhrenKlub X-MAS #32
+DTSTART:20261226T220000Z
+DTEND:20261227T000000Z
+DTSTAMP:20261201T235359Z
+UID:acca70e34fac@event-collector
+DESCRIPTION:https://odonien.de/veranstaltungen/ehrenklub-32
+LOCATION:Odonien\, Köln
+URL:https://odonien.de/veranstaltungen/ehrenklub-32
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[entfällt?] NYE · Odonien Records & klangheimlich
 DTSTART:20261231T220000Z
 DTEND:20270101T000000Z
-DTSTAMP:20261130T165624Z
+DTSTAMP:20261201T235359Z
 UID:18325519dd23@event-collector
 DESCRIPTION:https://odonien.de/veranstaltungen/silvester-odonien-records-k
  langheimlich
