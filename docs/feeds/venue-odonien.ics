@@ -2,22 +2,10 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//event-collector//DE
 BEGIN:VEVENT
-SUMMARY:Odonien Records invites Berlin Sound Therapy
-DTSTART:20261205T220000Z
-DTEND:20261206T000000Z
-DTSTAMP:20261205T142222Z
-UID:78f7017ab8b2@event-collector
-DESCRIPTION:https://odonien.de/veranstaltungen/odonien-records-berlin-soun
- d-therapy
-LOCATION:Odonien\, Köln
-URL:https://odonien.de/veranstaltungen/odonien-records-berlin-sound-therap
- y
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:árbol
 DTSTART:20261211T220000Z
 DTEND:20261212T000000Z
-DTSTAMP:20261205T142222Z
+DTSTAMP:20261206T142625Z
 UID:80a106aef02b@event-collector
 DESCRIPTION:https://odonien.de/veranstaltungen/arbol-2
 LOCATION:Odonien\, Köln
@@ -27,9 +15,10 @@ BEGIN:VEVENT
 SUMMARY:Wyldhearts - Last Trance of the Year
 DTSTART:20261212T220000Z
 DTEND:20261213T000000Z
-DTSTAMP:20261205T142222Z
+DTSTAMP:20261206T142625Z
 UID:717761bd0a4c@event-collector
-DESCRIPTION:https://odonien.de/veranstaltungen/wyldhearts-last-trance
+DESCRIPTION:Last Trance of the Year\nhttps://odonien.de/veranstaltungen/wy
+ ldhearts-last-trance
 LOCATION:Odonien\, Köln
 URL:https://odonien.de/veranstaltungen/wyldhearts-last-trance
 END:VEVENT
@@ -37,7 +26,7 @@ BEGIN:VEVENT
 SUMMARY:TOWNSHIP REBELLION Invites
 DTSTART:20261219T220000Z
 DTEND:20261220T000000Z
-DTSTAMP:20261205T142222Z
+DTSTAMP:20261206T142625Z
 UID:dcb10e849764@event-collector
 DESCRIPTION:https://odonien.de/veranstaltungen/township-rebellion-invites
 LOCATION:Odonien\, Köln
@@ -47,17 +36,17 @@ BEGIN:VEVENT
 SUMMARY:EhrenKlub X-MAS #32
 DTSTART:20261226T220000Z
 DTEND:20261227T000000Z
-DTSTAMP:20261205T142222Z
+DTSTAMP:20261206T142625Z
 UID:acca70e34fac@event-collector
 DESCRIPTION:https://odonien.de/veranstaltungen/ehrenklub-32
 LOCATION:Odonien\, Köln
 URL:https://odonien.de/veranstaltungen/ehrenklub-32
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[entfällt?] NYE · Odonien Records & klangheimlich
+SUMMARY:NYE · Odonien Records & klangheimlich
 DTSTART:20261231T220000Z
 DTEND:20270101T000000Z
-DTSTAMP:20261205T142222Z
+DTSTAMP:20261206T142625Z
 UID:18325519dd23@event-collector
 DESCRIPTION:https://odonien.de/veranstaltungen/silvester-odonien-records-k
  langheimlich

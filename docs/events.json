@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T15:21:10+01:00",
+ "generated": "2026-12-06T15:25:12+01:00",
  "tags": [
   "konzert",
   "jam-session",
@@ -79,167 +79,6 @@
   }
  ],
  "events": [
-  {
-   "id": "e3b9f2fa7930",
-   "venue_id": "pelmke",
-   "title": "VERSCHOBEN | Dritte Wehringhauser Nachhaltigkeitskonferenz",
-   "date": "2026-11-21",
-   "time": "11:00",
-   "time_known": true,
-   "tags": [
-    "sonstiges"
-   ],
-   "genre": null,
-   "description": "VERSCHOBEN (Termin wurde verschoben)",
-   "url": "https://www.pelmke.de/veranstaltungen/dritte-wehringhauser-nachhaltigkeitskonferenz/",
-   "location_override": null,
-   "recurring": false,
-   "classified": true,
-   "first_seen": "2026-11-19T00:13:22+01:00",
-   "last_seen": "2026-11-20T00:05:27+01:00",
-   "gone": true
-  },
-  {
-   "id": "986afcac594a",
-   "venue_id": "rottstr5",
-   "title": "Bernd Begemann",
-   "date": "2026-11-21",
-   "time": "19:00",
-   "time_known": true,
-   "tags": [
-    "konzert"
-   ],
-   "genre": "Singer Songwriter | Indie Pop",
-   "description": "Singer Songwriter | Indie Pop",
-   "url": "https://rottstr5-theater.de/bernd-begemann.html",
-   "location_override": null,
-   "recurring": false,
-   "classified": true,
-   "first_seen": "2026-11-18T23:59:30+01:00",
-   "last_seen": "2026-11-21T14:28:13+01:00",
-   "gone": false
-  },
-  {
-   "id": "00342d67182c",
-   "venue_id": "theater-an-der-volme",
-   "title": "Ein Bett im Kornfeld",
-   "date": "2026-11-21",
-   "time": "19:30",
-   "time_known": true,
-   "tags": [
-    "theater"
-   ],
-   "genre": null,
-   "description": "",
-   "url": "https://theaterandervolme.de/event/ein-bett-im-kornfeld/",
-   "location_override": null,
-   "recurring": false,
-   "classified": true,
-   "first_seen": "2026-11-18T23:59:30+01:00",
-   "last_seen": "2026-11-21T14:28:13+01:00",
-   "gone": false
-  },
-  {
-   "id": "bd7a046e435b",
-   "venue_id": "domicil",
-   "title": "33. Jazztage: Jam Session feat. p.h.k. quartet",
-   "date": "2026-11-21",
-   "time": "20:00",
-   "time_known": true,
-   "tags": [
-    "jam-session",
-    "konzert"
-   ],
-   "genre": "Jazz",
-   "description": "33. Jazztage",
-   "url": "https://domicil-dortmund.de/programm-details/33-jazztage-jam-session-mit-dem-p-h-k-quartet.html",
-   "location_override": null,
-   "recurring": false,
-   "classified": true,
-   "first_seen": "2026-11-18T23:59:30+01:00",
-   "last_seen": "2026-11-21T14:28:13+01:00",
-   "gone": false
-  },
-  {
-   "id": "80eaa15c6132",
-   "venue_id": "werkhof",
-   "title": "Clashing Friends Festival Vol. III",
-   "date": "2026-11-21",
-   "time": "20:00",
-   "time_known": true,
-   "tags": [
-    "konzert"
-   ],
-   "genre": "Rock",
-   "description": "Clashing Minds spielen schon seit 2017 zusammen Musik und sind [...]",
-   "url": "https://werkhof-kulturzentrum.de/event/clashing-friends-festival-vol-iii/",
-   "location_override": null,
-   "recurring": false,
-   "classified": true,
-   "first_seen": "2026-11-19T02:01:43+01:00",
-   "last_seen": "2026-11-21T14:28:13+01:00",
-   "gone": false
-  },
-  {
-   "id": "01e5b11cac27",
-   "venue_id": "domicil",
-   "title": "Fallen Crooner (fällt aus)",
-   "date": "2026-11-21",
-   "time": "20:00",
-   "time_known": true,
-   "tags": [
-    "konzert"
-   ],
-   "genre": "Jazz",
-   "description": "33. Jazztage Dortmund: Fallen Crooner. Conversational Jazz. Hinweis: fällt krankheitsbedingt aus.",
-   "url": "https://domicil-dortmund.de/programm-details/fallen-crooner.html",
-   "location_override": null,
-   "recurring": false,
-   "first_seen": "2026-11-18T23:59:30+01:00",
-   "last_seen": "2026-11-19T00:13:22+01:00",
-   "gone": true
-  },
-  {
-   "id": "62c6f89171b8",
-   "venue_id": "pelmke",
-   "title": "Hagen Soul Night",
-   "date": "2026-11-21",
-   "time": "21:00",
-   "time_known": true,
-   "tags": [
-    "konzert",
-    "party"
-   ],
-   "genre": "Soul",
-   "description": "",
-   "url": "https://www.pelmke.de/veranstaltungen/hagen-soul-night/",
-   "location_override": null,
-   "recurring": false,
-   "classified": true,
-   "first_seen": "2026-11-19T00:13:22+01:00",
-   "last_seen": "2026-11-21T14:28:13+01:00",
-   "gone": false
-  },
-  {
-   "id": "a8871d54b4ab",
-   "venue_id": "odonien",
-   "title": "Lichtblick Winter Rave",
-   "date": "2026-11-21",
-   "time": "23:00",
-   "time_known": true,
-   "tags": [
-    "party"
-   ],
-   "genre": "Winter Rave",
-   "description": "",
-   "url": "https://odonien.de/veranstaltungen/lichtblick-winterrave",
-   "location_override": null,
-   "recurring": false,
-   "classified": true,
-   "first_seen": "2026-11-19T23:08:52+01:00",
-   "last_seen": "2026-11-21T14:28:13+01:00",
-   "gone": false
-  },
   {
    "id": "cac8ba2245e6",
    "venue_id": "theater-an-der-volme",
@@ -1614,7 +1453,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T02:01:43+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -1634,7 +1473,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T00:25:38+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -1654,7 +1493,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T00:13:22+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -1675,7 +1514,7 @@
    "classified": true,
    "first_seen": "2026-11-22T14:20:49+01:00",
    "last_seen": "2026-12-05T15:21:10+01:00",
-   "gone": false
+   "gone": true
   },
   {
    "id": "0513f6a19df0",
@@ -1695,7 +1534,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -1730,13 +1569,13 @@
     "workshop"
    ],
    "genre": null,
-   "description": "Vortrag von und mit attac Hagen",
+   "description": "eine andere Kommunalpolitik ist möglich | Vortrag von und mit attac Hagen",
    "url": "https://www.pelmke.de/veranstaltungen/graz-2026-eine-andere-kommunalpolitik-ist-moeglich-vortrag-von-und-mit-attac-hagen/",
    "location_override": null,
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T00:13:22+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -1770,14 +1609,14 @@
    "tags": [
     "konzert"
    ],
-   "genre": "Jazz Club",
+   "genre": "Jazz",
    "description": "Musik",
    "url": "https://loch-wuppertal.de/programm/kalender/moving-krippenspielers-2888",
    "location_override": null,
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T23:31:50+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -1798,7 +1637,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-23T16:58:05+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -1819,7 +1658,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T00:25:38+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -1840,7 +1679,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -1861,7 +1700,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T23:31:50+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -1881,7 +1720,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -1901,7 +1740,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T02:01:43+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -1921,7 +1760,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T00:25:38+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -1941,7 +1780,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-24T16:53:00+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -1961,7 +1800,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T23:31:50+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -1981,7 +1820,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T02:01:43+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -2002,7 +1841,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -2015,14 +1854,14 @@
    "tags": [
     "party"
    ],
-   "genre": null,
-   "description": "Bar",
+   "genre": "Bar",
+   "description": "OFFEN:BAR",
    "url": "https://loch-wuppertal.de/programm/kalender/combo-collage-3235",
    "location_override": null,
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T23:31:50+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -2043,7 +1882,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-22T14:20:49+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -2063,7 +1902,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T02:01:43+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -2083,7 +1922,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T00:25:38+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -2103,7 +1942,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -2123,7 +1962,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-24T16:53:00+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -2143,7 +1982,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T23:31:50+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -2178,13 +2017,13 @@
     "party"
    ],
    "genre": "Rock | Electronic",
-   "description": "Rock | Electronic",
+   "description": "Konzert, Rock | Electronic",
    "url": "https://rottstr5-theater.de/waveland.html",
    "location_override": null,
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T00:25:38+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -2198,14 +2037,14 @@
     "konzert",
     "party"
    ],
-   "genre": null,
-   "description": "a joYful nOise. Barabend, Musik, Bar",
+   "genre": "Bar",
+   "description": "OFFEN:BAR; Barabend, Musik, Bar",
    "url": "https://loch-wuppertal.de/programm/kalender/charles-petersohn-david-geer-a-joyful-noise-3161",
    "location_override": null,
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T23:31:50+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -2225,7 +2064,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -2239,13 +2078,13 @@
     "party"
    ],
    "genre": "Trance",
-   "description": "",
+   "description": "Last Trance of the Year",
    "url": "https://odonien.de/veranstaltungen/wyldhearts-last-trance",
    "location_override": null,
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-23T16:58:05+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -2266,7 +2105,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -2286,7 +2125,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T00:25:38+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -2306,7 +2145,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T00:25:38+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -2327,7 +2166,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -2347,7 +2186,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -2368,7 +2207,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T23:31:50+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -2389,7 +2228,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-24T16:53:00+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -2403,14 +2242,14 @@
     "konzert",
     "party"
    ],
-   "genre": "Jazz Club",
+   "genre": "Jazz",
    "description": "Musik",
    "url": "https://loch-wuppertal.de/programm/kalender/mickeys-monkey-party-2889",
    "location_override": null,
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T23:31:50+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -2430,7 +2269,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T02:01:43+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -2451,7 +2290,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T23:31:50+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -2465,13 +2304,13 @@
     "party"
    ],
    "genre": "Quiz",
-   "description": "",
+   "description": "Demokratie am Tresen",
    "url": "https://www.pelmke.de/veranstaltungen/kneipenquiz-demokratie-am-tresen-4/",
    "location_override": null,
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -2486,12 +2325,12 @@
    ],
    "genre": "Avantgarde, Improvisation, Urban",
    "description": "",
-   "url": "https://domicil-dortmund.de/index.php/programm-details/the-dorf-11960.html",
+   "url": "https://domicil-dortmund.de/programm-details/the-dorf-11960.html",
    "location_override": null,
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -2512,7 +2351,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T23:31:50+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -2532,7 +2371,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T00:25:38+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -2552,7 +2391,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -2572,7 +2411,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T00:25:38+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -2592,7 +2431,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T02:01:43+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -2612,7 +2451,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -2626,14 +2465,14 @@
     "konzert",
     "party"
    ],
-   "genre": null,
-   "description": "Barabend, Musik, Bar",
+   "genre": "Bar",
+   "description": "OFFEN:BAR; Barabend, Musik, Bar",
    "url": "https://loch-wuppertal.de/programm/kalender/mauzmon-unbreakable-daani-3186",
    "location_override": null,
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T23:31:50+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -2653,7 +2492,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T00:25:38+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -2674,7 +2513,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -2685,6 +2524,7 @@
    "time": "20:00",
    "time_known": true,
    "tags": [
+    "konzert",
     "party"
    ],
    "genre": "Klubkultur",
@@ -2694,7 +2534,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T23:31:50+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -2714,7 +2554,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -2734,7 +2574,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T02:01:43+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -2754,7 +2594,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-12-02T00:52:41+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -2774,7 +2614,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T00:25:38+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -2794,7 +2634,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -2815,7 +2655,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -2836,7 +2676,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T23:31:50+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -2856,7 +2696,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -2876,7 +2716,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T02:01:43+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -2896,7 +2736,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-12-02T00:52:41+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -2916,7 +2756,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -2929,14 +2769,14 @@
    "tags": [
     "konzert"
    ],
-   "genre": "Jazz Club",
+   "genre": "Jazz",
    "description": "Musik",
    "url": "https://loch-wuppertal.de/programm/kalender/mitchmaikwolf-gang-feat-werner-dickel-3140",
    "location_override": null,
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T23:31:50+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -2951,13 +2791,13 @@
     "lesung"
    ],
    "genre": null,
-   "description": "",
+   "description": "musikalische Lesung mit Damian Copp & Sven Söhnchen",
    "url": "https://www.pelmke.de/veranstaltungen/drecksack-musikalische-lesung-mit-damian-copp-sven-soehnchen/",
    "location_override": null,
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-20T15:05:54+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -2977,7 +2817,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T23:59:29+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -2997,7 +2837,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T00:25:38+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -3017,7 +2857,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -3038,7 +2878,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-21T14:28:13+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -3058,8 +2898,8 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-29T15:15:29+01:00",
-   "last_seen": "2026-11-30T17:55:01+01:00",
-   "gone": true
+   "last_seen": "2026-12-06T15:25:12+01:00",
+   "gone": false
   },
   {
    "id": "870fe70b6c35",
@@ -3078,7 +2918,7 @@
    "recurring": true,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -3098,7 +2938,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-20T15:05:54+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -3119,7 +2959,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -3139,7 +2979,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T02:01:43+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -3159,7 +2999,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -3170,16 +3010,17 @@
    "time": "20:00",
    "time_known": true,
    "tags": [
-    "konzert"
+    "konzert",
+    "party"
    ],
-   "genre": null,
-   "description": "Barabend, Musik, Bar",
+   "genre": "Bar",
+   "description": "OFFEN:BAR; Barabend, Musik, Bar",
    "url": "https://loch-wuppertal.de/programm/kalender/auriline-mexem-3228",
    "location_override": null,
    "recurring": false,
    "classified": true,
    "first_seen": "2026-12-05T15:21:10+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -3199,7 +3040,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -3219,7 +3060,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T02:01:43+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -3233,14 +3074,14 @@
     "konzert",
     "party"
    ],
-   "genre": null,
-   "description": "Barabend, Musik, Bar",
+   "genre": "Bar",
+   "description": "OFFEN:BAR; Barabend, Musik, Bar",
    "url": "https://loch-wuppertal.de/programm/kalender/vibin-3295",
    "location_override": null,
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-29T15:15:29+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -3253,14 +3094,14 @@
    "tags": [
     "sonstiges"
    ],
-   "genre": null,
-   "description": "Markt",
+   "genre": "Markt",
+   "description": "F(L)OCHMARKT; Markt",
    "url": "https://loch-wuppertal.de/programm/kalender/f-l-ochmarkt-3214",
    "location_override": null,
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-25T16:36:10+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -3275,13 +3116,13 @@
     "workshop"
    ],
    "genre": "Chor",
-   "description": "Musik, Workshop, Community",
+   "description": "Chor im LOCH; Musik, Workshop, Community",
    "url": "https://loch-wuppertal.de/programm/kalender/chorprobe-3299",
    "location_override": null,
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-25T16:36:10+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -3301,7 +3142,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-26T16:14:30+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -3321,7 +3162,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T02:01:43+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -3341,7 +3182,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -3355,14 +3196,14 @@
     "konzert",
     "party"
    ],
-   "genre": null,
-   "description": "Barabend, Musik, Bar",
+   "genre": "Bar",
+   "description": "OFFEN:BAR; Barabend, Musik, Bar",
    "url": "https://loch-wuppertal.de/programm/kalender/melrebelle-superflix-3300",
    "location_override": null,
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-28T15:12:02+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -3382,7 +3223,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-23T16:58:05+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -3396,14 +3237,14 @@
     "konzert",
     "party"
    ],
-   "genre": null,
-   "description": "Barabend, Musik, Bar",
+   "genre": "Bar",
+   "description": "OFFEN:BAR; Barabend, Musik, Bar",
    "url": "https://loch-wuppertal.de/programm/kalender/listen-t-here-feat-lars-dorsch-3240",
    "location_override": null,
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-25T16:36:10+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -3424,7 +3265,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -3444,7 +3285,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T02:01:43+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -3464,7 +3305,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T02:01:43+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -3484,7 +3325,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -3504,7 +3345,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -3524,7 +3365,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -3544,7 +3385,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T02:01:43+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -3558,14 +3399,14 @@
     "konzert",
     "party"
    ],
-   "genre": null,
-   "description": "Barabend, Bar",
+   "genre": "Bar",
+   "description": "OFFEN:BAR; Barabend, Bar",
    "url": "https://loch-wuppertal.de/programm/kalender/christian-s-shamey-oliver-kotting-kuswolf-maik-ollhoff-3160",
    "location_override": null,
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-25T16:36:10+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -3576,16 +3417,17 @@
    "time": "20:00",
    "time_known": true,
    "tags": [
-    "konzert"
+    "konzert",
+    "party"
    ],
-   "genre": null,
-   "description": "Barabend, Musik, Bar",
+   "genre": "Bar",
+   "description": "OFFEN:BAR; Barabend, Musik, Bar",
    "url": "https://loch-wuppertal.de/programm/kalender/groovher-lumatraxx-kiosk-force-3290",
    "location_override": null,
    "recurring": false,
    "classified": true,
    "first_seen": "2026-12-05T15:21:10+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -3598,14 +3440,14 @@
    "tags": [
     "sonstiges"
    ],
-   "genre": null,
-   "description": "Talsounds. Markt",
+   "genre": "Markt",
+   "description": "Talsounds; Markt",
    "url": "https://loch-wuppertal.de/programm/kalender/schall-loch-plattenboerse-3224",
    "location_override": null,
    "recurring": false,
    "classified": true,
    "first_seen": "2026-12-05T15:21:10+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -3620,13 +3462,13 @@
     "workshop"
    ],
    "genre": "Chor",
-   "description": "Musik, Workshop, Community",
+   "description": "Chor im LOCH; Musik, Workshop, Community",
    "url": "https://loch-wuppertal.de/programm/kalender/chorprobe-3291",
    "location_override": null,
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-25T16:36:10+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -3639,14 +3481,14 @@
    "tags": [
     "konzert"
    ],
-   "genre": "Jazz Club",
+   "genre": "Jazz",
    "description": "Musik",
    "url": "https://loch-wuppertal.de/programm/kalender/wio-3216",
    "location_override": null,
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-22T14:20:49+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -3667,7 +3509,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -3687,7 +3529,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -3707,7 +3549,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T02:01:43+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -3727,7 +3569,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -3767,7 +3609,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -3787,7 +3629,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-12-04T06:57:01+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -3807,7 +3649,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-12-05T15:21:10+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -3818,16 +3660,17 @@
    "time": "21:30",
    "time_known": true,
    "tags": [
-    "konzert"
+    "konzert",
+    "party"
    ],
-   "genre": null,
-   "description": "Barabend, Musik, Bar",
+   "genre": "Bar",
+   "description": "OFFEN:BAR; Barabend, Musik, Bar",
    "url": "https://loch-wuppertal.de/programm/kalender/ooase-3292",
    "location_override": null,
    "recurring": false,
    "classified": true,
    "first_seen": "2026-12-05T15:21:10+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -3848,7 +3691,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-26T16:14:30+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -3868,7 +3711,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T02:01:43+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -3882,14 +3725,14 @@
     "konzert",
     "party"
    ],
-   "genre": null,
-   "description": "Barabend, Musik, Bar",
+   "genre": "Bar",
+   "description": "OFFEN:BAR; Barabend, Musik, Bar",
    "url": "https://loch-wuppertal.de/programm/kalender/jvx-3293",
    "location_override": null,
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-28T15:12:02+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -3909,7 +3752,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -3924,13 +3767,13 @@
     "workshop"
    ],
    "genre": "Chor",
-   "description": "Musik, Workshop, Community",
+   "description": "Chor im LOCH; Musik, Workshop, Community",
    "url": "https://loch-wuppertal.de/programm/kalender/chorprobe-3301",
    "location_override": null,
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-25T16:36:10+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -3950,7 +3793,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -3970,7 +3813,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T02:01:43+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -3991,7 +3834,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -4011,7 +3854,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T23:31:50+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -4031,7 +3874,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -4051,7 +3894,7 @@
    "recurring": true,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -4092,13 +3935,13 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T23:31:50+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
    "id": "0c9f12513905",
    "venue_id": "domicil",
-   "title": "Wortklub: Creative Couples mit Markus Lobbes und Pia Maria Mackert / Musik: Ersatztermin",
+   "title": "Wortklub: Creative Couples mit Markus Lobbes und Pia Maria Mackert / Musik:...",
    "date": "2027-02-11",
    "time": "20:00",
    "time_known": true,
@@ -4112,7 +3955,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-21T14:28:13+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -4132,7 +3975,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -4152,7 +3995,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T02:01:43+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -4172,7 +4015,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -4192,7 +4035,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-23T16:58:05+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -4212,7 +4055,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -4232,7 +4075,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T02:01:43+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -4252,7 +4095,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -4272,7 +4115,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -4292,7 +4135,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T23:08:52+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -4306,13 +4149,13 @@
     "konzert"
    ],
    "genre": null,
-   "description": "Musik",
+   "description": "Talsounds; Musik",
    "url": "https://loch-wuppertal.de/programm/kalender/fluppe-3151",
    "location_override": null,
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T23:31:50+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -4332,7 +4175,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -4372,7 +4215,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -4392,7 +4235,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-12-02T00:52:41+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -4412,7 +4255,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -4432,7 +4275,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -4452,7 +4295,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -4472,7 +4315,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -4493,7 +4336,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -4513,7 +4356,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -4534,7 +4377,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -4554,7 +4397,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -4574,7 +4417,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T23:31:50+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -4595,7 +4438,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -4615,7 +4458,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -4635,7 +4478,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T02:01:43+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -4655,7 +4498,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T23:31:50+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -4675,7 +4518,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -4695,7 +4538,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T02:01:43+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -4715,7 +4558,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -4735,7 +4578,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T23:31:50+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -4755,7 +4598,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-12-05T15:21:10+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -4775,7 +4618,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -4795,7 +4638,27 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
+   "gone": false
+  },
+  {
+   "id": "890996d2334e",
+   "venue_id": "affenhack",
+   "title": "JamArt Session",
+   "date": "2027-03-06",
+   "time": "20:00",
+   "time_known": true,
+   "tags": [
+    "jam-session"
+   ],
+   "genre": null,
+   "description": "",
+   "url": "https://www.facebook.com/people/Affenhack-Studios-Herne-NEU/100089241211615/",
+   "location_override": null,
+   "recurring": true,
+   "classified": true,
+   "first_seen": "2026-12-06T15:25:12+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -4815,7 +4678,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -4835,7 +4698,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T23:31:50+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -4855,7 +4718,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -4875,7 +4738,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T02:01:43+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -4895,7 +4758,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T23:08:52+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -4915,7 +4778,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -4935,7 +4798,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T02:01:43+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -4975,7 +4838,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-12-05T15:21:10+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -4995,7 +4858,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -5015,7 +4878,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T02:01:43+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -5035,7 +4898,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -5056,7 +4919,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T23:31:50+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -5076,7 +4939,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -5096,7 +4959,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T23:08:52+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -5117,7 +4980,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -5137,7 +5000,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -5157,7 +5020,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-21T14:28:13+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -5177,7 +5040,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T02:01:43+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -5197,7 +5060,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-26T16:14:30+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -5218,7 +5081,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -5238,7 +5101,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -5258,7 +5121,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T23:08:52+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -5278,7 +5141,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T02:01:43+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -5298,7 +5161,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T02:01:43+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -5311,14 +5174,14 @@
    "tags": [
     "konzert"
    ],
-   "genre": null,
-   "description": "Salon Knallenfalls",
+   "genre": "Salon",
+   "description": "Salon Knallenfalls; Marvin Hoffmann",
    "url": "https://loch-wuppertal.de/programm/kalender/marvin-hoffmann-3213",
    "location_override": null,
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T23:31:50+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -5338,7 +5201,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -5358,7 +5221,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -5378,7 +5241,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -5398,7 +5261,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T02:01:43+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -5418,7 +5281,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -5438,7 +5301,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -5459,7 +5322,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T23:31:50+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -5479,7 +5342,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-23T16:58:05+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -5500,7 +5363,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -5520,7 +5383,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -5540,7 +5403,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -5560,7 +5423,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T02:01:43+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -5580,7 +5443,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -5600,7 +5463,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T02:01:43+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -5620,7 +5483,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -5640,7 +5503,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T23:31:50+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -5660,7 +5523,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T23:31:50+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -5681,7 +5544,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -5701,7 +5564,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T23:08:52+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -5721,7 +5584,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T02:01:43+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -5741,7 +5604,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -5761,7 +5624,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -5782,7 +5645,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -5803,7 +5666,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -5823,7 +5686,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T02:01:43+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -5844,7 +5707,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -5865,7 +5728,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -5886,7 +5749,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -5906,7 +5769,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T02:01:43+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -5927,7 +5790,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   },
   {
@@ -5948,7 +5811,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-05T15:21:10+01:00",
+   "last_seen": "2026-12-06T15:25:12+01:00",
    "gone": false
   }
  ]
