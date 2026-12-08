@@ -1,15 +1,4 @@
 BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//event-collector//DE
-BEGIN:VEVENT
-SUMMARY:[entfällt?] Film Club
-DTSTART:20261207T170000Z
-DTEND:20261207T190000Z
-DTSTAMP:20261207T170012Z
-UID:8590620ece5b@event-collector
-DESCRIPTION:Film Club\, Community\nhttps://loch-wuppertal.de/programm/kale
- nder/film-club-3183
-LOCATION:Loch\, Wuppertal
-URL:https://loch-wuppertal.de/programm/kalender/film-club-3183
-END:VEVENT
 END:VCALENDAR

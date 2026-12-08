@@ -5,7 +5,7 @@ BEGIN:VEVENT
 SUMMARY:árbol
 DTSTART:20261211T220000Z
 DTEND:20261212T000000Z
-DTSTAMP:20261207T170012Z
+DTSTAMP:20261208T164424Z
 UID:80a106aef02b@event-collector
 DESCRIPTION:https://odonien.de/veranstaltungen/arbol-2
 LOCATION:Odonien\, Köln
@@ -15,7 +15,7 @@ BEGIN:VEVENT
 SUMMARY:Wyldhearts - Last Trance of the Year
 DTSTART:20261212T220000Z
 DTEND:20261213T000000Z
-DTSTAMP:20261207T170012Z
+DTSTAMP:20261208T164424Z
 UID:717761bd0a4c@event-collector
 DESCRIPTION:Last Trance of the Year\nhttps://odonien.de/veranstaltungen/wy
  ldhearts-last-trance
@@ -23,12 +23,23 @@ LOCATION:Odonien\, Köln
 URL:https://odonien.de/veranstaltungen/wyldhearts-last-trance
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Zugvögel
+DTSTART:20261218T220000Z
+DTEND:20261219T000000Z
+DTSTAMP:20261208T164424Z
+UID:88d240edf656@event-collector
+DESCRIPTION:Winternest\nhttps://odonien.de/veranstaltungen/winternest
+LOCATION:Odonien\, Köln
+URL:https://odonien.de/veranstaltungen/winternest
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:TOWNSHIP REBELLION Invites
 DTSTART:20261219T220000Z
 DTEND:20261220T000000Z
-DTSTAMP:20261207T170012Z
+DTSTAMP:20261208T164424Z
 UID:dcb10e849764@event-collector
-DESCRIPTION:https://odonien.de/veranstaltungen/township-rebellion-invites
+DESCRIPTION:Invites\nhttps://odonien.de/veranstaltungen/township-rebellion
+ -invites
 LOCATION:Odonien\, Köln
 URL:https://odonien.de/veranstaltungen/township-rebellion-invites
 END:VEVENT
@@ -36,7 +47,7 @@ BEGIN:VEVENT
 SUMMARY:EhrenKlub X-MAS #32
 DTSTART:20261226T220000Z
 DTEND:20261227T000000Z
-DTSTAMP:20261207T170012Z
+DTSTAMP:20261208T164424Z
 UID:acca70e34fac@event-collector
 DESCRIPTION:https://odonien.de/veranstaltungen/ehrenklub-32
 LOCATION:Odonien\, Köln
@@ -46,19 +57,19 @@ BEGIN:VEVENT
 SUMMARY:NYE · Odonien Records & klangheimlich
 DTSTART:20261231T220000Z
 DTEND:20270101T000000Z
-DTSTAMP:20261207T170012Z
+DTSTAMP:20261208T164424Z
 UID:18325519dd23@event-collector
-DESCRIPTION:https://odonien.de/veranstaltungen/silvester-odonien-records-k
- langheimlich
+DESCRIPTION:Odonien Records & klangheimlich\nhttps://odonien.de/veranstalt
+ ungen/silvester-odonien-records-klangheimlich
 LOCATION:Odonien\, Köln
 URL:https://odonien.de/veranstaltungen/silvester-odonien-records-klangheim
  lich
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:NYE - Afterhour
+SUMMARY:[entfällt?] NYE - Afterhour
 DTSTART:20270101T070000Z
 DTEND:20270101T090000Z
-DTSTAMP:20261207T170012Z
+DTSTAMP:20261208T164424Z
 UID:62069020f927@event-collector
 DESCRIPTION:https://odonien.de/veranstaltungen/nye-afterhour-2027
 LOCATION:Odonien\, Köln
