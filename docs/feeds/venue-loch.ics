@@ -2,23 +2,13 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//event-collector//DE
 BEGIN:VEVENT
-SUMMARY:[entfällt?] Chorprobe
-DTSTART:20261208T183000Z
-DTEND:20261208T203000Z
-DTSTAMP:20261208T164424Z
-UID:13ff9302c1a5@event-collector
-DESCRIPTION:Chorprobe\nhttps://loch-wuppertal.de/
-LOCATION:Loch\, Wuppertal
-URL:https://loch-wuppertal.de/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Moving Krippenspielers
 DTSTART:20261209T190000Z
 DTEND:20261209T210000Z
-DTSTAMP:20261208T164424Z
+DTSTAMP:20261209T185851Z
 UID:f40fc01a03bf@event-collector
-DESCRIPTION:Musik\nhttps://loch-wuppertal.de/programm/kalender/moving-krip
- penspielers-2888
+DESCRIPTION:https://loch-wuppertal.de/programm/kalender/moving-krippenspie
+ lers-2888
 LOCATION:Loch\, Wuppertal
 URL:https://loch-wuppertal.de/programm/kalender/moving-krippenspielers-288
  8
@@ -27,10 +17,10 @@ BEGIN:VEVENT
 SUMMARY:Luisa Charlotte Schulz
 DTSTART:20261210T190000Z
 DTEND:20261210T210000Z
-DTSTAMP:20261208T164424Z
+DTSTAMP:20261209T185851Z
 UID:f019964f977e@event-collector
-DESCRIPTION:Comedy\nhttps://loch-wuppertal.de/programm/kalender/luisa-char
- lotte-schulz-2908
+DESCRIPTION:https://loch-wuppertal.de/programm/kalender/luisa-charlotte-sc
+ hulz-2908
 LOCATION:Loch\, Wuppertal
 URL:https://loch-wuppertal.de/programm/kalender/luisa-charlotte-schulz-290
  8
@@ -40,10 +30,10 @@ SUMMARY:Keshavara & Ramesh Shotham present Weirdly in Time feat. Marie Tjo
  ng-Ayong
 DTSTART:20261211T190000Z
 DTEND:20261211T210000Z
-DTSTAMP:20261208T164424Z
+DTSTAMP:20261209T185851Z
 UID:0c3e8411fd36@event-collector
-DESCRIPTION:Musik\nhttps://loch-wuppertal.de/programm/kalender/keshavara-r
- amesh-shotham-present-weirdly-in-time-feat-marie-tjong-ayong-3234
+DESCRIPTION:https://loch-wuppertal.de/programm/kalender/keshavara-ramesh-s
+ hotham-present-weirdly-in-time-feat-marie-tjong-ayong-3234
 LOCATION:Loch\, Wuppertal
 URL:https://loch-wuppertal.de/programm/kalender/keshavara-ramesh-shotham-p
  resent-weirdly-in-time-feat-marie-tjong-ayong-3234
@@ -52,7 +42,7 @@ BEGIN:VEVENT
 SUMMARY:combo collage
 DTSTART:20261211T203000Z
 DTEND:20261211T223000Z
-DTSTAMP:20261208T164424Z
+DTSTAMP:20261209T185851Z
 UID:6efe86f748b5@event-collector
 DESCRIPTION:OFFEN:BAR\nhttps://loch-wuppertal.de/programm/kalender/combo-c
  ollage-3235
@@ -63,10 +53,10 @@ BEGIN:VEVENT
 SUMMARY:Olivia Trummer
 DTSTART:20261212T190000Z
 DTEND:20261212T210000Z
-DTSTAMP:20261208T164424Z
+DTSTAMP:20261209T185851Z
 UID:c86bc689e656@event-collector
-DESCRIPTION:Musik\nhttps://loch-wuppertal.de/programm/kalender/olivia-trum
- mer-trio-3032
+DESCRIPTION:https://loch-wuppertal.de/programm/kalender/olivia-trummer-tri
+ o-3032
 LOCATION:Loch\, Wuppertal
 URL:https://loch-wuppertal.de/programm/kalender/olivia-trummer-trio-3032
 END:VEVENT
@@ -74,10 +64,10 @@ BEGIN:VEVENT
 SUMMARY:Charles Petersohn + David Geer – „a joYful nOise“
 DTSTART:20261212T203000Z
 DTEND:20261212T223000Z
-DTSTAMP:20261208T164424Z
+DTSTAMP:20261209T185851Z
 UID:550f1b782c5b@event-collector
-DESCRIPTION:OFFEN:BAR. Barabend\, Musik\, Bar\nhttps://loch-wuppertal.de/p
- rogramm/kalender/charles-petersohn-david-geer-a-joyful-noise-3161
+DESCRIPTION:„a joYful nOise“\nhttps://loch-wuppertal.de/programm/kalen
+ der/charles-petersohn-david-geer-a-joyful-noise-3161
 LOCATION:Loch\, Wuppertal
 URL:https://loch-wuppertal.de/programm/kalender/charles-petersohn-david-ge
  er-a-joyful-noise-3161
@@ -86,10 +76,9 @@ BEGIN:VEVENT
 SUMMARY:chorprobe
 DTSTART:20261215T183000Z
 DTEND:20261215T203000Z
-DTSTAMP:20261208T164424Z
+DTSTAMP:20261209T185851Z
 UID:99c66cf20d36@event-collector
-DESCRIPTION:Musik\, Workshop\nhttps://loch-wuppertal.de/programm/kalender/
- chorprobe-3137
+DESCRIPTION:https://loch-wuppertal.de/programm/kalender/chorprobe-3137
 LOCATION:Loch\, Wuppertal
 URL:https://loch-wuppertal.de/programm/kalender/chorprobe-3137
 END:VEVENT
@@ -97,10 +86,10 @@ BEGIN:VEVENT
 SUMMARY:Mickey´s Monkey Party
 DTSTART:20261216T190000Z
 DTEND:20261216T210000Z
-DTSTAMP:20261208T164424Z
+DTSTAMP:20261209T185851Z
 UID:fbbe0184fdaf@event-collector
-DESCRIPTION:Musik\nhttps://loch-wuppertal.de/programm/kalender/mickeys-mon
- key-party-2889
+DESCRIPTION:https://loch-wuppertal.de/programm/kalender/mickeys-monkey-par
+ ty-2889
 LOCATION:Loch\, Wuppertal
 URL:https://loch-wuppertal.de/programm/kalender/mickeys-monkey-party-2889
 END:VEVENT
@@ -108,10 +97,10 @@ BEGIN:VEVENT
 SUMMARY:Der Quizabend im LOCH
 DTSTART:20261217T183000Z
 DTEND:20261217T203000Z
-DTSTAMP:20261208T164424Z
+DTSTAMP:20261209T185851Z
 UID:e3a004ff77ec@event-collector
-DESCRIPTION:Wort\, Barabend\nhttps://loch-wuppertal.de/programm/kalender/d
- er-quizabend-im-loch-2923
+DESCRIPTION:https://loch-wuppertal.de/programm/kalender/der-quizabend-im-l
+ och-2923
 LOCATION:Loch\, Wuppertal
 URL:https://loch-wuppertal.de/programm/kalender/der-quizabend-im-loch-2923
 END:VEVENT
@@ -119,10 +108,10 @@ BEGIN:VEVENT
 SUMMARY:Das Musikkneipenquiz
 DTSTART:20261218T183000Z
 DTEND:20261218T203000Z
-DTSTAMP:20261208T164424Z
+DTSTAMP:20261209T185851Z
 UID:f393d73afbb5@event-collector
-DESCRIPTION:Wort\, Barabend\, Musik\, Community\nhttps://loch-wuppertal.de
- /programm/kalender/das-musikkneipenquiz-3112
+DESCRIPTION:https://loch-wuppertal.de/programm/kalender/das-musikkneipenqu
+ iz-3112
 LOCATION:Loch\, Wuppertal
 URL:https://loch-wuppertal.de/programm/kalender/das-musikkneipenquiz-3112
 END:VEVENT
@@ -130,10 +119,10 @@ BEGIN:VEVENT
 SUMMARY:Mauzmon + Unbreakable Daani
 DTSTART:20261218T210000Z
 DTEND:20261218T230000Z
-DTSTAMP:20261208T164424Z
+DTSTAMP:20261209T185851Z
 UID:7c4112d37809@event-collector
-DESCRIPTION:OFFEN:BAR. Barabend\, Musik\, Bar\nhttps://loch-wuppertal.de/p
- rogramm/kalender/mauzmon-unbreakable-daani-3186
+DESCRIPTION:OFFEN:BAR\nhttps://loch-wuppertal.de/programm/kalender/mauzmon
+ -unbreakable-daani-3186
 LOCATION:Loch\, Wuppertal
 URL:https://loch-wuppertal.de/programm/kalender/mauzmon-unbreakable-daani-
  3186
@@ -142,10 +131,10 @@ BEGIN:VEVENT
 SUMMARY:27 Jahre 45rpm
 DTSTART:20261219T190000Z
 DTEND:20261219T210000Z
-DTSTAMP:20261208T164424Z
+DTSTAMP:20261209T185851Z
 UID:3cfd3e5a4669@event-collector
-DESCRIPTION:Klubkultur\, Musik\nhttps://loch-wuppertal.de/programm/kalende
- r/27-jahre-45rpm-2975
+DESCRIPTION:https://loch-wuppertal.de/programm/kalender/27-jahre-45rpm-297
+ 5
 LOCATION:Loch\, Wuppertal
 URL:https://loch-wuppertal.de/programm/kalender/27-jahre-45rpm-2975
 END:VEVENT
@@ -153,10 +142,9 @@ BEGIN:VEVENT
 SUMMARY:chorprobe
 DTSTART:20261222T183000Z
 DTEND:20261222T203000Z
-DTSTAMP:20261208T164424Z
+DTSTAMP:20261209T185851Z
 UID:6bc7f04ff6da@event-collector
-DESCRIPTION:Musik\, Workshop\nhttps://loch-wuppertal.de/programm/kalender/
- chorprobe-3138
+DESCRIPTION:https://loch-wuppertal.de/programm/kalender/chorprobe-3138
 LOCATION:Loch\, Wuppertal
 URL:https://loch-wuppertal.de/programm/kalender/chorprobe-3138
 END:VEVENT
@@ -164,10 +152,10 @@ BEGIN:VEVENT
 SUMMARY:Mitchmaikwolf-Gang feat. Werner Dickel
 DTSTART:20261227T190000Z
 DTEND:20261227T210000Z
-DTSTAMP:20261208T164424Z
+DTSTAMP:20261209T185851Z
 UID:bb7d695728b9@event-collector
-DESCRIPTION:Musik\nhttps://loch-wuppertal.de/programm/kalender/mitchmaikwo
- lf-gang-feat-werner-dickel-3140
+DESCRIPTION:https://loch-wuppertal.de/programm/kalender/mitchmaikwolf-gang
+ -feat-werner-dickel-3140
 LOCATION:Loch\, Wuppertal
 URL:https://loch-wuppertal.de/programm/kalender/mitchmaikwolf-gang-feat-we
  rner-dickel-3140
@@ -176,10 +164,10 @@ BEGIN:VEVENT
 SUMMARY:auriline + Mexem
 DTSTART:20270108T190000Z
 DTEND:20270108T210000Z
-DTSTAMP:20261208T164424Z
+DTSTAMP:20261209T185851Z
 UID:3fedb6a89d7f@event-collector
-DESCRIPTION:OFFEN:BAR. Barabend\, Musik\, Bar\nhttps://loch-wuppertal.de/p
- rogramm/kalender/auriline-mexem-3228
+DESCRIPTION:OFFEN:BAR\nhttps://loch-wuppertal.de/programm/kalender/aurilin
+ e-mexem-3228
 LOCATION:Loch\, Wuppertal
 URL:https://loch-wuppertal.de/programm/kalender/auriline-mexem-3228
 END:VEVENT
@@ -187,10 +175,10 @@ BEGIN:VEVENT
 SUMMARY:Vibin
 DTSTART:20270109T190000Z
 DTEND:20270109T210000Z
-DTSTAMP:20261208T164424Z
+DTSTAMP:20261209T185851Z
 UID:faea1f26613b@event-collector
-DESCRIPTION:OFFEN:BAR. Barabend\, Musik\, Bar\nhttps://loch-wuppertal.de/p
- rogramm/kalender/vibin-3295
+DESCRIPTION:OFFEN:BAR\nhttps://loch-wuppertal.de/programm/kalender/vibin-3
+ 295
 LOCATION:Loch\, Wuppertal
 URL:https://loch-wuppertal.de/programm/kalender/vibin-3295
 END:VEVENT
@@ -198,10 +186,9 @@ BEGIN:VEVENT
 SUMMARY:F(L)OCHMARKT
 DTSTART:20270110T110000Z
 DTEND:20270110T130000Z
-DTSTAMP:20261208T164424Z
+DTSTAMP:20261209T185851Z
 UID:3d44dd904528@event-collector
-DESCRIPTION:Markt\nhttps://loch-wuppertal.de/programm/kalender/f-l-ochmark
- t-3214
+DESCRIPTION:https://loch-wuppertal.de/programm/kalender/f-l-ochmarkt-3214
 LOCATION:Loch\, Wuppertal
 URL:https://loch-wuppertal.de/programm/kalender/f-l-ochmarkt-3214
 END:VEVENT
@@ -209,10 +196,10 @@ BEGIN:VEVENT
 SUMMARY:Chorprobe
 DTSTART:20270112T183000Z
 DTEND:20270112T203000Z
-DTSTAMP:20261208T164424Z
+DTSTAMP:20261209T185851Z
 UID:4be359d6b655@event-collector
-DESCRIPTION:Musik\, Workshop\, Community\nhttps://loch-wuppertal.de/progra
- mm/kalender/chorprobe-3299
+DESCRIPTION:Chor im LOCH\nhttps://loch-wuppertal.de/programm/kalender/chor
+ probe-3299
 LOCATION:Loch\, Wuppertal
 URL:https://loch-wuppertal.de/programm/kalender/chorprobe-3299
 END:VEVENT
@@ -220,10 +207,10 @@ BEGIN:VEVENT
 SUMMARY:Melrebelle + Superflix
 DTSTART:20270115T190000Z
 DTEND:20270115T210000Z
-DTSTAMP:20261208T164424Z
+DTSTAMP:20261209T185851Z
 UID:26e4f5dd31d3@event-collector
-DESCRIPTION:OFFEN:BAR. Barabend\, Musik\, Bar\nhttps://loch-wuppertal.de/p
- rogramm/kalender/melrebelle-superflix-3300
+DESCRIPTION:OFFEN:BAR\nhttps://loch-wuppertal.de/programm/kalender/melrebe
+ lle-superflix-3300
 LOCATION:Loch\, Wuppertal
 URL:https://loch-wuppertal.de/programm/kalender/melrebelle-superflix-3300
 END:VEVENT
@@ -231,10 +218,10 @@ BEGIN:VEVENT
 SUMMARY:Listen (t)here feat. Lars Dorsch
 DTSTART:20270116T190000Z
 DTEND:20270116T210000Z
-DTSTAMP:20261208T164424Z
+DTSTAMP:20261209T185851Z
 UID:44eea6ec26fc@event-collector
-DESCRIPTION:OFFEN:BAR. Barabend\, Musik\, Bar\nhttps://loch-wuppertal.de/p
- rogramm/kalender/listen-t-here-feat-lars-dorsch-3240
+DESCRIPTION:OFFEN:BAR\nhttps://loch-wuppertal.de/programm/kalender/listen-
+ t-here-feat-lars-dorsch-3240
 LOCATION:Loch\, Wuppertal
 URL:https://loch-wuppertal.de/programm/kalender/listen-t-here-feat-lars-do
  rsch-3240
@@ -243,12 +230,10 @@ BEGIN:VEVENT
 SUMMARY:MA1
 DTSTART:20270122T190000Z
 DTEND:20270122T210000Z
-DTSTAMP:20261208T164424Z
+DTSTAMP:20261209T185851Z
 UID:7ac0e569f1e4@event-collector
-DESCRIPTION:OFFEN:BAR. Barabend\, Bar. Untertitel/Mitwirkende laut Seite: 
- Christian S\, Shamey\, Oliver Kötting\, Kuswolf\, Maik Ollhoff\nhttps://l
- och-wuppertal.de/programm/kalender/christian-s-shamey-oliver-kotting-kuswo
- lf-maik-ollhoff-3160
+DESCRIPTION:OFFEN:BAR\nhttps://loch-wuppertal.de/programm/kalender/christi
+ an-s-shamey-oliver-kotting-kuswolf-maik-ollhoff-3160
 LOCATION:Loch\, Wuppertal
 URL:https://loch-wuppertal.de/programm/kalender/christian-s-shamey-oliver-
  kotting-kuswolf-maik-ollhoff-3160
@@ -257,10 +242,10 @@ BEGIN:VEVENT
 SUMMARY:GroovHer + Lumatraxx + Kiosk Force
 DTSTART:20270123T190000Z
 DTEND:20270123T210000Z
-DTSTAMP:20261208T164424Z
+DTSTAMP:20261209T185851Z
 UID:9a6083b901ea@event-collector
-DESCRIPTION:OFFEN:BAR. Barabend\, Musik\, Bar\nhttps://loch-wuppertal.de/p
- rogramm/kalender/groovher-lumatraxx-kiosk-force-3290
+DESCRIPTION:OFFEN:BAR\nhttps://loch-wuppertal.de/programm/kalender/groovhe
+ r-lumatraxx-kiosk-force-3290
 LOCATION:Loch\, Wuppertal
 URL:https://loch-wuppertal.de/programm/kalender/groovher-lumatraxx-kiosk-f
  orce-3290
@@ -269,10 +254,10 @@ BEGIN:VEVENT
 SUMMARY:SCHALL & LOCH Plattenbörse
 DTSTART:20270124T100000Z
 DTEND:20270124T120000Z
-DTSTAMP:20261208T164424Z
+DTSTAMP:20261209T185851Z
 UID:86d4c88ac243@event-collector
-DESCRIPTION:Talsounds. Markt\nhttps://loch-wuppertal.de/programm/kalender/
- schall-loch-plattenboerse-3224
+DESCRIPTION:Talsounds\nhttps://loch-wuppertal.de/programm/kalender/schall-
+ loch-plattenboerse-3224
 LOCATION:Loch\, Wuppertal
 URL:https://loch-wuppertal.de/programm/kalender/schall-loch-plattenboerse-
  3224
@@ -281,10 +266,10 @@ BEGIN:VEVENT
 SUMMARY:chorprobe
 DTSTART:20270126T183000Z
 DTEND:20270126T203000Z
-DTSTAMP:20261208T164424Z
+DTSTAMP:20261209T185851Z
 UID:a6f060838945@event-collector
-DESCRIPTION:Chor im LOCH. Musik\, Workshop\, Community\nhttps://loch-wuppe
- rtal.de/programm/kalender/chorprobe-3291
+DESCRIPTION:Chor im LOCH\nhttps://loch-wuppertal.de/programm/kalender/chor
+ probe-3291
 LOCATION:Loch\, Wuppertal
 URL:https://loch-wuppertal.de/programm/kalender/chorprobe-3291
 END:VEVENT
@@ -292,9 +277,9 @@ BEGIN:VEVENT
 SUMMARY:WIO
 DTSTART:20270127T190000Z
 DTEND:20270127T210000Z
-DTSTAMP:20261208T164424Z
+DTSTAMP:20261209T185851Z
 UID:8f85cab234ed@event-collector
-DESCRIPTION:Musik\nhttps://loch-wuppertal.de/programm/kalender/wio-3216
+DESCRIPTION:https://loch-wuppertal.de/programm/kalender/wio-3216
 LOCATION:Loch\, Wuppertal
 URL:https://loch-wuppertal.de/programm/kalender/wio-3216
 END:VEVENT
@@ -302,10 +287,9 @@ BEGIN:VEVENT
 SUMMARY:Pop Podium
 DTSTART:20270129T190000Z
 DTEND:20270129T210000Z
-DTSTAMP:20261208T164424Z
+DTSTAMP:20261209T185851Z
 UID:20dda48e1614@event-collector
-DESCRIPTION:Musik\, Konzert\nhttps://loch-wuppertal.de/programm/kalender/p
- op-podium-3198
+DESCRIPTION:https://loch-wuppertal.de/programm/kalender/pop-podium-3198
 LOCATION:Loch\, Wuppertal
 URL:https://loch-wuppertal.de/programm/kalender/pop-podium-3198
 END:VEVENT
@@ -313,10 +297,10 @@ BEGIN:VEVENT
 SUMMARY:ooase
 DTSTART:20270129T203000Z
 DTEND:20270129T223000Z
-DTSTAMP:20261208T164424Z
+DTSTAMP:20261209T185851Z
 UID:54a4b43a9920@event-collector
-DESCRIPTION:OFFEN:BAR. Barabend\, Musik\, Bar\nhttps://loch-wuppertal.de/p
- rogramm/kalender/ooase-3292
+DESCRIPTION:OFFEN:BAR\nhttps://loch-wuppertal.de/programm/kalender/ooase-3
+ 292
 LOCATION:Loch\, Wuppertal
 URL:https://loch-wuppertal.de/programm/kalender/ooase-3292
 END:VEVENT
@@ -324,10 +308,9 @@ BEGIN:VEVENT
 SUMMARY:Skaboum
 DTSTART:20270130T190000Z
 DTEND:20270130T210000Z
-DTSTAMP:20261208T164424Z
+DTSTAMP:20261209T185851Z
 UID:2fb23f0d0d10@event-collector
-DESCRIPTION:Musik\nhttps://loch-wuppertal.de/programm/kalender/skaboum-322
- 3
+DESCRIPTION:https://loch-wuppertal.de/programm/kalender/skaboum-3223
 LOCATION:Loch\, Wuppertal
 URL:https://loch-wuppertal.de/programm/kalender/skaboum-3223
 END:VEVENT
@@ -335,10 +318,10 @@ BEGIN:VEVENT
 SUMMARY:JVX
 DTSTART:20270130T203000Z
 DTEND:20270130T223000Z
-DTSTAMP:20261208T164424Z
+DTSTAMP:20261209T185851Z
 UID:b27ae24e4d0e@event-collector
-DESCRIPTION:OFFEN:BAR. Barabend\, Musik\, Bar\nhttps://loch-wuppertal.de/p
- rogramm/kalender/jvx-3293
+DESCRIPTION:OFFEN:BAR\nhttps://loch-wuppertal.de/programm/kalender/jvx-329
+ 3
 LOCATION:Loch\, Wuppertal
 URL:https://loch-wuppertal.de/programm/kalender/jvx-3293
 END:VEVENT
@@ -346,10 +329,10 @@ BEGIN:VEVENT
 SUMMARY:Chorprobe
 DTSTART:20270202T183000Z
 DTEND:20270202T203000Z
-DTSTAMP:20261208T164424Z
+DTSTAMP:20261209T185851Z
 UID:293b8b7ebfb7@event-collector
-DESCRIPTION:Chor im LOCH. Musik\, Workshop\, Community\nhttps://loch-wuppe
- rtal.de/programm/kalender/chorprobe-3301
+DESCRIPTION:Chor im LOCH\nhttps://loch-wuppertal.de/programm/kalender/chor
+ probe-3301
 LOCATION:Loch\, Wuppertal
 URL:https://loch-wuppertal.de/programm/kalender/chorprobe-3301
 END:VEVENT
@@ -357,10 +340,10 @@ BEGIN:VEVENT
 SUMMARY:Mirna Bogdanović Group
 DTSTART:20270205T190000Z
 DTEND:20270205T210000Z
-DTSTAMP:20261208T164424Z
+DTSTAMP:20261209T185851Z
 UID:adfe29523585@event-collector
-DESCRIPTION:Musik\nhttps://loch-wuppertal.de/programm/kalender/mirna-bogda
- novic-group-3128
+DESCRIPTION:https://loch-wuppertal.de/programm/kalender/mirna-bogdanovic-g
+ roup-3128
 LOCATION:Loch\, Wuppertal
 URL:https://loch-wuppertal.de/programm/kalender/mirna-bogdanovic-group-312
  8
@@ -369,7 +352,7 @@ BEGIN:VEVENT
 SUMMARY:[entfällt?] Chorprobe
 DTSTART:20270209T183000Z
 DTEND:20270209T203000Z
-DTSTAMP:20261208T164424Z
+DTSTAMP:20261209T185851Z
 UID:e25d63132bc5@event-collector
 DESCRIPTION:Chor im LOCH. Musik\, Workshop\, Community\nhttps://loch-wuppe
  rtal.de/programm/kalender/chorprobe-3302
@@ -380,10 +363,10 @@ BEGIN:VEVENT
 SUMMARY:Graupe / Brendle / Terzić
 DTSTART:20270211T190000Z
 DTEND:20270211T210000Z
-DTSTAMP:20261208T164424Z
+DTSTAMP:20261209T185851Z
 UID:072d3324218e@event-collector
-DESCRIPTION:Musik\nhttps://loch-wuppertal.de/programm/kalender/graupe-bren
- dle-terzic-3001
+DESCRIPTION:https://loch-wuppertal.de/programm/kalender/graupe-brendle-ter
+ zic-3001
 LOCATION:Loch\, Wuppertal
 URL:https://loch-wuppertal.de/programm/kalender/graupe-brendle-terzic-3001
 END:VEVENT
@@ -391,10 +374,10 @@ BEGIN:VEVENT
 SUMMARY:Fluppe
 DTSTART:20270218T190000Z
 DTEND:20270218T210000Z
-DTSTAMP:20261208T164424Z
+DTSTAMP:20261209T185851Z
 UID:18d466eef8a1@event-collector
-DESCRIPTION:Talsounds. Musik\nhttps://loch-wuppertal.de/programm/kalender/
- fluppe-3151
+DESCRIPTION:Talsounds\nhttps://loch-wuppertal.de/programm/kalender/fluppe-
+ 3151
 LOCATION:Loch\, Wuppertal
 URL:https://loch-wuppertal.de/programm/kalender/fluppe-3151
 END:VEVENT
@@ -402,10 +385,10 @@ BEGIN:VEVENT
 SUMMARY:Julian & Roman Wasserfuhr
 DTSTART:20270226T190000Z
 DTEND:20270226T210000Z
-DTSTAMP:20261208T164424Z
+DTSTAMP:20261209T185851Z
 UID:460b06e2d68f@event-collector
-DESCRIPTION:Musik\nhttps://loch-wuppertal.de/programm/kalender/julian-roma
- n-wasserfuhr-3192
+DESCRIPTION:https://loch-wuppertal.de/programm/kalender/julian-roman-wasse
+ rfuhr-3192
 LOCATION:Loch\, Wuppertal
 URL:https://loch-wuppertal.de/programm/kalender/julian-roman-wasserfuhr-31
  92
@@ -414,9 +397,9 @@ BEGIN:VEVENT
 SUMMARY:ELSA
 DTSTART:20270303T190000Z
 DTEND:20270303T210000Z
-DTSTAMP:20261208T164424Z
+DTSTAMP:20261209T185851Z
 UID:26c5405cc8ee@event-collector
-DESCRIPTION:Musik\nhttps://loch-wuppertal.de/programm/kalender/elsa-3163
+DESCRIPTION:https://loch-wuppertal.de/programm/kalender/elsa-3163
 LOCATION:Loch\, Wuppertal
 URL:https://loch-wuppertal.de/programm/kalender/elsa-3163
 END:VEVENT
@@ -424,10 +407,10 @@ BEGIN:VEVENT
 SUMMARY:Botticelli Baby
 DTSTART:20270305T190000Z
 DTEND:20270305T210000Z
-DTSTAMP:20261208T164424Z
+DTSTAMP:20261209T185851Z
 UID:03cd27e08daa@event-collector
-DESCRIPTION:Musik\nhttps://loch-wuppertal.de/programm/kalender/botticelli-
- baby-3263
+DESCRIPTION:https://loch-wuppertal.de/programm/kalender/botticelli-baby-32
+ 63
 LOCATION:Loch\, Wuppertal
 URL:https://loch-wuppertal.de/programm/kalender/botticelli-baby-3263
 END:VEVENT
@@ -435,10 +418,10 @@ BEGIN:VEVENT
 SUMMARY:Tabea Kind Trio
 DTSTART:20270310T190000Z
 DTEND:20270310T210000Z
-DTSTAMP:20261208T164424Z
+DTSTAMP:20261209T185851Z
 UID:884c622adb96@event-collector
-DESCRIPTION:Musik\nhttps://loch-wuppertal.de/programm/kalender/tabea-kind-
- trio-3162
+DESCRIPTION:https://loch-wuppertal.de/programm/kalender/tabea-kind-trio-31
+ 62
 LOCATION:Loch\, Wuppertal
 URL:https://loch-wuppertal.de/programm/kalender/tabea-kind-trio-3162
 END:VEVENT
@@ -446,10 +429,9 @@ BEGIN:VEVENT
 SUMMARY:Mare Amadou
 DTSTART:20270313T190000Z
 DTEND:20270313T210000Z
-DTSTAMP:20261208T164424Z
+DTSTAMP:20261209T185851Z
 UID:c46bc0e3532c@event-collector
-DESCRIPTION:Musik\nhttps://loch-wuppertal.de/programm/kalender/mare-amadou
- d-3194
+DESCRIPTION:https://loch-wuppertal.de/programm/kalender/mare-amadoud-3194
 LOCATION:Loch\, Wuppertal
 URL:https://loch-wuppertal.de/programm/kalender/mare-amadoud-3194
 END:VEVENT
@@ -457,10 +439,10 @@ BEGIN:VEVENT
 SUMMARY:Abdul Kader Chahin
 DTSTART:20270318T190000Z
 DTEND:20270318T210000Z
-DTSTAMP:20261208T164424Z
+DTSTAMP:20261209T185851Z
 UID:2a2831ae7f12@event-collector
-DESCRIPTION:Comedy\nhttps://loch-wuppertal.de/programm/kalender/abdul-kade
- r-chahin-2748
+DESCRIPTION:https://loch-wuppertal.de/programm/kalender/abdul-kader-chahin
+ -2748
 LOCATION:Loch\, Wuppertal
 URL:https://loch-wuppertal.de/programm/kalender/abdul-kader-chahin-2748
 END:VEVENT
@@ -468,10 +450,10 @@ BEGIN:VEVENT
 SUMMARY:Volkmann/Xylouris/Kontou
 DTSTART:20270321T190000Z
 DTEND:20270321T210000Z
-DTSTAMP:20261208T164424Z
+DTSTAMP:20261209T185851Z
 UID:7d8b1d5b29da@event-collector
-DESCRIPTION:Musik\nhttps://loch-wuppertal.de/programm/kalender/volkmann-xy
- louris-kontou-3296
+DESCRIPTION:https://loch-wuppertal.de/programm/kalender/volkmann-xylouris-
+ kontou-3296
 LOCATION:Loch\, Wuppertal
 URL:https://loch-wuppertal.de/programm/kalender/volkmann-xylouris-kontou-3
  296
@@ -480,10 +462,9 @@ BEGIN:VEVENT
 SUMMARY:Kira Linn
 DTSTART:20270324T190000Z
 DTEND:20270324T210000Z
-DTSTAMP:20261208T164424Z
+DTSTAMP:20261209T185851Z
 UID:aecefef47140@event-collector
-DESCRIPTION:Musik\nhttps://loch-wuppertal.de/programm/kalender/kira-linn-3
- 102
+DESCRIPTION:https://loch-wuppertal.de/programm/kalender/kira-linn-3102
 LOCATION:Loch\, Wuppertal
 URL:https://loch-wuppertal.de/programm/kalender/kira-linn-3102
 END:VEVENT
@@ -491,21 +472,30 @@ BEGIN:VEVENT
 SUMMARY:Marvin Hoffmann
 DTSTART:20270408T180000Z
 DTEND:20270408T200000Z
-DTSTAMP:20261208T164424Z
+DTSTAMP:20261209T185851Z
 UID:46f882ab7598@event-collector
-DESCRIPTION:Salon Knallenfalls. Marvin Hoffmann\nhttps://loch-wuppertal.de
- /programm/kalender/marvin-hoffmann-3213
+DESCRIPTION:Salon Knallenfalls\nhttps://loch-wuppertal.de/programm/kalende
+ r/marvin-hoffmann-3213
 LOCATION:Loch\, Wuppertal
 URL:https://loch-wuppertal.de/programm/kalender/marvin-hoffmann-3213
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lychee Lassi
+DTSTART:20270417T180000Z
+DTEND:20270417T200000Z
+DTSTAMP:20261209T185851Z
+UID:112e67e7e157@event-collector
+DESCRIPTION:https://loch-wuppertal.de/programm/kalender/lychee-lassi-3058
+LOCATION:Loch\, Wuppertal
+URL:https://loch-wuppertal.de/programm/kalender/lychee-lassi-3058
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Rebecca Pap
 DTSTART:20270418T180000Z
 DTEND:20270418T200000Z
-DTSTAMP:20261208T164424Z
+DTSTAMP:20261209T185851Z
 UID:78f519e4a7a8@event-collector
-DESCRIPTION:Comedy\nhttps://loch-wuppertal.de/programm/kalender/rebecca-pa
- p-3109
+DESCRIPTION:https://loch-wuppertal.de/programm/kalender/rebecca-pap-3109
 LOCATION:Loch\, Wuppertal
 URL:https://loch-wuppertal.de/programm/kalender/rebecca-pap-3109
 END:VEVENT
@@ -513,9 +503,9 @@ BEGIN:VEVENT
 SUMMARY:KIND
 DTSTART:20270512T180000Z
 DTEND:20270512T200000Z
-DTSTAMP:20261208T164424Z
+DTSTAMP:20261209T185851Z
 UID:4377de547a00@event-collector
-DESCRIPTION:Musik\nhttps://loch-wuppertal.de/programm/kalender/kind-2983
+DESCRIPTION:https://loch-wuppertal.de/programm/kalender/kind-2983
 LOCATION:Loch\, Wuppertal
 URL:https://loch-wuppertal.de/programm/kalender/kind-2983
 END:VEVENT
@@ -523,10 +513,9 @@ BEGIN:VEVENT
 SUMMARY:Yumi Ito
 DTSTART:20270514T180000Z
 DTEND:20270514T200000Z
-DTSTAMP:20261208T164424Z
+DTSTAMP:20261209T185851Z
 UID:e0ed1d08ffa9@event-collector
-DESCRIPTION:Musik\nhttps://loch-wuppertal.de/programm/kalender/yumi-ito-30
- 20
+DESCRIPTION:https://loch-wuppertal.de/programm/kalender/yumi-ito-3020
 LOCATION:Loch\, Wuppertal
 URL:https://loch-wuppertal.de/programm/kalender/yumi-ito-3020
 END:VEVENT

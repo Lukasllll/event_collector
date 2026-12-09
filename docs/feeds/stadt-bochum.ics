@@ -5,7 +5,7 @@ BEGIN:VEVENT
 SUMMARY:Waveland
 DTSTART:20261212T190000Z
 DTEND:20261212T210000Z
-DTSTAMP:20261208T164424Z
+DTSTAMP:20261209T185851Z
 UID:3634d818e2ef@event-collector
 DESCRIPTION:Konzert\, Rock | Electronic\nhttps://rottstr5-theater.de/wavel
  and.html
@@ -16,7 +16,7 @@ BEGIN:VEVENT
 SUMMARY:Schuld und Sühne
 DTSTART:20261213T183000Z
 DTEND:20261213T203000Z
-DTSTAMP:20261208T164424Z
+DTSTAMP:20261209T185851Z
 UID:32afa4eb940d@event-collector
 DESCRIPTION:Nach F. M. Dostojewski | Regie Martina Van Boxen & Alexander R
  itter. Ausverkauft.\nhttps://rottstr5-theater.de/schuld-und-s%C3%BChne.htm
@@ -28,7 +28,7 @@ BEGIN:VEVENT
 SUMMARY:Das große Heft
 DTSTART:20261218T183000Z
 DTEND:20261218T203000Z
-DTSTAMP:20261208T164424Z
+DTSTAMP:20261209T185851Z
 UID:9a5b4927fa02@event-collector
 DESCRIPTION:von Ágota Kristóf | Regie Martina van Boxen\nhttps://rottstr
  5-theater.de/das-grosse-heft.html
