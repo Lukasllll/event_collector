@@ -5,7 +5,7 @@ BEGIN:VEVENT
 SUMMARY:Erwin-Kostedde-Kickerturnier 2026
 DTSTART:20261218T183000Z
 DTEND:20261218T203000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:cc52c6857db4@event-collector
 DESCRIPTION:https://www.pelmke.de/veranstaltungen/kickerturnier-2026/
 LOCATION:Pelmke\, Hagen
@@ -15,7 +15,7 @@ BEGIN:VEVENT
 SUMMARY:Mit »Pelmke kulinarisch« um die Welt – Ägypten
 DTSTART:20261220T170000Z
 DTEND:20261220T190000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:a80fe59c05b6@event-collector
 DESCRIPTION:https://www.pelmke.de/veranstaltungen/mit-pelmke-kulinarisch-u
  m-die-welt-aegypten/
@@ -24,22 +24,13 @@ URL:https://www.pelmke.de/veranstaltungen/mit-pelmke-kulinarisch-um-die-we
  lt-aegypten/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Blau unterm Baum
-DTSTART:20261223T210000Z
-DTEND:20261223T230000Z
-DTSTAMP:20261209T185851Z
-UID:0c15dd816ba0@event-collector
-DESCRIPTION:https://www.pelmke.de/veranstaltungen/blau-unterm-baum/
-LOCATION:Pelmke\, Hagen
-URL:https://www.pelmke.de/veranstaltungen/blau-unterm-baum/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:F(L)OCHMARKT
 DTSTART:20270110T110000Z
 DTEND:20270110T130000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:3d44dd904528@event-collector
-DESCRIPTION:https://loch-wuppertal.de/programm/kalender/f-l-ochmarkt-3214
+DESCRIPTION:Markt\nhttps://loch-wuppertal.de/programm/kalender/f-l-ochmark
+ t-3214
 LOCATION:Loch\, Wuppertal
 URL:https://loch-wuppertal.de/programm/kalender/f-l-ochmarkt-3214
 END:VEVENT
@@ -47,10 +38,10 @@ BEGIN:VEVENT
 SUMMARY:SCHALL & LOCH Plattenbörse
 DTSTART:20270124T100000Z
 DTEND:20270124T120000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:86d4c88ac243@event-collector
-DESCRIPTION:Talsounds\nhttps://loch-wuppertal.de/programm/kalender/schall-
- loch-plattenboerse-3224
+DESCRIPTION:Talsounds\, Markt\nhttps://loch-wuppertal.de/programm/kalender
+ /schall-loch-plattenboerse-3224
 LOCATION:Loch\, Wuppertal
 URL:https://loch-wuppertal.de/programm/kalender/schall-loch-plattenboerse-
  3224
@@ -59,7 +50,7 @@ BEGIN:VEVENT
 SUMMARY:Nightflow Markt – Nachttrödel
 DTSTART:20270306T170000Z
 DTEND:20270306T190000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:f6269084ad8b@event-collector
 DESCRIPTION:https://www.pelmke.de/veranstaltungen/nightflow-markt-nachttro
  edel-5/

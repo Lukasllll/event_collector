@@ -2,23 +2,10 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//event-collector//DE
 BEGIN:VEVENT
-SUMMARY:Graz 2026 – eine andere Kommunalpolitik ist möglich
-DTSTART:20261209T180000Z
-DTEND:20261209T200000Z
-DTSTAMP:20261209T185851Z
-UID:0376ab6d9333@event-collector
-DESCRIPTION:eine andere Kommunalpolitik ist möglich | Vortrag von und mit
-  attac Hagen\nhttps://www.pelmke.de/veranstaltungen/graz-2026-eine-andere-
- kommunalpolitik-ist-moeglich-vortrag-von-und-mit-attac-hagen/
-LOCATION:Pelmke\, Hagen
-URL:https://www.pelmke.de/veranstaltungen/graz-2026-eine-andere-kommunalpo
- litik-ist-moeglich-vortrag-von-und-mit-attac-hagen/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Ein bisschen Baum muss sein
+SUMMARY:[entfällt?] Ein bisschen Baum muss sein
 DTSTART:20261210T183000Z
 DTEND:20261210T203000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:a7a1ff828460@event-collector
 DESCRIPTION:https://theaterandervolme.de/event/ein-bisschen-baum-muss-sein
  /
@@ -29,7 +16,7 @@ BEGIN:VEVENT
 SUMMARY:Der Klangteppich – Musik\, live und improvisiert
 DTSTART:20261210T190000Z
 DTEND:20261210T210000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:425862258d2c@event-collector
 DESCRIPTION:Musik\, live und improvisiert\nhttps://www.pelmke.de/veranstal
  tungen/der-klangteppich-musik-live-und-improvisiert-10/
@@ -41,7 +28,7 @@ BEGIN:VEVENT
 SUMMARY:abschied & Neuanfang
 DTSTART:20261211T180000Z
 DTEND:20261211T200000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:7ac550485064@event-collector
 DESCRIPTION:In den letzten drei Jahren ist viel passiert. Wir haben das Wi
  rrWarr gemeinsam zu einem Ort gemacht\, an dem wir uns wohlfühlen\, uns a
@@ -55,7 +42,7 @@ BEGIN:VEVENT
 SUMMARY:Der Mörder war es!
 DTSTART:20261211T183000Z
 DTEND:20261211T203000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:1abb5f2fd3bc@event-collector
 DESCRIPTION:https://theaterandervolme.de/event/der-moerder-war-es-4/
 LOCATION:Theater an der Volme\, Hagen
@@ -65,7 +52,7 @@ BEGIN:VEVENT
 SUMMARY:Rockpalast Revival 2.0
 DTSTART:20261211T190000Z
 DTEND:20261211T210000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:6fec57885be4@event-collector
 DESCRIPTION:Das Rockpalast Revival 2.0 kommt zurück! Am 11.12.2026 im Kul
  turzentrum [...]\nhttps://werkhof-kulturzentrum.de/event/rockpalast-reviva
@@ -77,7 +64,7 @@ BEGIN:VEVENT
 SUMMARY:StandUp-Comedy
 DTSTART:20261211T190000Z
 DTEND:20261211T210000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:52b0b6a002ae@event-collector
 DESCRIPTION:https://www.pelmke.de/veranstaltungen/standup-comedy-5/
 LOCATION:Pelmke\, Hagen
@@ -87,7 +74,7 @@ BEGIN:VEVENT
 SUMMARY:United on the Rock 12-12-2026
 DTSTART:20261212T180000Z
 DTEND:20261212T200000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:4bc42ed99449@event-collector
 DESCRIPTION:UNITED ON THE ROCK – ROCK\, METAL & SANDKUNST Vier [...]\nht
  tps://werkhof-kulturzentrum.de/event/united-on-the-rock-12-12-2026/
@@ -98,7 +85,7 @@ BEGIN:VEVENT
 SUMMARY:Charles Dickens
 DTSTART:20261212T183000Z
 DTEND:20261212T203000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:398a1acd491e@event-collector
 DESCRIPTION:https://theaterandervolme.de/event/charles-dickens-1/
 LOCATION:Theater an der Volme\, Hagen
@@ -108,10 +95,10 @@ BEGIN:VEVENT
 SUMMARY:Kneipenkonzert Kasra & Jules
 DTSTART:20261212T190000Z
 DTEND:20261212T210000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:d3b7e7625070@event-collector
-DESCRIPTION:Kneipenkonzert\nhttps://www.pelmke.de/veranstaltungen/kneipenk
- onzert-kasra-jules/
+DESCRIPTION:https://www.pelmke.de/veranstaltungen/kneipenkonzert-kasra-jul
+ es/
 LOCATION:Pelmke\, Hagen
 URL:https://www.pelmke.de/veranstaltungen/kneipenkonzert-kasra-jules/
 END:VEVENT
@@ -119,7 +106,7 @@ BEGIN:VEVENT
 SUMMARY:[entfällt?] Charles Dickens
 DTSTART:20261213T170000Z
 DTEND:20261213T190000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:712faf0663d2@event-collector
 DESCRIPTION:https://theaterandervolme.de/event/charles-dickens-2/
 LOCATION:Theater an der Volme\, Hagen
@@ -129,7 +116,7 @@ BEGIN:VEVENT
 SUMMARY:Bleib auf dem Teppich
 DTSTART:20261216T190000Z
 DTEND:20261216T210000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:e0c2e2ae3282@event-collector
 DESCRIPTION:Rap-Open-Mic in der Kneipe\nhttps://www.pelmke.de/veranstaltun
  gen/bleib-auf-dem-teppich-rap-open-mic-in-der-kneipe-6/
@@ -141,7 +128,7 @@ BEGIN:VEVENT
 SUMMARY:PreWeekend am 17.12.2026
 DTSTART:20261217T170000Z
 DTEND:20261217T190000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:5d7d13c686d5@event-collector
 DESCRIPTION:PREWEEKEND IM WERKHOF Der Donnerstag hat gefehlt. Jetzt nicht 
  mehr. [...]\nhttps://werkhof-kulturzentrum.de/event/preweekend-am-17-12-20
@@ -153,7 +140,7 @@ BEGIN:VEVENT
 SUMMARY:Kneipenquiz – Demokratie am Tresen
 DTSTART:20261217T190000Z
 DTEND:20261217T210000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:7ea89a0e93da@event-collector
 DESCRIPTION:Demokratie am Tresen\nhttps://www.pelmke.de/veranstaltungen/kn
  eipenquiz-demokratie-am-tresen-4/
@@ -165,7 +152,7 @@ BEGIN:VEVENT
 SUMMARY:Erwin-Kostedde-Kickerturnier 2026
 DTSTART:20261218T183000Z
 DTEND:20261218T203000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:cc52c6857db4@event-collector
 DESCRIPTION:https://www.pelmke.de/veranstaltungen/kickerturnier-2026/
 LOCATION:Pelmke\, Hagen
@@ -175,7 +162,7 @@ BEGIN:VEVENT
 SUMMARY:Sketch Comedy Club 2.0
 DTSTART:20261218T183000Z
 DTEND:20261218T203000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:23b84073bdf0@event-collector
 DESCRIPTION:https://theaterandervolme.de/event/sketch-comedy-club-2-0-2-2-
  4/
@@ -186,7 +173,7 @@ BEGIN:VEVENT
 SUMMARY:Kilkenny Bastards am 18.12.2026
 DTSTART:20261218T190000Z
 DTEND:20261218T210000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:83eb4188b4f9@event-collector
 DESCRIPTION:KILKENNY BASTARDS – IRISH FOLK PUNK LIVE! Am 18. Dezember [.
  ..]\nhttps://werkhof-kulturzentrum.de/event/kilkenny-bastards-am-18-12-202
@@ -199,7 +186,7 @@ BEGIN:VEVENT
 SUMMARY:FROSTBEULEN & FAMILIENGLÜCK
 DTSTART:20261219T183000Z
 DTEND:20261219T203000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:78d59e71d44f@event-collector
 DESCRIPTION:https://theaterandervolme.de/event/frostbeulen-familienglueck-
  3/
@@ -210,7 +197,7 @@ BEGIN:VEVENT
 SUMMARY:Soul Invaders / Tuffi Slippers / Putrid Cave / tba
 DTSTART:20261219T183000Z
 DTEND:20261219T203000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:3b548bf3b4b9@event-collector
 DESCRIPTION:https://www.pelmke.de/veranstaltungen/soul-invaders-tuffi-slip
  pers-the-mad-moiselles-putrid-cave/
@@ -222,7 +209,7 @@ BEGIN:VEVENT
 SUMMARY:CountryRock Night – Jahresabschluss mit Siiri am 19.12.2026
 DTSTART:20261219T190000Z
 DTEND:20261219T210000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:f842c26cda89@event-collector
 DESCRIPTION:CountryRock Night - Jahresabschluss mit Siiri - Wenn ehrliche 
  Songs [...]\nhttps://werkhof-kulturzentrum.de/event/countryrock-jahresabsc
@@ -235,7 +222,7 @@ BEGIN:VEVENT
 SUMMARY:Charles Dickens
 DTSTART:20261220T170000Z
 DTEND:20261220T190000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:014c930fe7e6@event-collector
 DESCRIPTION:https://theaterandervolme.de/event/charles-dickens-3/
 LOCATION:Theater an der Volme\, Hagen
@@ -245,7 +232,7 @@ BEGIN:VEVENT
 SUMMARY:Mit »Pelmke kulinarisch« um die Welt – Ägypten
 DTSTART:20261220T170000Z
 DTEND:20261220T190000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:a80fe59c05b6@event-collector
 DESCRIPTION:https://www.pelmke.de/veranstaltungen/mit-pelmke-kulinarisch-u
  m-die-welt-aegypten/
@@ -257,7 +244,7 @@ BEGIN:VEVENT
 SUMMARY:Blau unterm Baum
 DTSTART:20261223T210000Z
 DTEND:20261223T230000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:0c15dd816ba0@event-collector
 DESCRIPTION:https://www.pelmke.de/veranstaltungen/blau-unterm-baum/
 LOCATION:Pelmke\, Hagen
@@ -267,7 +254,7 @@ BEGIN:VEVENT
 SUMMARY:Weihnachtsausklang in der Werkhof-Kneipe
 DTSTART:20261226T190000Z
 DTEND:20261226T210000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:38b5d451846b@event-collector
 DESCRIPTION:Ho\, ho\, ho – Schluss mit stiller Nacht! Am 26. [...]\nhttp
  s://werkhof-kulturzentrum.de/event/weihnachtsausklang-in-der-werkhof-kneip
@@ -280,7 +267,7 @@ BEGIN:VEVENT
 SUMMARY:Leselounge im Kinocafé
 DTSTART:20261227T140000Z
 DTEND:20261227T160000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:64b3251aa67d@event-collector
 DESCRIPTION:https://www.pelmke.de/veranstaltungen/leselounge-im-kinocafe-6
  /
@@ -291,7 +278,7 @@ BEGIN:VEVENT
 SUMMARY:DRECKSACK – musikalische Lesung mit Damian Copp & Sven Söhnchen
 DTSTART:20261228T183000Z
 DTEND:20261228T203000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:0e2bddbb4786@event-collector
 DESCRIPTION:musikalische Lesung mit Damian Copp & Sven Söhnchen\nhttps://
  www.pelmke.de/veranstaltungen/drecksack-musikalische-lesung-mit-damian-cop
@@ -304,7 +291,7 @@ BEGIN:VEVENT
 SUMMARY:Das Beste kommt zum Schluss
 DTSTART:20261231T170000Z
 DTEND:20261231T190000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:971434666363@event-collector
 DESCRIPTION:https://theaterandervolme.de/event/das-beste-kommt-zum-schluss
  /
@@ -315,7 +302,7 @@ BEGIN:VEVENT
 SUMMARY:Das Beste kommt zum Schluss
 DTSTART:20261231T200000Z
 DTEND:20261231T220000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:7b9f10b712c0@event-collector
 DESCRIPTION:https://theaterandervolme.de/event/das-beste-kommt-zum-schluss
  -2/
@@ -326,7 +313,7 @@ BEGIN:VEVENT
 SUMMARY:Nevermind 2026 – here’s 2027
 DTSTART:20261231T210000Z
 DTEND:20261231T230000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:7107de0f84dd@event-collector
 DESCRIPTION:https://www.pelmke.de/veranstaltungen/nevermind-2026-heres-202
  7/
@@ -337,7 +324,7 @@ BEGIN:VEVENT
 SUMMARY:4Music Night
 DTSTART:20270107T191500Z
 DTEND:20270107T211500Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:39fbc07465ca@event-collector
 DESCRIPTION:Für leidenschaftliche Konzertbesucher\, Musikliebhaber oder e
  infach für alle\, die sich [...]\nhttps://werkhof-kulturzentrum.de/event/
@@ -349,7 +336,7 @@ BEGIN:VEVENT
 SUMMARY:VON WELT – Adrenalin Tour 2027 am 09-01-2027
 DTSTART:20270109T190000Z
 DTEND:20270109T210000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:aa169f5e888e@event-collector
 DESCRIPTION:VON WELT denken Rock neu. Intelligent\, kompromisslos und voll
  er Atmosphäre [...]\nhttps://werkhof-kulturzentrum.de/event/von-welt-adre
@@ -362,7 +349,7 @@ BEGIN:VEVENT
 SUMMARY:Die Physiker – am 15.01.2027
 DTSTART:20270115T180000Z
 DTEND:20270115T200000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:c6412bb52fc5@event-collector
 DESCRIPTION:DIE PHYSIKER – Friedrich Dürrenmatts zeitlos aktueller Klas
  siker Drei Physiker. [...]\nhttps://werkhof-kulturzentrum.de/event/die-phy
@@ -374,7 +361,7 @@ BEGIN:VEVENT
 SUMMARY:Der Mörder war es!
 DTSTART:20270115T183000Z
 DTEND:20270115T203000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:7b856d941a90@event-collector
 DESCRIPTION:https://theaterandervolme.de/event/der-moerder-war-es-4-4-2/
 LOCATION:Theater an der Volme\, Hagen
@@ -384,7 +371,7 @@ BEGIN:VEVENT
 SUMMARY:Die Heinz-Erhardt-Schau
 DTSTART:20270117T170000Z
 DTEND:20270117T190000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:97736d34b300@event-collector
 DESCRIPTION:https://theaterandervolme.de/event/die-heinz-erhardt-schau-10-
  4/
@@ -395,7 +382,7 @@ BEGIN:VEVENT
 SUMMARY:Die Physiker – am 17.01.2027
 DTSTART:20270117T180000Z
 DTEND:20270117T200000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:534b475df5e7@event-collector
 DESCRIPTION:DIE PHYSIKER – Friedrich Dürrenmatts zeitlos aktueller Klas
  siker Drei Physiker. [...]\nhttps://werkhof-kulturzentrum.de/event/die-phy
@@ -407,7 +394,7 @@ BEGIN:VEVENT
 SUMMARY:Die Physiker – am 19.01.2027
 DTSTART:20270119T180000Z
 DTEND:20270119T200000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:410a6da75a84@event-collector
 DESCRIPTION:DIE PHYSIKER – Friedrich Dürrenmatts zeitlos aktueller Klas
  siker Drei Physiker. [...]\nhttps://werkhof-kulturzentrum.de/event/die-phy
@@ -420,10 +407,10 @@ SUMMARY:Ralf Stegner – „Gemeinsame Sicherheit heute“ (GEGEN DEN STRO
  M)
 DTSTART:20270120T180000Z
 DTEND:20270120T200000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:2d8d0c8f1408@event-collector
-DESCRIPTION:https://www.pelmke.de/veranstaltungen/ralf-stegner-gemeinsame-
- sicherheit-heute-gegen-den-strom/
+DESCRIPTION:(GEGEN DEN STROM)\nhttps://www.pelmke.de/veranstaltungen/ralf-
+ stegner-gemeinsame-sicherheit-heute-gegen-den-strom/
 LOCATION:Pelmke\, Hagen
 URL:https://www.pelmke.de/veranstaltungen/ralf-stegner-gemeinsame-sicherhe
  it-heute-gegen-den-strom/
@@ -432,7 +419,7 @@ BEGIN:VEVENT
 SUMMARY:Pott Comedy
 DTSTART:20270120T183000Z
 DTEND:20270120T203000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:943a00d022f3@event-collector
 DESCRIPTION:https://theaterandervolme.de/event/pott-comedy/
 LOCATION:Theater an der Volme\, Hagen
@@ -442,7 +429,7 @@ BEGIN:VEVENT
 SUMMARY:FROSTBEULEN & FAMILIENGLÜCK
 DTSTART:20270122T183000Z
 DTEND:20270122T203000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:71405855fa07@event-collector
 DESCRIPTION:https://theaterandervolme.de/event/frostbeulen-familienglueck-
  3-3/
@@ -453,7 +440,7 @@ BEGIN:VEVENT
 SUMMARY:Beatles on Piano am 22.01.2027
 DTSTART:20270122T190000Z
 DTEND:20270122T210000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:7a136dbfcb54@event-collector
 DESCRIPTION:THE BEATLES ON PIANO Bastian Korn & Band Eine musikalische [..
  .]\nhttps://werkhof-kulturzentrum.de/event/beatles-on-piano-am-22-01-2027/
@@ -464,7 +451,7 @@ BEGIN:VEVENT
 SUMMARY:Sundowner Collective – After Work Party
 DTSTART:20270128T180000Z
 DTEND:20270128T200000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:56d069484319@event-collector
 DESCRIPTION:freestyling w/ inagee\nhttps://www.pelmke.de/veranstaltungen/s
  undowner-collective-after-work-party-freestyling-w-inagee-6/
@@ -476,7 +463,7 @@ BEGIN:VEVENT
 SUMMARY:Jam Session / Open Mic
 DTSTART:20270129T180000Z
 DTEND:20270129T200000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:e9b31ea2b867@event-collector
 DESCRIPTION:Lust auf Musik\, Groove und gute Vibes? In lockerer Atmosphär
  e [...]\nhttps://werkhof-kulturzentrum.de/event/jam-session-open-mic/
@@ -487,7 +474,7 @@ BEGIN:VEVENT
 SUMMARY:Ein Bett im Kornfeld
 DTSTART:20270129T183000Z
 DTEND:20270129T203000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:b03e075f7810@event-collector
 DESCRIPTION:https://theaterandervolme.de/event/ein-bett-im-kornfeld-1/
 LOCATION:Theater an der Volme\, Hagen
@@ -497,7 +484,7 @@ BEGIN:VEVENT
 SUMMARY:[entfällt?] FRANK’S WHITE CANVAS // Support: Neue Paranoia
 DTSTART:20270129T183000Z
 DTEND:20270129T203000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:5936231e39f5@event-collector
 DESCRIPTION:Support: Neue Paranoia\nhttps://www.pelmke.de/veranstaltungen/
  franks-white-canvas-support-neue-paranoia/
@@ -509,7 +496,7 @@ BEGIN:VEVENT
 SUMMARY:FRANK’S WHITE CANVAS
 DTSTART:20270129T190000Z
 DTEND:20270129T210000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:126af586af6a@event-collector
 DESCRIPTION:Support: Neue Paranoia\nhttps://www.pelmke.de/veranstaltungen/
  franks-white-canvas-support-neue-paranoia/
@@ -521,7 +508,7 @@ BEGIN:VEVENT
 SUMMARY:Sons of Odin am 30.01.2027
 DTSTART:20270130T190000Z
 DTEND:20270130T210000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:a65eb84d240a@event-collector
 DESCRIPTION:SONS OF ODIN – A Tribute to Manowar Wenn epischer [...]\nhtt
  ps://werkhof-kulturzentrum.de/event/sons-of-odin-am-30-01-2027/
@@ -532,7 +519,7 @@ BEGIN:VEVENT
 SUMMARY:Auf der Vespa nach Rimini
 DTSTART:20270131T170000Z
 DTEND:20270131T190000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:db524eb169d4@event-collector
 DESCRIPTION:https://theaterandervolme.de/event/auf-der-vespa-nach-rimini-1
  4-4-3/
@@ -543,7 +530,7 @@ BEGIN:VEVENT
 SUMMARY:Friedel Hiersenkötter
 DTSTART:20270204T183000Z
 DTEND:20270204T203000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:325977cd3148@event-collector
 DESCRIPTION:https://theaterandervolme.de/event/friedel-hiersenkoetter-2-2-
  2-2/
@@ -554,7 +541,7 @@ BEGIN:VEVENT
 SUMMARY:4Music Night
 DTSTART:20270204T191500Z
 DTEND:20270204T211500Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:c379fc899123@event-collector
 DESCRIPTION:Für leidenschaftliche Konzertbesucher\, Musikliebhaber oder e
  infach für alle\, die sich [...]\nhttps://werkhof-kulturzentrum.de/event/
@@ -566,7 +553,7 @@ BEGIN:VEVENT
 SUMMARY:Let's Party!
 DTSTART:20270205T183000Z
 DTEND:20270205T203000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:665472019c4d@event-collector
 DESCRIPTION:https://theaterandervolme.de/event/lets-party-1/
 LOCATION:Theater an der Volme\, Hagen
@@ -576,7 +563,7 @@ BEGIN:VEVENT
 SUMMARY:Sketch Comedy Club 2.0
 DTSTART:20270206T183000Z
 DTEND:20270206T203000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:92e46ee49212@event-collector
 DESCRIPTION:https://theaterandervolme.de/event/sketch-comedy-club-2-0-2-2-
  2/
@@ -587,7 +574,7 @@ BEGIN:VEVENT
 SUMMARY:FROSTBEULEN & FAMILIENGLÜCK
 DTSTART:20270212T183000Z
 DTEND:20270212T203000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:ba08278d7aee@event-collector
 DESCRIPTION:https://theaterandervolme.de/event/frostbeulen-familienglueck-
  3-1/
@@ -598,7 +585,7 @@ BEGIN:VEVENT
 SUMMARY:Ersatztermin Katy Wirtz mit Band am 12.02.2027
 DTSTART:20270212T190000Z
 DTEND:20270212T210000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:cb789116ef72@event-collector
 DESCRIPTION:ACHTUNG\, Ersatztermin für den 07.11.2026 Die Tickets behalte
  n ihre Gültigkeit! [...]\nhttps://werkhof-kulturzentrum.de/event/katy-wir
@@ -610,7 +597,7 @@ BEGIN:VEVENT
 SUMMARY:Honig im Kopf
 DTSTART:20270213T183000Z
 DTEND:20270213T203000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:006d3c2fca4f@event-collector
 DESCRIPTION:https://theaterandervolme.de/event/honig-im-kopf/
 LOCATION:Theater an der Volme\, Hagen
@@ -620,7 +607,7 @@ BEGIN:VEVENT
 SUMMARY:Wait for June am 13.02.2027
 DTSTART:20270213T190000Z
 DTEND:20270213T210000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:f8d2b61044ff@event-collector
 DESCRIPTION:Vielseitiger und detailreicher denn je wandelt die Band Wait F
  or [...]\nhttps://werkhof-kulturzentrum.de/event/wait-for-june-am-13-02-20
@@ -632,7 +619,7 @@ BEGIN:VEVENT
 SUMMARY:Irgendwas mit Liebe
 DTSTART:20270214T170000Z
 DTEND:20270214T190000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:6d1ec8b432da@event-collector
 DESCRIPTION:https://theaterandervolme.de/event/irgendwas-mit-liebe/
 LOCATION:Theater an der Volme\, Hagen
@@ -642,7 +629,7 @@ BEGIN:VEVENT
 SUMMARY:Pott Comedy
 DTSTART:20270217T183000Z
 DTEND:20270217T203000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:f1a2c2227a7e@event-collector
 DESCRIPTION:https://theaterandervolme.de/event/pott-comedy-2/
 LOCATION:Theater an der Volme\, Hagen
@@ -652,7 +639,7 @@ BEGIN:VEVENT
 SUMMARY:[entfällt?] Mother Black Cat
 DTSTART:20270219T190000Z
 DTEND:20270219T210000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:5a25c676c73e@event-collector
 DESCRIPTION:Mother Black Cat – Alternative Rock mit Leidenschaft und ord
  entlich [...]\nhttps://werkhof-kulturzentrum.de/event/mother-black-cat/
@@ -663,7 +650,7 @@ BEGIN:VEVENT
 SUMMARY:Achtsam morden!
 DTSTART:20270220T183000Z
 DTEND:20270220T203000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:8eba9aca8585@event-collector
 DESCRIPTION:Premiere\nhttps://theaterandervolme.de/event/achtsam-morden/
 LOCATION:Theater an der Volme\, Hagen
@@ -673,7 +660,7 @@ BEGIN:VEVENT
 SUMMARY:Ballern Ratjada
 DTSTART:20270220T190000Z
 DTEND:20270220T210000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:39ee13d299f1@event-collector
 DESCRIPTION:https://www.pelmke.de/veranstaltungen/ballern-ratjada-2/
 LOCATION:Pelmke\, Hagen
@@ -683,7 +670,7 @@ BEGIN:VEVENT
 SUMMARY:Mother Black Cat am 20.02.2027
 DTSTART:20270220T190000Z
 DTEND:20270220T210000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:ce029aeefc4f@event-collector
 DESCRIPTION:Mother Black Cat – Alternative Rock mit Leidenschaft und ord
  entlich [...]\nhttps://werkhof-kulturzentrum.de/event/mother-black-cat/
@@ -694,7 +681,7 @@ BEGIN:VEVENT
 SUMMARY:Achtsam morden!
 DTSTART:20270221T183000Z
 DTEND:20270221T203000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:7afce702c70a@event-collector
 DESCRIPTION:https://theaterandervolme.de/event/achtsam-morden-3/
 LOCATION:Theater an der Volme\, Hagen
@@ -704,7 +691,7 @@ BEGIN:VEVENT
 SUMMARY:Sundowner Collective – After Work Party
 DTSTART:20270225T180000Z
 DTEND:20270225T200000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:a2fd1a96a40d@event-collector
 DESCRIPTION:freestyling w/ inagee\nhttps://www.pelmke.de/veranstaltungen/s
  undowner-collective-after-work-party-freestyling-w-inagee-10/
@@ -716,7 +703,7 @@ BEGIN:VEVENT
 SUMMARY:Hagen Weltweit Show
 DTSTART:20270225T183000Z
 DTEND:20270225T203000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:d614b6c80ec6@event-collector
 DESCRIPTION:Wenn das Kaff zum Kosmos wird.\nhttps://theaterandervolme.de/e
  vent/martin-quilitz-praesentiert-westfalen-weltweit-geschichten-ueber-west
@@ -729,7 +716,7 @@ BEGIN:VEVENT
 SUMMARY:Der Mörder war es!
 DTSTART:20270226T183000Z
 DTEND:20270226T203000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:38a835d30a09@event-collector
 DESCRIPTION:https://theaterandervolme.de/event/der-moerder-war-es-4-4-3/
 LOCATION:Theater an der Volme\, Hagen
@@ -739,7 +726,7 @@ BEGIN:VEVENT
 SUMMARY:QUICHOTTE „Guter Dinge“
 DTSTART:20270226T190000Z
 DTEND:20270226T210000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:391b60045fed@event-collector
 DESCRIPTION:https://www.pelmke.de/veranstaltungen/quichotte-guter-dinge/
 LOCATION:Pelmke\, Hagen
@@ -749,7 +736,7 @@ BEGIN:VEVENT
 SUMMARY:Deutschland\, mon amour
 DTSTART:20270227T183000Z
 DTEND:20270227T203000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:fc3298eb5782@event-collector
 DESCRIPTION:https://theaterandervolme.de/event/deutschland-mon-amour/
 LOCATION:Theater an der Volme\, Hagen
@@ -759,7 +746,7 @@ BEGIN:VEVENT
 SUMMARY:John Fogerty Coveration & King/Bon
 DTSTART:20270227T190000Z
 DTEND:20270227T210000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:0fab2d653fa6@event-collector
 DESCRIPTION:Zwei Legenden. Zwei Bands. Eine Nacht voller Rockgeschichte! F
  reut euch [...]\nhttps://werkhof-kulturzentrum.de/event/john-fogerty-cover
@@ -772,7 +759,7 @@ BEGIN:VEVENT
 SUMMARY:4Music Night
 DTSTART:20270304T191500Z
 DTEND:20270304T211500Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:ee69596d3a20@event-collector
 DESCRIPTION:Für leidenschaftliche Konzertbesucher\, Musikliebhaber oder e
  infach für alle\, die sich [...]\nhttps://werkhof-kulturzentrum.de/event/
@@ -784,7 +771,7 @@ BEGIN:VEVENT
 SUMMARY:TANKRED LERCH liest
 DTSTART:20270305T183000Z
 DTEND:20270305T203000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:d55248ba030d@event-collector
 DESCRIPTION:https://theaterandervolme.de/event/tankred-lerch-liest/
 LOCATION:Theater an der Volme\, Hagen
@@ -794,7 +781,7 @@ BEGIN:VEVENT
 SUMMARY:Nightflow Markt – Nachttrödel
 DTSTART:20270306T170000Z
 DTEND:20270306T190000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:f6269084ad8b@event-collector
 DESCRIPTION:https://www.pelmke.de/veranstaltungen/nightflow-markt-nachttro
  edel-5/
@@ -805,7 +792,7 @@ BEGIN:VEVENT
 SUMMARY:FROSTBEULEN & FAMILIENGLÜCK
 DTSTART:20270306T183000Z
 DTEND:20270306T203000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:8c70b24b33a3@event-collector
 DESCRIPTION:https://theaterandervolme.de/event/frostbeulen-familienglueck-
  3-2/
@@ -816,7 +803,7 @@ BEGIN:VEVENT
 SUMMARY:Auf der Vespa nach Rimini
 DTSTART:20270307T170000Z
 DTEND:20270307T190000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:59bb80d6f83a@event-collector
 DESCRIPTION:https://theaterandervolme.de/event/auf-der-vespa-nach-rimini-1
  4-4-1/
@@ -827,7 +814,7 @@ BEGIN:VEVENT
 SUMMARY:Ein Bett im Kornfeld
 DTSTART:20270312T183000Z
 DTEND:20270312T203000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:200be40d9c66@event-collector
 DESCRIPTION:https://theaterandervolme.de/event/ein-bett-im-kornfeld-2/
 LOCATION:Theater an der Volme\, Hagen
@@ -837,7 +824,7 @@ BEGIN:VEVENT
 SUMMARY:Brute Force and Ignorance
 DTSTART:20270312T190000Z
 DTEND:20270312T210000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:07788ad5c570@event-collector
 DESCRIPTION:BRUTE FORCE AND IGNORANCE – A Tribute to Rory Gallagher [...
  ]\nhttps://werkhof-kulturzentrum.de/event/brute-force-and-ignorance/
@@ -848,7 +835,7 @@ BEGIN:VEVENT
 SUMMARY:Marx & Engels intim
 DTSTART:20270313T183000Z
 DTEND:20270313T203000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:bf74bfb9e26e@event-collector
 DESCRIPTION:https://theaterandervolme.de/event/marx-engels-intim/
 LOCATION:Theater an der Volme\, Hagen
@@ -858,7 +845,7 @@ BEGIN:VEVENT
 SUMMARY:Edelweiss
 DTSTART:20270313T190000Z
 DTEND:20270313T210000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:ca27fc611135@event-collector
 DESCRIPTION:Edelweiss ist eine AC/DC-Coverband aus Rheinland-Pfalz\, die m
  an – wie [...]\nhttps://werkhof-kulturzentrum.de/event/edelweiss/
@@ -869,7 +856,7 @@ BEGIN:VEVENT
 SUMMARY:Achtsam morden!
 DTSTART:20270314T170000Z
 DTEND:20270314T190000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:88fe00f6f91c@event-collector
 DESCRIPTION:https://theaterandervolme.de/event/achtsam-morden-1/
 LOCATION:Theater an der Volme\, Hagen
@@ -879,7 +866,7 @@ BEGIN:VEVENT
 SUMMARY:THEOCRACY – GRAND MOSAIC TOUR 2027 – Special Guest: SUNBURST
 DTSTART:20270314T180000Z
 DTEND:20270314T200000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:f515843593b4@event-collector
 DESCRIPTION:THEOCRACY – GRAND MOSAIC TOUR 2027 – Special Guest: SUNBUR
  ST [...]\nhttps://werkhof-kulturzentrum.de/event/theocracy-grand-mosaic-to
@@ -892,7 +879,7 @@ BEGIN:VEVENT
 SUMMARY:Pott Comedy
 DTSTART:20270317T183000Z
 DTEND:20270317T203000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:b618e42bf6af@event-collector
 DESCRIPTION:https://theaterandervolme.de/event/pott-comedy-3/
 LOCATION:Theater an der Volme\, Hagen
@@ -902,7 +889,7 @@ BEGIN:VEVENT
 SUMMARY:Der letzte der feurigen Liebhaber
 DTSTART:20270319T183000Z
 DTEND:20270319T203000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:0240530bb77e@event-collector
 DESCRIPTION:Premiere\nhttps://theaterandervolme.de/event/der-letzte-der-fe
  urigen-liebhaber/
@@ -913,7 +900,7 @@ BEGIN:VEVENT
 SUMMARY:Let's Party!
 DTSTART:20270320T183000Z
 DTEND:20270320T203000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:47ee004f47bc@event-collector
 DESCRIPTION:https://theaterandervolme.de/event/lets-party-2/
 LOCATION:Theater an der Volme\, Hagen
@@ -923,7 +910,7 @@ BEGIN:VEVENT
 SUMMARY:Der letzte der feurigen Liebhaber
 DTSTART:20270321T170000Z
 DTEND:20270321T190000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:60a10a951892@event-collector
 DESCRIPTION:https://theaterandervolme.de/event/der-letzte-der-feurigen-lie
  bhaber-2/
@@ -935,7 +922,7 @@ BEGIN:VEVENT
 SUMMARY:Fools Garden am 24.03.2027
 DTSTART:20270324T190000Z
 DTEND:20270324T210000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:1024c841faad@event-collector
 DESCRIPTION:Nach „Dish Of The Day“ geht die Reise weiter\, zurück [..
  .]\nhttps://werkhof-kulturzentrum.de/event/foolsgarden/
@@ -946,7 +933,7 @@ BEGIN:VEVENT
 SUMMARY:Sundowner Collective – After Work Party
 DTSTART:20270325T180000Z
 DTEND:20270325T200000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:8c7cca35467d@event-collector
 DESCRIPTION:freestyling w/ inagee\nhttps://www.pelmke.de/veranstaltungen/s
  undowner-collective-after-work-party-freestyling-w-inagee-11/
@@ -958,7 +945,7 @@ BEGIN:VEVENT
 SUMMARY:4Music Night
 DTSTART:20270401T181500Z
 DTEND:20270401T201500Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:184a77a18d05@event-collector
 DESCRIPTION:Für leidenschaftliche Konzertbesucher\, Musikliebhaber oder e
  infach für alle\, die sich [...]\nhttps://werkhof-kulturzentrum.de/event/
@@ -970,7 +957,7 @@ BEGIN:VEVENT
 SUMMARY:Black Equinox Festival am 03.04.2027
 DTSTART:20270403T180000Z
 DTEND:20270403T200000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:169e77246474@event-collector
 DESCRIPTION:Genaue Infos folgen! Stehplatz - freie Platzwahl VVK 15 € [.
  ..]\nhttps://werkhof-kulturzentrum.de/event/black-equinox-festival-am-03-0
@@ -983,7 +970,7 @@ BEGIN:VEVENT
 SUMMARY:Pott Comedy
 DTSTART:20270414T173000Z
 DTEND:20270414T193000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:0db92e8f4bc7@event-collector
 DESCRIPTION:https://theaterandervolme.de/event/pott-comedy-4/
 LOCATION:Theater an der Volme\, Hagen
@@ -993,7 +980,7 @@ BEGIN:VEVENT
 SUMMARY:Der letzte der feurigen Liebhaber
 DTSTART:20270416T173000Z
 DTEND:20270416T193000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:ce9eb4013161@event-collector
 DESCRIPTION:https://theaterandervolme.de/event/der-letzte-der-feurigen-lie
  bhaber-2-2/
@@ -1005,7 +992,7 @@ BEGIN:VEVENT
 SUMMARY:Stadtaffen am 16.04.2027
 DTSTART:20270416T180000Z
 DTEND:20270416T200000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:1feaddb5fad3@event-collector
 DESCRIPTION:STADTAFFEN – Die ultimative Tribute-Show für alle Fans von 
  Peter [...]\nhttps://werkhof-kulturzentrum.de/event/stadtaffen-am-16-04-20
@@ -1017,7 +1004,7 @@ BEGIN:VEVENT
 SUMMARY:Achtsam morden!
 DTSTART:20270417T173000Z
 DTEND:20270417T193000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:cc824eecb924@event-collector
 DESCRIPTION:https://theaterandervolme.de/event/achtsam-morden-2/
 LOCATION:Theater an der Volme\, Hagen
@@ -1027,7 +1014,7 @@ BEGIN:VEVENT
 SUMMARY:Auf der Vespa nach Rimini
 DTSTART:20270418T160000Z
 DTEND:20270418T180000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:bc66f77d0eaf@event-collector
 DESCRIPTION:https://theaterandervolme.de/event/auf-der-vespa-nach-rimini-1
  4-4-2/
@@ -1035,10 +1022,22 @@ LOCATION:Theater an der Volme\, Hagen
 URL:https://theaterandervolme.de/event/auf-der-vespa-nach-rimini-14-4-2/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Interaktiver Workshop – „Wer denkt\, wenn die KI antwortet?“
+DTSTART:20270420T170000Z
+DTEND:20270420T190000Z
+DTSTAMP:20261210T205355Z
+UID:40d5a62fb0db@event-collector
+DESCRIPTION:(GEGEN DEN STROM)\nhttps://www.pelmke.de/veranstaltungen/inter
+ aktiver-workshop-wer-denkt-wenn-die-ki-antwortet-gegen-den-strom/
+LOCATION:Pelmke\, Hagen
+URL:https://www.pelmke.de/veranstaltungen/interaktiver-workshop-wer-denkt-
+ wenn-die-ki-antwortet-gegen-den-strom/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Sundowner Collective – After Work Party
 DTSTART:20270422T170000Z
 DTEND:20270422T190000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:10a0dcf50e34@event-collector
 DESCRIPTION:freestyling w/ inagee\nhttps://www.pelmke.de/veranstaltungen/s
  undowner-collective-after-work-party-freestyling-w-inagee-13/
@@ -1050,7 +1049,7 @@ BEGIN:VEVENT
 SUMMARY:Er kam\, sah und sie siegte
 DTSTART:20270423T173000Z
 DTEND:20270423T193000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:a082e94aa6ab@event-collector
 DESCRIPTION:https://theaterandervolme.de/event/er-kam-sah-und-sie-siegte-2
  -2-2/
@@ -1061,7 +1060,7 @@ BEGIN:VEVENT
 SUMMARY:Der Mörder war es!
 DTSTART:20270424T173000Z
 DTEND:20270424T193000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:b1ed7f306a75@event-collector
 DESCRIPTION:https://theaterandervolme.de/event/der-moerder-war-es-4-4-1/
 LOCATION:Theater an der Volme\, Hagen
@@ -1071,7 +1070,7 @@ BEGIN:VEVENT
 SUMMARY:It´s All Pink – Tour 2027
 DTSTART:20270424T180000Z
 DTEND:20270424T200000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:c5233740463e@event-collector
 DESCRIPTION:Die Hagener Tribute-Band „IT’S ALL PiNK“ bringt die grö
  ßten Hits [...]\nhttps://werkhof-kulturzentrum.de/event/its-all-pink-tour
@@ -1083,7 +1082,7 @@ BEGIN:VEVENT
 SUMMARY:Achtsam morden!
 DTSTART:20270430T173000Z
 DTEND:20270430T193000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:beecb9da7dbd@event-collector
 DESCRIPTION:https://theaterandervolme.de/event/achtsam-morden-2-2/
 LOCATION:Theater an der Volme\, Hagen
@@ -1093,7 +1092,7 @@ BEGIN:VEVENT
 SUMMARY:4Music Night
 DTSTART:20270506T060000Z
 DTEND:20270506T080000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:dd74c13a0653@event-collector
 DESCRIPTION:Für leidenschaftliche Konzertbesucher\, Musikliebhaber oder e
  infach für alle\, die sich [...]\nhttps://werkhof-kulturzentrum.de/event/
@@ -1105,7 +1104,7 @@ BEGIN:VEVENT
 SUMMARY:Sundowner Collective – After Work Party
 DTSTART:20270520T170000Z
 DTEND:20270520T190000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:705e48be0a17@event-collector
 DESCRIPTION:freestyling w/ inagee\nhttps://www.pelmke.de/veranstaltungen/s
  undowner-collective-after-work-party-freestyling-w-inagee-14/
@@ -1117,7 +1116,7 @@ BEGIN:VEVENT
 SUMMARY:4Music Night
 DTSTART:20270603T181500Z
 DTEND:20270603T201500Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:b0a4daaef101@event-collector
 DESCRIPTION:Für leidenschaftliche Konzertbesucher\, Musikliebhaber oder e
  infach für alle\, die sich [...]\nhttps://werkhof-kulturzentrum.de/event/
@@ -1129,10 +1128,10 @@ BEGIN:VEVENT
 SUMMARY:Daniel Marwecki – „Würdevoller Abstieg“ (GEGEN DEN STROM)
 DTSTART:20270608T170000Z
 DTEND:20270608T190000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:d13c5942f7c4@event-collector
-DESCRIPTION:https://www.pelmke.de/veranstaltungen/daniel-marwecki-wuerdevo
- ller-abstieg-gegen-den-strom/
+DESCRIPTION:(GEGEN DEN STROM)\nhttps://www.pelmke.de/veranstaltungen/danie
+ l-marwecki-wuerdevoller-abstieg-gegen-den-strom/
 LOCATION:Pelmke\, Hagen
 URL:https://www.pelmke.de/veranstaltungen/daniel-marwecki-wuerdevoller-abs
  tieg-gegen-den-strom/
@@ -1141,7 +1140,7 @@ BEGIN:VEVENT
 SUMMARY:10 Jahre Clashing Minds – Das Jubiläumskonzert
 DTSTART:20270612T170000Z
 DTEND:20270612T190000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:287370c32f6f@event-collector
 DESCRIPTION:https://www.pelmke.de/veranstaltungen/clashing-minds/
 LOCATION:Pelmke\, Hagen
@@ -1151,7 +1150,7 @@ BEGIN:VEVENT
 SUMMARY:Sundowner Collective – After Work Party
 DTSTART:20270624T170000Z
 DTEND:20270624T190000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:5144c0ed3e8a@event-collector
 DESCRIPTION:freestyling w/ inagee\nhttps://www.pelmke.de/veranstaltungen/s
  undowner-collective-after-work-party-freestyling-w-inagee-15/
@@ -1163,7 +1162,7 @@ BEGIN:VEVENT
 SUMMARY:4Music Night
 DTSTART:20270701T181500Z
 DTEND:20270701T201500Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:dc4c9cd54a13@event-collector
 DESCRIPTION:Für leidenschaftliche Konzertbesucher\, Musikliebhaber oder e
  infach für alle\, die sich [...]\nhttps://werkhof-kulturzentrum.de/event/
@@ -1175,7 +1174,7 @@ BEGIN:VEVENT
 SUMMARY:Sundowner Collective – After Work Party
 DTSTART:20270923T170000Z
 DTEND:20270923T190000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:517b6f49687c@event-collector
 DESCRIPTION:freestyling w/ inagee\nhttps://www.pelmke.de/veranstaltungen/s
  undowner-collective-after-work-party-freestyling-w-inagee-16/
@@ -1187,7 +1186,7 @@ BEGIN:VEVENT
 SUMMARY:Jan Philipp Zymny – „VILLAIN ERA“
 DTSTART:20270924T180000Z
 DTEND:20270924T200000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:1b65c561d058@event-collector
 DESCRIPTION:https://www.pelmke.de/veranstaltungen/jan-philipp-zymny-villai
  n-era/
@@ -1198,7 +1197,7 @@ BEGIN:VEVENT
 SUMMARY:Jan Philipp Zymny – „VILLAIN ERA“
 DTSTART:20270925T180000Z
 DTEND:20270925T200000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:83509c18a3c4@event-collector
 DESCRIPTION:https://www.pelmke.de/veranstaltungen/jan-philipp-zymny-villai
  n-era-2/
@@ -1209,7 +1208,7 @@ BEGIN:VEVENT
 SUMMARY:Heavy Metal Fans Festival 2027 am 15. + 16.10.2027
 DTSTART:20271015T160000Z
 DTEND:20271015T180000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:50ef9ead9d4e@event-collector
 DESCRIPTION:Das Heavy Metal Fans Festival geht in die neunte Runde! [...]
  \nhttps://werkhof-kulturzentrum.de/event/heavy-metal-fans-festival-2027-am
@@ -1222,7 +1221,7 @@ BEGIN:VEVENT
 SUMMARY:Sundowner Collective – After Work Party
 DTSTART:20271028T170000Z
 DTEND:20271028T190000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:a7645eda1305@event-collector
 DESCRIPTION:freestyling w/ inagee\nhttps://www.pelmke.de/veranstaltungen/s
  undowner-collective-after-work-party-freestyling-w-inagee-17/
@@ -1234,7 +1233,7 @@ BEGIN:VEVENT
 SUMMARY:Sundowner Collective – After Work Party
 DTSTART:20271125T180000Z
 DTEND:20271125T200000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:5c283d41ed80@event-collector
 DESCRIPTION:freestyling w/ inagee\nhttps://www.pelmke.de/veranstaltungen/s
  undowner-collective-after-work-party-freestyling-w-inagee-12/

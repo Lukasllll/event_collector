@@ -2,26 +2,13 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//event-collector//DE
 BEGIN:VEVENT
-SUMMARY:Graz 2026 – eine andere Kommunalpolitik ist möglich
-DTSTART:20261209T180000Z
-DTEND:20261209T200000Z
-DTSTAMP:20261209T185851Z
-UID:0376ab6d9333@event-collector
-DESCRIPTION:eine andere Kommunalpolitik ist möglich | Vortrag von und mit
-  attac Hagen\nhttps://www.pelmke.de/veranstaltungen/graz-2026-eine-andere-
- kommunalpolitik-ist-moeglich-vortrag-von-und-mit-attac-hagen/
-LOCATION:Pelmke\, Hagen
-URL:https://www.pelmke.de/veranstaltungen/graz-2026-eine-andere-kommunalpo
- litik-ist-moeglich-vortrag-von-und-mit-attac-hagen/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:SOUNDZZ Familienkonzert feat. Talking Horns
 DTSTART:20261213T150000Z
 DTEND:20261213T170000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:7dfcc140bad1@event-collector
-DESCRIPTION:https://domicil-dortmund.de/programm-details/soundzz-12304.htm
- l
+DESCRIPTION:Kinder- & Familienkonzert. Jazz\, Avantgarde\, Improvisation\,
+  Acoustic\nhttps://domicil-dortmund.de/programm-details/soundzz-12304.html
 LOCATION:domicil\, Dortmund
 URL:https://domicil-dortmund.de/programm-details/soundzz-12304.html
 END:VEVENT
@@ -29,9 +16,10 @@ BEGIN:VEVENT
 SUMMARY:chorprobe
 DTSTART:20261215T183000Z
 DTEND:20261215T203000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:99c66cf20d36@event-collector
-DESCRIPTION:https://loch-wuppertal.de/programm/kalender/chorprobe-3137
+DESCRIPTION:Musik\, Workshop\nhttps://loch-wuppertal.de/programm/kalender/
+ chorprobe-3137
 LOCATION:Loch\, Wuppertal
 URL:https://loch-wuppertal.de/programm/kalender/chorprobe-3137
 END:VEVENT
@@ -39,20 +27,21 @@ BEGIN:VEVENT
 SUMMARY:chorprobe
 DTSTART:20261222T183000Z
 DTEND:20261222T203000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:6bc7f04ff6da@event-collector
-DESCRIPTION:https://loch-wuppertal.de/programm/kalender/chorprobe-3138
+DESCRIPTION:Musik\, Workshop\nhttps://loch-wuppertal.de/programm/kalender/
+ chorprobe-3138
 LOCATION:Loch\, Wuppertal
 URL:https://loch-wuppertal.de/programm/kalender/chorprobe-3138
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Chorprobe
+SUMMARY:Chor im LOCH
 DTSTART:20270112T183000Z
 DTEND:20270112T203000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:4be359d6b655@event-collector
-DESCRIPTION:Chor im LOCH\nhttps://loch-wuppertal.de/programm/kalender/chor
- probe-3299
+DESCRIPTION:Chorprobe\, Musik\, Workshop\, Community\nhttps://loch-wuppert
+ al.de/programm/kalender/chorprobe-3299
 LOCATION:Loch\, Wuppertal
 URL:https://loch-wuppertal.de/programm/kalender/chorprobe-3299
 END:VEVENT
@@ -60,21 +49,21 @@ BEGIN:VEVENT
 SUMMARY:chorprobe
 DTSTART:20270126T183000Z
 DTEND:20270126T203000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:a6f060838945@event-collector
-DESCRIPTION:Chor im LOCH\nhttps://loch-wuppertal.de/programm/kalender/chor
- probe-3291
+DESCRIPTION:Chor im LOCH\, Musik\, Workshop\, Community\nhttps://loch-wupp
+ ertal.de/programm/kalender/chorprobe-3291
 LOCATION:Loch\, Wuppertal
 URL:https://loch-wuppertal.de/programm/kalender/chorprobe-3291
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Chorprobe
+SUMMARY:Chor im LOCH
 DTSTART:20270202T183000Z
 DTEND:20270202T203000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:293b8b7ebfb7@event-collector
-DESCRIPTION:Chor im LOCH\nhttps://loch-wuppertal.de/programm/kalender/chor
- probe-3301
+DESCRIPTION:Chorprobe\, Musik\, Workshop\, Community\nhttps://loch-wuppert
+ al.de/programm/kalender/chorprobe-3301
 LOCATION:Loch\, Wuppertal
 URL:https://loch-wuppertal.de/programm/kalender/chorprobe-3301
 END:VEVENT
@@ -82,7 +71,7 @@ BEGIN:VEVENT
 SUMMARY:[entfällt?] Chorprobe
 DTSTART:20270209T183000Z
 DTEND:20270209T203000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:e25d63132bc5@event-collector
 DESCRIPTION:Chor im LOCH. Musik\, Workshop\, Community\nhttps://loch-wuppe
  rtal.de/programm/kalender/chorprobe-3302
@@ -90,13 +79,25 @@ LOCATION:Loch\, Wuppertal
 URL:https://loch-wuppertal.de/programm/kalender/chorprobe-3302
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Interaktiver Workshop – „Wer denkt\, wenn die KI antwortet?“
+DTSTART:20270420T170000Z
+DTEND:20270420T190000Z
+DTSTAMP:20261210T205355Z
+UID:40d5a62fb0db@event-collector
+DESCRIPTION:(GEGEN DEN STROM)\nhttps://www.pelmke.de/veranstaltungen/inter
+ aktiver-workshop-wer-denkt-wenn-die-ki-antwortet-gegen-den-strom/
+LOCATION:Pelmke\, Hagen
+URL:https://www.pelmke.de/veranstaltungen/interaktiver-workshop-wer-denkt-
+ wenn-die-ki-antwortet-gegen-den-strom/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:SOUNDZZ Familienkonzert / Klangvokal präsentiert: Beat Kinetics
 DTSTART:20270613T180000Z
 DTEND:20270613T200000Z
-DTSTAMP:20261209T185851Z
+DTSTAMP:20261210T205355Z
 UID:dfdf49e5d7ae@event-collector
-DESCRIPTION:https://domicil-dortmund.de/index.php/programm-details/soundzz
- -klangvokal-12636.html
+DESCRIPTION:Kinder- & Familienkonzert. HipHop\, Groove\nhttps://domicil-do
+ rtmund.de/index.php/programm-details/soundzz-klangvokal-12636.html
 LOCATION:domicil\, Dortmund
 URL:https://domicil-dortmund.de/index.php/programm-details/soundzz-klangvo
  kal-12636.html
