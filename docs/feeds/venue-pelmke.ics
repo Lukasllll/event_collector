@@ -2,22 +2,10 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//event-collector//DE
 BEGIN:VEVENT
-SUMMARY:Der Klangteppich – Musik\, live und improvisiert
-DTSTART:20261210T190000Z
-DTEND:20261210T210000Z
-DTSTAMP:20261210T205355Z
-UID:425862258d2c@event-collector
-DESCRIPTION:Musik\, live und improvisiert\nhttps://www.pelmke.de/veranstal
- tungen/der-klangteppich-musik-live-und-improvisiert-10/
-LOCATION:Pelmke\, Hagen
-URL:https://www.pelmke.de/veranstaltungen/der-klangteppich-musik-live-und-
- improvisiert-10/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:StandUp-Comedy
 DTSTART:20261211T190000Z
 DTEND:20261211T210000Z
-DTSTAMP:20261210T205355Z
+DTSTAMP:20261211T215905Z
 UID:52b0b6a002ae@event-collector
 DESCRIPTION:https://www.pelmke.de/veranstaltungen/standup-comedy-5/
 LOCATION:Pelmke\, Hagen
@@ -27,7 +15,7 @@ BEGIN:VEVENT
 SUMMARY:Kneipenkonzert Kasra & Jules
 DTSTART:20261212T190000Z
 DTEND:20261212T210000Z
-DTSTAMP:20261210T205355Z
+DTSTAMP:20261211T215905Z
 UID:d3b7e7625070@event-collector
 DESCRIPTION:https://www.pelmke.de/veranstaltungen/kneipenkonzert-kasra-jul
  es/
@@ -38,7 +26,7 @@ BEGIN:VEVENT
 SUMMARY:Bleib auf dem Teppich
 DTSTART:20261216T190000Z
 DTEND:20261216T210000Z
-DTSTAMP:20261210T205355Z
+DTSTAMP:20261211T215905Z
 UID:e0c2e2ae3282@event-collector
 DESCRIPTION:Rap-Open-Mic in der Kneipe\nhttps://www.pelmke.de/veranstaltun
  gen/bleib-auf-dem-teppich-rap-open-mic-in-der-kneipe-6/
@@ -50,7 +38,7 @@ BEGIN:VEVENT
 SUMMARY:Kneipenquiz – Demokratie am Tresen
 DTSTART:20261217T190000Z
 DTEND:20261217T210000Z
-DTSTAMP:20261210T205355Z
+DTSTAMP:20261211T215905Z
 UID:7ea89a0e93da@event-collector
 DESCRIPTION:Demokratie am Tresen\nhttps://www.pelmke.de/veranstaltungen/kn
  eipenquiz-demokratie-am-tresen-4/
@@ -62,7 +50,7 @@ BEGIN:VEVENT
 SUMMARY:Erwin-Kostedde-Kickerturnier 2026
 DTSTART:20261218T183000Z
 DTEND:20261218T203000Z
-DTSTAMP:20261210T205355Z
+DTSTAMP:20261211T215905Z
 UID:cc52c6857db4@event-collector
 DESCRIPTION:https://www.pelmke.de/veranstaltungen/kickerturnier-2026/
 LOCATION:Pelmke\, Hagen
@@ -72,7 +60,7 @@ BEGIN:VEVENT
 SUMMARY:Soul Invaders / Tuffi Slippers / Putrid Cave / tba
 DTSTART:20261219T183000Z
 DTEND:20261219T203000Z
-DTSTAMP:20261210T205355Z
+DTSTAMP:20261211T215905Z
 UID:3b548bf3b4b9@event-collector
 DESCRIPTION:https://www.pelmke.de/veranstaltungen/soul-invaders-tuffi-slip
  pers-the-mad-moiselles-putrid-cave/
@@ -84,7 +72,7 @@ BEGIN:VEVENT
 SUMMARY:Mit »Pelmke kulinarisch« um die Welt – Ägypten
 DTSTART:20261220T170000Z
 DTEND:20261220T190000Z
-DTSTAMP:20261210T205355Z
+DTSTAMP:20261211T215905Z
 UID:a80fe59c05b6@event-collector
 DESCRIPTION:https://www.pelmke.de/veranstaltungen/mit-pelmke-kulinarisch-u
  m-die-welt-aegypten/
@@ -93,10 +81,23 @@ URL:https://www.pelmke.de/veranstaltungen/mit-pelmke-kulinarisch-um-die-we
  lt-aegypten/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Release-Party des Stadtteilmagazins „Wehringhausen\, wie geht’
+ s dir?“
+DTSTART:20261220T180000Z
+DTEND:20261220T200000Z
+DTSTAMP:20261211T215905Z
+UID:3eae1c9e5ed8@event-collector
+DESCRIPTION:https://www.pelmke.de/veranstaltungen/release-party-des-stadtt
+ eilmagazins-wehringhausen-wie-gehts-dir/
+LOCATION:Pelmke\, Hagen
+URL:https://www.pelmke.de/veranstaltungen/release-party-des-stadtteilmagaz
+ ins-wehringhausen-wie-gehts-dir/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Blau unterm Baum
 DTSTART:20261223T210000Z
 DTEND:20261223T230000Z
-DTSTAMP:20261210T205355Z
+DTSTAMP:20261211T215905Z
 UID:0c15dd816ba0@event-collector
 DESCRIPTION:https://www.pelmke.de/veranstaltungen/blau-unterm-baum/
 LOCATION:Pelmke\, Hagen
@@ -106,7 +107,7 @@ BEGIN:VEVENT
 SUMMARY:Leselounge im Kinocafé
 DTSTART:20261227T140000Z
 DTEND:20261227T160000Z
-DTSTAMP:20261210T205355Z
+DTSTAMP:20261211T215905Z
 UID:64b3251aa67d@event-collector
 DESCRIPTION:https://www.pelmke.de/veranstaltungen/leselounge-im-kinocafe-6
  /
@@ -117,7 +118,7 @@ BEGIN:VEVENT
 SUMMARY:DRECKSACK – musikalische Lesung mit Damian Copp & Sven Söhnchen
 DTSTART:20261228T183000Z
 DTEND:20261228T203000Z
-DTSTAMP:20261210T205355Z
+DTSTAMP:20261211T215905Z
 UID:0e2bddbb4786@event-collector
 DESCRIPTION:musikalische Lesung mit Damian Copp & Sven Söhnchen\nhttps://
  www.pelmke.de/veranstaltungen/drecksack-musikalische-lesung-mit-damian-cop
@@ -130,7 +131,7 @@ BEGIN:VEVENT
 SUMMARY:Nevermind 2026 – here’s 2027
 DTSTART:20261231T210000Z
 DTEND:20261231T230000Z
-DTSTAMP:20261210T205355Z
+DTSTAMP:20261211T215905Z
 UID:7107de0f84dd@event-collector
 DESCRIPTION:https://www.pelmke.de/veranstaltungen/nevermind-2026-heres-202
  7/
@@ -138,14 +139,28 @@ LOCATION:Pelmke\, Hagen
 URL:https://www.pelmke.de/veranstaltungen/nevermind-2026-heres-2027/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Der Klangteppich
+DTSTART:20270114T190000Z
+DTEND:20270114T210000Z
+DTSTAMP:20261211T215905Z
+UID:71fb64c36851@event-collector
+DESCRIPTION:Musik\, live und improvisiert. Opener: Stefan Otto (Hagen)\nht
+ tps://www.pelmke.de/veranstaltungen/der-klangteppich-musik-live-und-improv
+ isiert-12/
+LOCATION:Pelmke\, Hagen
+URL:https://www.pelmke.de/veranstaltungen/der-klangteppich-musik-live-und-
+ improvisiert-12/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Ralf Stegner – „Gemeinsame Sicherheit heute“ (GEGEN DEN STRO
  M)
 DTSTART:20270120T180000Z
 DTEND:20270120T200000Z
-DTSTAMP:20261210T205355Z
+DTSTAMP:20261211T215905Z
 UID:2d8d0c8f1408@event-collector
-DESCRIPTION:(GEGEN DEN STROM)\nhttps://www.pelmke.de/veranstaltungen/ralf-
- stegner-gemeinsame-sicherheit-heute-gegen-den-strom/
+DESCRIPTION:„Gemeinsame Sicherheit heute“ (GEGEN DEN STROM)\nhttps://w
+ ww.pelmke.de/veranstaltungen/ralf-stegner-gemeinsame-sicherheit-heute-gege
+ n-den-strom/
 LOCATION:Pelmke\, Hagen
 URL:https://www.pelmke.de/veranstaltungen/ralf-stegner-gemeinsame-sicherhe
  it-heute-gegen-den-strom/
@@ -154,10 +169,11 @@ BEGIN:VEVENT
 SUMMARY:Sundowner Collective – After Work Party
 DTSTART:20270128T180000Z
 DTEND:20270128T200000Z
-DTSTAMP:20261210T205355Z
+DTSTAMP:20261211T215905Z
 UID:56d069484319@event-collector
-DESCRIPTION:freestyling w/ inagee\nhttps://www.pelmke.de/veranstaltungen/s
- undowner-collective-after-work-party-freestyling-w-inagee-6/
+DESCRIPTION:After Work Party\, freestyling w/ inagee\nhttps://www.pelmke.d
+ e/veranstaltungen/sundowner-collective-after-work-party-freestyling-w-inag
+ ee-6/
 LOCATION:Pelmke\, Hagen
 URL:https://www.pelmke.de/veranstaltungen/sundowner-collective-after-work-
  party-freestyling-w-inagee-6/
@@ -166,7 +182,7 @@ BEGIN:VEVENT
 SUMMARY:[entfällt?] FRANK’S WHITE CANVAS // Support: Neue Paranoia
 DTSTART:20270129T183000Z
 DTEND:20270129T203000Z
-DTSTAMP:20261210T205355Z
+DTSTAMP:20261211T215905Z
 UID:5936231e39f5@event-collector
 DESCRIPTION:Support: Neue Paranoia\nhttps://www.pelmke.de/veranstaltungen/
  franks-white-canvas-support-neue-paranoia/
@@ -175,10 +191,10 @@ URL:https://www.pelmke.de/veranstaltungen/franks-white-canvas-support-neue
  -paranoia/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:FRANK’S WHITE CANVAS
+SUMMARY:[entfällt?] FRANK’S WHITE CANVAS
 DTSTART:20270129T190000Z
 DTEND:20270129T210000Z
-DTSTAMP:20261210T205355Z
+DTSTAMP:20261211T215905Z
 UID:126af586af6a@event-collector
 DESCRIPTION:Support: Neue Paranoia\nhttps://www.pelmke.de/veranstaltungen/
  franks-white-canvas-support-neue-paranoia/
@@ -187,10 +203,22 @@ URL:https://www.pelmke.de/veranstaltungen/franks-white-canvas-support-neue
  -paranoia/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Der Klangteppich
+DTSTART:20270211T190000Z
+DTEND:20270211T210000Z
+DTSTAMP:20261211T215905Z
+UID:8f4cf75c2175@event-collector
+DESCRIPTION:Musik\, live und improvisiert\nhttps://www.pelmke.de/veranstal
+ tungen/der-klangteppich-musik-live-und-improvisiert-13/
+LOCATION:Pelmke\, Hagen
+URL:https://www.pelmke.de/veranstaltungen/der-klangteppich-musik-live-und-
+ improvisiert-13/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Ballern Ratjada
 DTSTART:20270220T190000Z
 DTEND:20270220T210000Z
-DTSTAMP:20261210T205355Z
+DTSTAMP:20261211T215905Z
 UID:39ee13d299f1@event-collector
 DESCRIPTION:https://www.pelmke.de/veranstaltungen/ballern-ratjada-2/
 LOCATION:Pelmke\, Hagen
@@ -200,10 +228,11 @@ BEGIN:VEVENT
 SUMMARY:Sundowner Collective – After Work Party
 DTSTART:20270225T180000Z
 DTEND:20270225T200000Z
-DTSTAMP:20261210T205355Z
+DTSTAMP:20261211T215905Z
 UID:a2fd1a96a40d@event-collector
-DESCRIPTION:freestyling w/ inagee\nhttps://www.pelmke.de/veranstaltungen/s
- undowner-collective-after-work-party-freestyling-w-inagee-10/
+DESCRIPTION:After Work Party\, freestyling w/ inagee\nhttps://www.pelmke.d
+ e/veranstaltungen/sundowner-collective-after-work-party-freestyling-w-inag
+ ee-10/
 LOCATION:Pelmke\, Hagen
 URL:https://www.pelmke.de/veranstaltungen/sundowner-collective-after-work-
  party-freestyling-w-inagee-10/
@@ -212,7 +241,7 @@ BEGIN:VEVENT
 SUMMARY:QUICHOTTE „Guter Dinge“
 DTSTART:20270226T190000Z
 DTEND:20270226T210000Z
-DTSTAMP:20261210T205355Z
+DTSTAMP:20261211T215905Z
 UID:391b60045fed@event-collector
 DESCRIPTION:https://www.pelmke.de/veranstaltungen/quichotte-guter-dinge/
 LOCATION:Pelmke\, Hagen
@@ -222,7 +251,7 @@ BEGIN:VEVENT
 SUMMARY:Nightflow Markt – Nachttrödel
 DTSTART:20270306T170000Z
 DTEND:20270306T190000Z
-DTSTAMP:20261210T205355Z
+DTSTAMP:20261211T215905Z
 UID:f6269084ad8b@event-collector
 DESCRIPTION:https://www.pelmke.de/veranstaltungen/nightflow-markt-nachttro
  edel-5/
@@ -233,10 +262,11 @@ BEGIN:VEVENT
 SUMMARY:Sundowner Collective – After Work Party
 DTSTART:20270325T180000Z
 DTEND:20270325T200000Z
-DTSTAMP:20261210T205355Z
+DTSTAMP:20261211T215905Z
 UID:8c7cca35467d@event-collector
-DESCRIPTION:freestyling w/ inagee\nhttps://www.pelmke.de/veranstaltungen/s
- undowner-collective-after-work-party-freestyling-w-inagee-11/
+DESCRIPTION:After Work Party\, freestyling w/ inagee\nhttps://www.pelmke.d
+ e/veranstaltungen/sundowner-collective-after-work-party-freestyling-w-inag
+ ee-11/
 LOCATION:Pelmke\, Hagen
 URL:https://www.pelmke.de/veranstaltungen/sundowner-collective-after-work-
  party-freestyling-w-inagee-11/
@@ -245,10 +275,10 @@ BEGIN:VEVENT
 SUMMARY:Interaktiver Workshop – „Wer denkt\, wenn die KI antwortet?“
 DTSTART:20270420T170000Z
 DTEND:20270420T190000Z
-DTSTAMP:20261210T205355Z
+DTSTAMP:20261211T215905Z
 UID:40d5a62fb0db@event-collector
-DESCRIPTION:(GEGEN DEN STROM)\nhttps://www.pelmke.de/veranstaltungen/inter
- aktiver-workshop-wer-denkt-wenn-die-ki-antwortet-gegen-den-strom/
+DESCRIPTION:https://www.pelmke.de/veranstaltungen/interaktiver-workshop-we
+ r-denkt-wenn-die-ki-antwortet-gegen-den-strom/
 LOCATION:Pelmke\, Hagen
 URL:https://www.pelmke.de/veranstaltungen/interaktiver-workshop-wer-denkt-
  wenn-die-ki-antwortet-gegen-den-strom/
@@ -257,10 +287,11 @@ BEGIN:VEVENT
 SUMMARY:Sundowner Collective – After Work Party
 DTSTART:20270422T170000Z
 DTEND:20270422T190000Z
-DTSTAMP:20261210T205355Z
+DTSTAMP:20261211T215905Z
 UID:10a0dcf50e34@event-collector
-DESCRIPTION:freestyling w/ inagee\nhttps://www.pelmke.de/veranstaltungen/s
- undowner-collective-after-work-party-freestyling-w-inagee-13/
+DESCRIPTION:After Work Party\, freestyling w/ inagee\nhttps://www.pelmke.d
+ e/veranstaltungen/sundowner-collective-after-work-party-freestyling-w-inag
+ ee-13/
 LOCATION:Pelmke\, Hagen
 URL:https://www.pelmke.de/veranstaltungen/sundowner-collective-after-work-
  party-freestyling-w-inagee-13/
@@ -269,10 +300,11 @@ BEGIN:VEVENT
 SUMMARY:Sundowner Collective – After Work Party
 DTSTART:20270520T170000Z
 DTEND:20270520T190000Z
-DTSTAMP:20261210T205355Z
+DTSTAMP:20261211T215905Z
 UID:705e48be0a17@event-collector
-DESCRIPTION:freestyling w/ inagee\nhttps://www.pelmke.de/veranstaltungen/s
- undowner-collective-after-work-party-freestyling-w-inagee-14/
+DESCRIPTION:After Work Party\, freestyling w/ inagee\nhttps://www.pelmke.d
+ e/veranstaltungen/sundowner-collective-after-work-party-freestyling-w-inag
+ ee-14/
 LOCATION:Pelmke\, Hagen
 URL:https://www.pelmke.de/veranstaltungen/sundowner-collective-after-work-
  party-freestyling-w-inagee-14/
@@ -281,10 +313,11 @@ BEGIN:VEVENT
 SUMMARY:Daniel Marwecki – „Würdevoller Abstieg“ (GEGEN DEN STROM)
 DTSTART:20270608T170000Z
 DTEND:20270608T190000Z
-DTSTAMP:20261210T205355Z
+DTSTAMP:20261211T215905Z
 UID:d13c5942f7c4@event-collector
-DESCRIPTION:(GEGEN DEN STROM)\nhttps://www.pelmke.de/veranstaltungen/danie
- l-marwecki-wuerdevoller-abstieg-gegen-den-strom/
+DESCRIPTION:„Würdevoller Abstieg“ (GEGEN DEN STROM)\nhttps://www.pelm
+ ke.de/veranstaltungen/daniel-marwecki-wuerdevoller-abstieg-gegen-den-strom
+ /
 LOCATION:Pelmke\, Hagen
 URL:https://www.pelmke.de/veranstaltungen/daniel-marwecki-wuerdevoller-abs
  tieg-gegen-den-strom/
@@ -293,7 +326,7 @@ BEGIN:VEVENT
 SUMMARY:10 Jahre Clashing Minds – Das Jubiläumskonzert
 DTSTART:20270612T170000Z
 DTEND:20270612T190000Z
-DTSTAMP:20261210T205355Z
+DTSTAMP:20261211T215905Z
 UID:287370c32f6f@event-collector
 DESCRIPTION:https://www.pelmke.de/veranstaltungen/clashing-minds/
 LOCATION:Pelmke\, Hagen
@@ -303,10 +336,11 @@ BEGIN:VEVENT
 SUMMARY:Sundowner Collective – After Work Party
 DTSTART:20270624T170000Z
 DTEND:20270624T190000Z
-DTSTAMP:20261210T205355Z
+DTSTAMP:20261211T215905Z
 UID:5144c0ed3e8a@event-collector
-DESCRIPTION:freestyling w/ inagee\nhttps://www.pelmke.de/veranstaltungen/s
- undowner-collective-after-work-party-freestyling-w-inagee-15/
+DESCRIPTION:After Work Party\, freestyling w/ inagee\nhttps://www.pelmke.d
+ e/veranstaltungen/sundowner-collective-after-work-party-freestyling-w-inag
+ ee-15/
 LOCATION:Pelmke\, Hagen
 URL:https://www.pelmke.de/veranstaltungen/sundowner-collective-after-work-
  party-freestyling-w-inagee-15/
@@ -315,10 +349,11 @@ BEGIN:VEVENT
 SUMMARY:Sundowner Collective – After Work Party
 DTSTART:20270923T170000Z
 DTEND:20270923T190000Z
-DTSTAMP:20261210T205355Z
+DTSTAMP:20261211T215905Z
 UID:517b6f49687c@event-collector
-DESCRIPTION:freestyling w/ inagee\nhttps://www.pelmke.de/veranstaltungen/s
- undowner-collective-after-work-party-freestyling-w-inagee-16/
+DESCRIPTION:After Work Party\, freestyling w/ inagee\nhttps://www.pelmke.d
+ e/veranstaltungen/sundowner-collective-after-work-party-freestyling-w-inag
+ ee-16/
 LOCATION:Pelmke\, Hagen
 URL:https://www.pelmke.de/veranstaltungen/sundowner-collective-after-work-
  party-freestyling-w-inagee-16/
@@ -327,7 +362,7 @@ BEGIN:VEVENT
 SUMMARY:Jan Philipp Zymny – „VILLAIN ERA“
 DTSTART:20270924T180000Z
 DTEND:20270924T200000Z
-DTSTAMP:20261210T205355Z
+DTSTAMP:20261211T215905Z
 UID:1b65c561d058@event-collector
 DESCRIPTION:https://www.pelmke.de/veranstaltungen/jan-philipp-zymny-villai
  n-era/
@@ -338,7 +373,7 @@ BEGIN:VEVENT
 SUMMARY:Jan Philipp Zymny – „VILLAIN ERA“
 DTSTART:20270925T180000Z
 DTEND:20270925T200000Z
-DTSTAMP:20261210T205355Z
+DTSTAMP:20261211T215905Z
 UID:83509c18a3c4@event-collector
 DESCRIPTION:https://www.pelmke.de/veranstaltungen/jan-philipp-zymny-villai
  n-era-2/
@@ -349,10 +384,11 @@ BEGIN:VEVENT
 SUMMARY:Sundowner Collective – After Work Party
 DTSTART:20271028T170000Z
 DTEND:20271028T190000Z
-DTSTAMP:20261210T205355Z
+DTSTAMP:20261211T215905Z
 UID:a7645eda1305@event-collector
-DESCRIPTION:freestyling w/ inagee\nhttps://www.pelmke.de/veranstaltungen/s
- undowner-collective-after-work-party-freestyling-w-inagee-17/
+DESCRIPTION:After Work Party\, freestyling w/ inagee\nhttps://www.pelmke.d
+ e/veranstaltungen/sundowner-collective-after-work-party-freestyling-w-inag
+ ee-17/
 LOCATION:Pelmke\, Hagen
 URL:https://www.pelmke.de/veranstaltungen/sundowner-collective-after-work-
  party-freestyling-w-inagee-17/
@@ -361,10 +397,11 @@ BEGIN:VEVENT
 SUMMARY:Sundowner Collective – After Work Party
 DTSTART:20271125T180000Z
 DTEND:20271125T200000Z
-DTSTAMP:20261210T205355Z
+DTSTAMP:20261211T215905Z
 UID:5c283d41ed80@event-collector
-DESCRIPTION:freestyling w/ inagee\nhttps://www.pelmke.de/veranstaltungen/s
- undowner-collective-after-work-party-freestyling-w-inagee-12/
+DESCRIPTION:After Work Party\, freestyling w/ inagee\nhttps://www.pelmke.d
+ e/veranstaltungen/sundowner-collective-after-work-party-freestyling-w-inag
+ ee-12/
 LOCATION:Pelmke\, Hagen
 URL:https://www.pelmke.de/veranstaltungen/sundowner-collective-after-work-
  party-freestyling-w-inagee-12/
