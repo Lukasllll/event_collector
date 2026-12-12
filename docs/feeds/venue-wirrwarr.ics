@@ -1,18 +1,4 @@
 BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//event-collector//DE
-BEGIN:VEVENT
-SUMMARY:abschied & Neuanfang
-DTSTART:20261211T180000Z
-DTEND:20261211T200000Z
-DTSTAMP:20261211T215905Z
-UID:7ac550485064@event-collector
-DESCRIPTION:In den letzten drei Jahren ist viel passiert. Wir haben das Wi
- rrWarr gemeinsam zu einem Ort gemacht\, an dem wir uns wohlfühlen\, uns a
- usprobieren und unsere kreativen Visionen verwirklichen können.\nhttps://
- www.wirrwarr-wehringhausen.de/events/jahresabschluss-sober-dancefloor
-LOCATION:WirrWarr\, Hagen
-URL:https://www.wirrwarr-wehringhausen.de/events/jahresabschluss-sober-dan
- cefloor
-END:VEVENT
 END:VCALENDAR
