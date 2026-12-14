@@ -2,22 +2,10 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//event-collector//DE
 BEGIN:VEVENT
-SUMMARY:[entfällt?] Schuld und Sühne
-DTSTART:20261213T183000Z
-DTEND:20261213T203000Z
-DTSTAMP:20261213T195719Z
-UID:32afa4eb940d@event-collector
-DESCRIPTION:Nach F. M. Dostojewski | Regie Martina Van Boxen & Alexander R
- itter. Ausverkauft.\nhttps://rottstr5-theater.de/schuld-und-s%C3%BChne.htm
- l
-LOCATION:Rottstr5 Theater\, Bochum
-URL:https://rottstr5-theater.de/schuld-und-s%C3%BChne.html
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Das große Heft
 DTSTART:20261218T183000Z
 DTEND:20261218T203000Z
-DTSTAMP:20261213T195719Z
+DTSTAMP:20261214T223834Z
 UID:9a5b4927fa02@event-collector
 DESCRIPTION:von Ágota Kristóf | Regie Martina van Boxen\nhttps://rottstr
  5-theater.de/das-grosse-heft.html
