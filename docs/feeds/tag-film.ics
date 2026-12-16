@@ -1,4 +1,14 @@
 BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//event-collector//DE
+BEGIN:VEVENT
+SUMMARY:Musikvideokino
+DTSTART:20270130T183000Z
+DTEND:20270130T203000Z
+DTSTAMP:20261216T011121Z
+UID:b19be06ab90a@event-collector
+DESCRIPTION:https://www.pelmke.de/veranstaltungen/musikvideokino/
+LOCATION:Pelmke\, Hagen
+URL:https://www.pelmke.de/veranstaltungen/musikvideokino/
+END:VEVENT
 END:VCALENDAR

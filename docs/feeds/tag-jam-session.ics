@@ -2,22 +2,10 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//event-collector//DE
 BEGIN:VEVENT
-SUMMARY:Monday Night Session
-DTSTART:20261214T193000Z
-DTEND:20261214T213000Z
-DTSTAMP:20261214T223834Z
-UID:9a8b22a13ca0@event-collector
-DESCRIPTION:Session\nhttps://domicil-dortmund.de/programm-details/monday-n
- ight-session-12629.html
-LOCATION:domicil\, Dortmund
-URL:https://domicil-dortmund.de/programm-details/monday-night-session-1262
- 9.html
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Bleib auf dem Teppich
 DTSTART:20261216T190000Z
 DTEND:20261216T210000Z
-DTSTAMP:20261214T223834Z
+DTSTAMP:20261216T011121Z
 UID:e0c2e2ae3282@event-collector
 DESCRIPTION:Rap-Open-Mic in der Kneipe\nhttps://www.pelmke.de/veranstaltun
  gen/bleib-auf-dem-teppich-rap-open-mic-in-der-kneipe-6/
@@ -29,10 +17,10 @@ BEGIN:VEVENT
 SUMMARY:Monday Night Session
 DTSTART:20261221T193000Z
 DTEND:20261221T213000Z
-DTSTAMP:20261214T223834Z
+DTSTAMP:20261216T011121Z
 UID:966aa7f22c51@event-collector
-DESCRIPTION:Session\nhttps://domicil-dortmund.de/programm-details/monday-n
- ight-session-12630.html
+DESCRIPTION:Jazz\nhttps://domicil-dortmund.de/programm-details/monday-nigh
+ t-session-12630.html
 LOCATION:domicil\, Dortmund
 URL:https://domicil-dortmund.de/programm-details/monday-night-session-1263
  0.html
@@ -41,10 +29,10 @@ BEGIN:VEVENT
 SUMMARY:X-Mas Jazz Session
 DTSTART:20261226T180000Z
 DTEND:20261226T200000Z
-DTSTAMP:20261214T223834Z
+DTSTAMP:20261216T011121Z
 UID:9b01d58b7809@event-collector
-DESCRIPTION:Konzert\, Jazz\nhttps://domicil-dortmund.de/programm-details/x
- -mas-jazz-session-12740.html
+DESCRIPTION:Jazz\nhttps://domicil-dortmund.de/programm-details/x-mas-jazz-
+ session-12740.html
 LOCATION:domicil\, Dortmund
 URL:https://domicil-dortmund.de/programm-details/x-mas-jazz-session-12740.
  html
@@ -53,19 +41,19 @@ BEGIN:VEVENT
 SUMMARY:Monday Night Session
 DTSTART:20261228T193000Z
 DTEND:20261228T213000Z
-DTSTAMP:20261214T223834Z
+DTSTAMP:20261216T011121Z
 UID:af17f274350c@event-collector
-DESCRIPTION:Session\nhttps://domicil-dortmund.de/index.php/programm-detail
- s/monday-night-session-12631.html
+DESCRIPTION:Jazz\nhttps://domicil-dortmund.de/programm-details/monday-nigh
+ t-session-12631.html
 LOCATION:domicil\, Dortmund
-URL:https://domicil-dortmund.de/index.php/programm-details/monday-night-se
- ssion-12631.html
+URL:https://domicil-dortmund.de/programm-details/monday-night-session-1263
+ 1.html
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:JamArt Session
 DTSTART:20270102T190000Z
 DTEND:20270102T210000Z
-DTSTAMP:20261214T223834Z
+DTSTAMP:20261216T011121Z
 UID:870fe70b6c35@event-collector
 DESCRIPTION:https://www.facebook.com/people/Affenhack-Studios-Herne-NEU/10
  0089241211615/
@@ -77,10 +65,10 @@ BEGIN:VEVENT
 SUMMARY:Monday Night Session
 DTSTART:20270104T193000Z
 DTEND:20270104T213000Z
-DTSTAMP:20261214T223834Z
+DTSTAMP:20261216T011121Z
 UID:ae68356f137c@event-collector
-DESCRIPTION:Session\nhttps://domicil-dortmund.de/index.php/programm-detail
- s/monday-night-session-12632.html
+DESCRIPTION:Jazz\nhttps://domicil-dortmund.de/index.php/programm-details/m
+ onday-night-session-12632.html
 LOCATION:domicil\, Dortmund
 URL:https://domicil-dortmund.de/index.php/programm-details/monday-night-se
  ssion-12632.html
@@ -89,10 +77,11 @@ BEGIN:VEVENT
 SUMMARY:Der Klangteppich
 DTSTART:20270114T190000Z
 DTEND:20270114T210000Z
-DTSTAMP:20261214T223834Z
+DTSTAMP:20261216T011121Z
 UID:71fb64c36851@event-collector
-DESCRIPTION:Opener: Stefan Otto (Hagen)\nhttps://www.pelmke.de/veranstaltu
- ngen/der-klangteppich-musik-live-und-improvisiert-12/
+DESCRIPTION:Musik\, live und improvisiert. Opener: Stefan Otto (Hagen)\nht
+ tps://www.pelmke.de/veranstaltungen/der-klangteppich-musik-live-und-improv
+ isiert-12/
 LOCATION:Pelmke\, Hagen
 URL:https://www.pelmke.de/veranstaltungen/der-klangteppich-musik-live-und-
  improvisiert-12/
@@ -101,10 +90,10 @@ BEGIN:VEVENT
 SUMMARY:WIO
 DTSTART:20270127T190000Z
 DTEND:20270127T210000Z
-DTSTAMP:20261214T223834Z
+DTSTAMP:20261216T011121Z
 UID:8f85cab234ed@event-collector
-DESCRIPTION:Jazz Club. Musik\nhttps://loch-wuppertal.de/programm/kalender/
- wio-3216
+DESCRIPTION:Jazz Club\; Musik\nhttps://loch-wuppertal.de/programm/kalender
+ /wio-3216
 LOCATION:Loch\, Wuppertal
 URL:https://loch-wuppertal.de/programm/kalender/wio-3216
 END:VEVENT
@@ -112,7 +101,7 @@ BEGIN:VEVENT
 SUMMARY:Sundowner Collective – After Work Party
 DTSTART:20270128T180000Z
 DTEND:20270128T200000Z
-DTSTAMP:20261214T223834Z
+DTSTAMP:20261216T011121Z
 UID:56d069484319@event-collector
 DESCRIPTION:freestyling w/ inagee\nhttps://www.pelmke.de/veranstaltungen/s
  undowner-collective-after-work-party-freestyling-w-inagee-6/
@@ -124,7 +113,7 @@ BEGIN:VEVENT
 SUMMARY:Jam Session / Open Mic
 DTSTART:20270129T180000Z
 DTEND:20270129T200000Z
-DTSTAMP:20261214T223834Z
+DTSTAMP:20261216T011121Z
 UID:e9b31ea2b867@event-collector
 DESCRIPTION:Lust auf Musik\, Groove und gute Vibes? In lockerer Atmosphär
  e [...]\nhttps://werkhof-kulturzentrum.de/event/jam-session-open-mic/
@@ -135,7 +124,7 @@ BEGIN:VEVENT
 SUMMARY:JamArt Session
 DTSTART:20270206T190000Z
 DTEND:20270206T210000Z
-DTSTAMP:20261214T223834Z
+DTSTAMP:20261216T011121Z
 UID:1bb634e1bd14@event-collector
 DESCRIPTION:https://www.facebook.com/people/Affenhack-Studios-Herne-NEU/10
  0089241211615/
@@ -147,10 +136,10 @@ BEGIN:VEVENT
 SUMMARY:Der Klangteppich
 DTSTART:20270211T190000Z
 DTEND:20270211T210000Z
-DTSTAMP:20261214T223834Z
+DTSTAMP:20261216T011121Z
 UID:8f4cf75c2175@event-collector
-DESCRIPTION:https://www.pelmke.de/veranstaltungen/der-klangteppich-musik-l
- ive-und-improvisiert-13/
+DESCRIPTION:Musik\, live und improvisiert\nhttps://www.pelmke.de/veranstal
+ tungen/der-klangteppich-musik-live-und-improvisiert-13/
 LOCATION:Pelmke\, Hagen
 URL:https://www.pelmke.de/veranstaltungen/der-klangteppich-musik-live-und-
  improvisiert-13/
@@ -159,7 +148,7 @@ BEGIN:VEVENT
 SUMMARY:Sundowner Collective – After Work Party
 DTSTART:20270225T180000Z
 DTEND:20270225T200000Z
-DTSTAMP:20261214T223834Z
+DTSTAMP:20261216T011121Z
 UID:a2fd1a96a40d@event-collector
 DESCRIPTION:freestyling w/ inagee\nhttps://www.pelmke.de/veranstaltungen/s
  undowner-collective-after-work-party-freestyling-w-inagee-10/
@@ -171,7 +160,7 @@ BEGIN:VEVENT
 SUMMARY:JamArt Session
 DTSTART:20270306T190000Z
 DTEND:20270306T210000Z
-DTSTAMP:20261214T223834Z
+DTSTAMP:20261216T011121Z
 UID:890996d2334e@event-collector
 DESCRIPTION:https://www.facebook.com/people/Affenhack-Studios-Herne-NEU/10
  0089241211615/
@@ -183,7 +172,7 @@ BEGIN:VEVENT
 SUMMARY:Sundowner Collective – After Work Party
 DTSTART:20270325T180000Z
 DTEND:20270325T200000Z
-DTSTAMP:20261214T223834Z
+DTSTAMP:20261216T011121Z
 UID:8c7cca35467d@event-collector
 DESCRIPTION:freestyling w/ inagee\nhttps://www.pelmke.de/veranstaltungen/s
  undowner-collective-after-work-party-freestyling-w-inagee-11/
@@ -195,7 +184,7 @@ BEGIN:VEVENT
 SUMMARY:Sundowner Collective – After Work Party
 DTSTART:20270422T170000Z
 DTEND:20270422T190000Z
-DTSTAMP:20261214T223834Z
+DTSTAMP:20261216T011121Z
 UID:10a0dcf50e34@event-collector
 DESCRIPTION:freestyling w/ inagee\nhttps://www.pelmke.de/veranstaltungen/s
  undowner-collective-after-work-party-freestyling-w-inagee-13/
@@ -207,7 +196,7 @@ BEGIN:VEVENT
 SUMMARY:Sundowner Collective – After Work Party
 DTSTART:20270520T170000Z
 DTEND:20270520T190000Z
-DTSTAMP:20261214T223834Z
+DTSTAMP:20261216T011121Z
 UID:705e48be0a17@event-collector
 DESCRIPTION:freestyling w/ inagee\nhttps://www.pelmke.de/veranstaltungen/s
  undowner-collective-after-work-party-freestyling-w-inagee-14/
@@ -219,7 +208,7 @@ BEGIN:VEVENT
 SUMMARY:Sundowner Collective – After Work Party
 DTSTART:20270624T170000Z
 DTEND:20270624T190000Z
-DTSTAMP:20261214T223834Z
+DTSTAMP:20261216T011121Z
 UID:5144c0ed3e8a@event-collector
 DESCRIPTION:freestyling w/ inagee\nhttps://www.pelmke.de/veranstaltungen/s
  undowner-collective-after-work-party-freestyling-w-inagee-15/
@@ -231,7 +220,7 @@ BEGIN:VEVENT
 SUMMARY:Sundowner Collective – After Work Party
 DTSTART:20270923T170000Z
 DTEND:20270923T190000Z
-DTSTAMP:20261214T223834Z
+DTSTAMP:20261216T011121Z
 UID:517b6f49687c@event-collector
 DESCRIPTION:freestyling w/ inagee\nhttps://www.pelmke.de/veranstaltungen/s
  undowner-collective-after-work-party-freestyling-w-inagee-16/
@@ -243,7 +232,7 @@ BEGIN:VEVENT
 SUMMARY:Sundowner Collective – After Work Party
 DTSTART:20271028T170000Z
 DTEND:20271028T190000Z
-DTSTAMP:20261214T223834Z
+DTSTAMP:20261216T011121Z
 UID:a7645eda1305@event-collector
 DESCRIPTION:freestyling w/ inagee\nhttps://www.pelmke.de/veranstaltungen/s
  undowner-collective-after-work-party-freestyling-w-inagee-17/
@@ -255,7 +244,7 @@ BEGIN:VEVENT
 SUMMARY:Sundowner Collective – After Work Party
 DTSTART:20271125T180000Z
 DTEND:20271125T200000Z
-DTSTAMP:20261214T223834Z
+DTSTAMP:20261216T011121Z
 UID:5c283d41ed80@event-collector
 DESCRIPTION:freestyling w/ inagee\nhttps://www.pelmke.de/veranstaltungen/s
  undowner-collective-after-work-party-freestyling-w-inagee-12/

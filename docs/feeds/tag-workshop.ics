@@ -3,20 +3,9 @@ VERSION:2.0
 PRODID:-//event-collector//DE
 BEGIN:VEVENT
 SUMMARY:chorprobe
-DTSTART:20261215T183000Z
-DTEND:20261215T203000Z
-DTSTAMP:20261214T223834Z
-UID:99c66cf20d36@event-collector
-DESCRIPTION:Musik\, Workshop\nhttps://loch-wuppertal.de/programm/kalender/
- chorprobe-3137
-LOCATION:Loch\, Wuppertal
-URL:https://loch-wuppertal.de/programm/kalender/chorprobe-3137
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:chorprobe
 DTSTART:20261222T183000Z
 DTEND:20261222T203000Z
-DTSTAMP:20261214T223834Z
+DTSTAMP:20261216T011121Z
 UID:6bc7f04ff6da@event-collector
 DESCRIPTION:Musik\, Workshop\nhttps://loch-wuppertal.de/programm/kalender/
  chorprobe-3138
@@ -27,10 +16,10 @@ BEGIN:VEVENT
 SUMMARY:Chor im LOCH
 DTSTART:20270112T183000Z
 DTEND:20270112T203000Z
-DTSTAMP:20261214T223834Z
+DTSTAMP:20261216T011121Z
 UID:4be359d6b655@event-collector
-DESCRIPTION:Chorprobe. Musik\, Workshop\, Community\nhttps://loch-wupperta
- l.de/programm/kalender/chorprobe-3299
+DESCRIPTION:Chorprobe\; Musik\, Workshop\, Community\nhttps://loch-wuppert
+ al.de/programm/kalender/chorprobe-3299
 LOCATION:Loch\, Wuppertal
 URL:https://loch-wuppertal.de/programm/kalender/chorprobe-3299
 END:VEVENT
@@ -38,10 +27,10 @@ BEGIN:VEVENT
 SUMMARY:chorprobe
 DTSTART:20270126T183000Z
 DTEND:20270126T203000Z
-DTSTAMP:20261214T223834Z
+DTSTAMP:20261216T011121Z
 UID:a6f060838945@event-collector
-DESCRIPTION:Chor im LOCH. Musik\, Workshop\, Community\nhttps://loch-wuppe
- rtal.de/programm/kalender/chorprobe-3291
+DESCRIPTION:Chor im LOCH\; Musik\, Workshop\, Community\nhttps://loch-wupp
+ ertal.de/programm/kalender/chorprobe-3291
 LOCATION:Loch\, Wuppertal
 URL:https://loch-wuppertal.de/programm/kalender/chorprobe-3291
 END:VEVENT
@@ -49,10 +38,10 @@ BEGIN:VEVENT
 SUMMARY:Chor im LOCH
 DTSTART:20270202T183000Z
 DTEND:20270202T203000Z
-DTSTAMP:20261214T223834Z
+DTSTAMP:20261216T011121Z
 UID:293b8b7ebfb7@event-collector
-DESCRIPTION:Chorprobe. Musik\, Workshop\, Community\nhttps://loch-wupperta
- l.de/programm/kalender/chorprobe-3301
+DESCRIPTION:Chorprobe\; Musik\, Workshop\, Community\nhttps://loch-wuppert
+ al.de/programm/kalender/chorprobe-3301
 LOCATION:Loch\, Wuppertal
 URL:https://loch-wuppertal.de/programm/kalender/chorprobe-3301
 END:VEVENT
@@ -60,7 +49,7 @@ BEGIN:VEVENT
 SUMMARY:[entfällt?] Chorprobe
 DTSTART:20270209T183000Z
 DTEND:20270209T203000Z
-DTSTAMP:20261214T223834Z
+DTSTAMP:20261216T011121Z
 UID:e25d63132bc5@event-collector
 DESCRIPTION:Chor im LOCH. Musik\, Workshop\, Community\nhttps://loch-wuppe
  rtal.de/programm/kalender/chorprobe-3302
@@ -71,7 +60,7 @@ BEGIN:VEVENT
 SUMMARY:Interaktiver Workshop – „Wer denkt\, wenn die KI antwortet?“
 DTSTART:20270420T170000Z
 DTEND:20270420T190000Z
-DTSTAMP:20261214T223834Z
+DTSTAMP:20261216T011121Z
 UID:40d5a62fb0db@event-collector
 DESCRIPTION:https://www.pelmke.de/veranstaltungen/interaktiver-workshop-we
  r-denkt-wenn-die-ki-antwortet-gegen-den-strom/
@@ -83,10 +72,10 @@ BEGIN:VEVENT
 SUMMARY:SOUNDZZ Familienkonzert / Klangvokal präsentiert: Beat Kinetics
 DTSTART:20270613T180000Z
 DTEND:20270613T200000Z
-DTSTAMP:20261214T223834Z
+DTSTAMP:20261216T011121Z
 UID:dfdf49e5d7ae@event-collector
-DESCRIPTION:Kinder- & Familienkonzert\, HipHop\, Groove\nhttps://domicil-d
- ortmund.de/index.php/programm-details/soundzz-klangvokal-12636.html
+DESCRIPTION:HipHop\, Groove\nhttps://domicil-dortmund.de/index.php/program
+ m-details/soundzz-klangvokal-12636.html
 LOCATION:domicil\, Dortmund
 URL:https://domicil-dortmund.de/index.php/programm-details/soundzz-klangvo
  kal-12636.html
