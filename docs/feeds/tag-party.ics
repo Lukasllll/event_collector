@@ -5,7 +5,7 @@ BEGIN:VEVENT
 SUMMARY:Mickey´s Monkey Party
 DTSTART:20261216T190000Z
 DTEND:20261216T210000Z
-DTSTAMP:20261216T011121Z
+DTSTAMP:20261216T155917Z
 UID:fbbe0184fdaf@event-collector
 DESCRIPTION:Jazz Club\nhttps://loch-wuppertal.de/programm/kalender/mickeys
  -monkey-party-2889
@@ -16,7 +16,7 @@ BEGIN:VEVENT
 SUMMARY:PreWeekend am 17.12.2026
 DTSTART:20261217T170000Z
 DTEND:20261217T190000Z
-DTSTAMP:20261216T011121Z
+DTSTAMP:20261216T155917Z
 UID:5d7d13c686d5@event-collector
 DESCRIPTION:PREWEEKEND IM WERKHOF Der Donnerstag hat gefehlt. Jetzt nicht 
  mehr. [...]\nhttps://werkhof-kulturzentrum.de/event/preweekend-am-17-12-20
@@ -28,7 +28,7 @@ BEGIN:VEVENT
 SUMMARY:Der Quizabend im LOCH
 DTSTART:20261217T183000Z
 DTEND:20261217T203000Z
-DTSTAMP:20261216T011121Z
+DTSTAMP:20261216T155917Z
 UID:e3a004ff77ec@event-collector
 DESCRIPTION:Wort\, Barabend\nhttps://loch-wuppertal.de/programm/kalender/d
  er-quizabend-im-loch-2923
@@ -39,7 +39,7 @@ BEGIN:VEVENT
 SUMMARY:Kneipenquiz – Demokratie am Tresen
 DTSTART:20261217T190000Z
 DTEND:20261217T210000Z
-DTSTAMP:20261216T011121Z
+DTSTAMP:20261216T155917Z
 UID:7ea89a0e93da@event-collector
 DESCRIPTION:Demokratie am Tresen\nhttps://www.pelmke.de/veranstaltungen/kn
  eipenquiz-demokratie-am-tresen-4/
@@ -51,7 +51,7 @@ BEGIN:VEVENT
 SUMMARY:Das Musikkneipenquiz
 DTSTART:20261218T183000Z
 DTEND:20261218T203000Z
-DTSTAMP:20261216T011121Z
+DTSTAMP:20261216T155917Z
 UID:f393d73afbb5@event-collector
 DESCRIPTION:Wort\, Barabend\, Musik\, Community\nhttps://loch-wuppertal.de
  /programm/kalender/das-musikkneipenquiz-3112
@@ -62,10 +62,10 @@ BEGIN:VEVENT
 SUMMARY:Mauzmon + Luca Frizzante
 DTSTART:20261218T210000Z
 DTEND:20261218T230000Z
-DTSTAMP:20261216T011121Z
+DTSTAMP:20261216T155917Z
 UID:7c4112d37809@event-collector
-DESCRIPTION:Barabend\, Musik\, Bar\nhttps://loch-wuppertal.de/programm/kal
- ender/mauzmon-unbreakable-daani-3186
+DESCRIPTION:OFFEN:BAR. Barabend\, Musik\, Bar\nhttps://loch-wuppertal.de/p
+ rogramm/kalender/mauzmon-unbreakable-daani-3186
 LOCATION:Loch\, Wuppertal
 URL:https://loch-wuppertal.de/programm/kalender/mauzmon-unbreakable-daani-
  3186
@@ -74,7 +74,7 @@ BEGIN:VEVENT
 SUMMARY:Zugvögel
 DTSTART:20261218T220000Z
 DTEND:20261219T000000Z
-DTSTAMP:20261216T011121Z
+DTSTAMP:20261216T155917Z
 UID:88d240edf656@event-collector
 DESCRIPTION:https://odonien.de/veranstaltungen/winternest
 LOCATION:Odonien\, Köln
@@ -84,7 +84,7 @@ BEGIN:VEVENT
 SUMMARY:Soul Invaders / Tuffi Slippers / Putrid Cave / tba
 DTSTART:20261219T183000Z
 DTEND:20261219T203000Z
-DTSTAMP:20261216T011121Z
+DTSTAMP:20261216T155917Z
 UID:3b548bf3b4b9@event-collector
 DESCRIPTION:https://www.pelmke.de/veranstaltungen/soul-invaders-tuffi-slip
  pers-the-mad-moiselles-putrid-cave/
@@ -96,7 +96,7 @@ BEGIN:VEVENT
 SUMMARY:27 Jahre 45rpm
 DTSTART:20261219T190000Z
 DTEND:20261219T210000Z
-DTSTAMP:20261216T011121Z
+DTSTAMP:20261216T155917Z
 UID:3cfd3e5a4669@event-collector
 DESCRIPTION:Klubkultur\, Musik\nhttps://loch-wuppertal.de/programm/kalende
  r/27-jahre-45rpm-2975
@@ -107,7 +107,7 @@ BEGIN:VEVENT
 SUMMARY:TOWNSHIP REBELLION Invites
 DTSTART:20261219T220000Z
 DTEND:20261220T000000Z
-DTSTAMP:20261216T011121Z
+DTSTAMP:20261216T155917Z
 UID:dcb10e849764@event-collector
 DESCRIPTION:https://odonien.de/veranstaltungen/township-rebellion-invites
 LOCATION:Odonien\, Köln
@@ -118,7 +118,7 @@ SUMMARY:Release-Party des Stadtteilmagazins „Wehringhausen\, wie geht’
  s dir?“
 DTSTART:20261220T180000Z
 DTEND:20261220T200000Z
-DTSTAMP:20261216T011121Z
+DTSTAMP:20261216T155917Z
 UID:3eae1c9e5ed8@event-collector
 DESCRIPTION:https://www.pelmke.de/veranstaltungen/release-party-des-stadtt
  eilmagazins-wehringhausen-wie-gehts-dir/
@@ -130,7 +130,7 @@ BEGIN:VEVENT
 SUMMARY:Vinyl Shake: N.Elke & Bellbottom
 DTSTART:20261221T190000Z
 DTEND:20261221T210000Z
-DTSTAMP:20261216T011121Z
+DTSTAMP:20261216T155917Z
 UID:9078d384472b@event-collector
 DESCRIPTION:https://domicil-dortmund.de/programm-details/vinyl-shake-n-elk
  e-bellbottom.html
@@ -142,7 +142,7 @@ BEGIN:VEVENT
 SUMMARY:Winter Rave
 DTSTART:20261225T220000Z
 DTEND:20261226T000000Z
-DTSTAMP:20261216T011121Z
+DTSTAMP:20261216T155917Z
 UID:9f2cdd5d0b62@event-collector
 DESCRIPTION:1. Weihnachtsfeiertag\nhttps://odonien.de/veranstaltungen/wint
  er-rave-weihnachten
@@ -153,7 +153,7 @@ BEGIN:VEVENT
 SUMMARY:Weihnachtsausklang in der Werkhof-Kneipe
 DTSTART:20261226T190000Z
 DTEND:20261226T210000Z
-DTSTAMP:20261216T011121Z
+DTSTAMP:20261216T155917Z
 UID:38b5d451846b@event-collector
 DESCRIPTION:Ho\, ho\, ho – Schluss mit stiller Nacht! Am 26. [...]\nhttp
  s://werkhof-kulturzentrum.de/event/weihnachtsausklang-in-der-werkhof-kneip
@@ -166,7 +166,7 @@ BEGIN:VEVENT
 SUMMARY:EhrenKlub X-MAS #32
 DTSTART:20261226T220000Z
 DTEND:20261227T000000Z
-DTSTAMP:20261216T011121Z
+DTSTAMP:20261216T155917Z
 UID:acca70e34fac@event-collector
 DESCRIPTION:https://odonien.de/veranstaltungen/ehrenklub-32
 LOCATION:Odonien\, Köln
@@ -176,7 +176,7 @@ BEGIN:VEVENT
 SUMMARY:Vinyl Shake: Stefan & EKE
 DTSTART:20261228T190000Z
 DTEND:20261228T210000Z
-DTSTAMP:20261216T011121Z
+DTSTAMP:20261216T155917Z
 UID:739c1b973663@event-collector
 DESCRIPTION:https://domicil-dortmund.de/programm-details/vinyl-shake-stefa
  n-eke-12706.html
@@ -188,7 +188,7 @@ BEGIN:VEVENT
 SUMMARY:Silvesterparty im domicil
 DTSTART:20261231T200000Z
 DTEND:20261231T220000Z
-DTSTAMP:20261216T011121Z
+DTSTAMP:20261216T155917Z
 UID:951b1487dfa3@event-collector
 DESCRIPTION:Pop\, Soul\, Rock\, House\nhttps://domicil-dortmund.de/program
  m-details/silvesterparty-11970.html
@@ -199,7 +199,7 @@ BEGIN:VEVENT
 SUMMARY:Nevermind 2026 – here’s 2027
 DTSTART:20261231T210000Z
 DTEND:20261231T230000Z
-DTSTAMP:20261216T011121Z
+DTSTAMP:20261216T155917Z
 UID:7107de0f84dd@event-collector
 DESCRIPTION:https://www.pelmke.de/veranstaltungen/nevermind-2026-heres-202
  7/
@@ -210,7 +210,7 @@ BEGIN:VEVENT
 SUMMARY:NYE · Odonien Records & klangheimlich
 DTSTART:20261231T220000Z
 DTEND:20270101T000000Z
-DTSTAMP:20261216T011121Z
+DTSTAMP:20261216T155917Z
 UID:18325519dd23@event-collector
 DESCRIPTION:Odonien Records & klangheimlich\nhttps://odonien.de/veranstalt
  ungen/silvester-odonien-records-klangheimlich
@@ -222,7 +222,7 @@ BEGIN:VEVENT
 SUMMARY:NYE - Afterhour
 DTSTART:20270101T070000Z
 DTEND:20270101T090000Z
-DTSTAMP:20261216T011121Z
+DTSTAMP:20261216T155917Z
 UID:62069020f927@event-collector
 DESCRIPTION:https://odonien.de/veranstaltungen/nye-afterhour-2027
 LOCATION:Odonien\, Köln
@@ -232,7 +232,7 @@ BEGIN:VEVENT
 SUMMARY:40+ Party
 DTSTART:20270102T200000Z
 DTEND:20270102T220000Z
-DTSTAMP:20261216T011121Z
+DTSTAMP:20261216T155917Z
 UID:5bb1decb91ab@event-collector
 DESCRIPTION:https://domicil-dortmund.de/index.php/programm-details/40-part
  y-12073.html
@@ -244,10 +244,10 @@ BEGIN:VEVENT
 SUMMARY:auriline + Mexem
 DTSTART:20270108T190000Z
 DTEND:20270108T210000Z
-DTSTAMP:20261216T011121Z
+DTSTAMP:20261216T155917Z
 UID:3fedb6a89d7f@event-collector
-DESCRIPTION:Barabend\, Musik\, Bar\nhttps://loch-wuppertal.de/programm/kal
- ender/auriline-mexem-3228
+DESCRIPTION:OFFEN:BAR. Barabend\, Musik\, Bar\nhttps://loch-wuppertal.de/p
+ rogramm/kalender/auriline-mexem-3228
 LOCATION:Loch\, Wuppertal
 URL:https://loch-wuppertal.de/programm/kalender/auriline-mexem-3228
 END:VEVENT
@@ -255,10 +255,10 @@ BEGIN:VEVENT
 SUMMARY:Vibin
 DTSTART:20270109T190000Z
 DTEND:20270109T210000Z
-DTSTAMP:20261216T011121Z
+DTSTAMP:20261216T155917Z
 UID:faea1f26613b@event-collector
-DESCRIPTION:Barabend\, Musik\, Bar\nhttps://loch-wuppertal.de/programm/kal
- ender/vibin-3295
+DESCRIPTION:OFFEN:BAR. Barabend\, Musik\, Bar\nhttps://loch-wuppertal.de/p
+ rogramm/kalender/vibin-3295
 LOCATION:Loch\, Wuppertal
 URL:https://loch-wuppertal.de/programm/kalender/vibin-3295
 END:VEVENT
@@ -266,10 +266,10 @@ BEGIN:VEVENT
 SUMMARY:Melrebelle + Superflix
 DTSTART:20270115T190000Z
 DTEND:20270115T210000Z
-DTSTAMP:20261216T011121Z
+DTSTAMP:20261216T155917Z
 UID:26e4f5dd31d3@event-collector
-DESCRIPTION:Barabend\, Musik\, Bar\nhttps://loch-wuppertal.de/programm/kal
- ender/melrebelle-superflix-3300
+DESCRIPTION:OFFEN:BAR. Barabend\, Musik\, Bar\nhttps://loch-wuppertal.de/p
+ rogramm/kalender/melrebelle-superflix-3300
 LOCATION:Loch\, Wuppertal
 URL:https://loch-wuppertal.de/programm/kalender/melrebelle-superflix-3300
 END:VEVENT
@@ -277,10 +277,10 @@ BEGIN:VEVENT
 SUMMARY:Listen (t)here feat. Lars Dorsch
 DTSTART:20270116T190000Z
 DTEND:20270116T210000Z
-DTSTAMP:20261216T011121Z
+DTSTAMP:20261216T155917Z
 UID:44eea6ec26fc@event-collector
-DESCRIPTION:Barabend\, Musik\, Bar\nhttps://loch-wuppertal.de/programm/kal
- ender/listen-t-here-feat-lars-dorsch-3240
+DESCRIPTION:OFFEN:BAR. Barabend\, Musik\, Bar\nhttps://loch-wuppertal.de/p
+ rogramm/kalender/listen-t-here-feat-lars-dorsch-3240
 LOCATION:Loch\, Wuppertal
 URL:https://loch-wuppertal.de/programm/kalender/listen-t-here-feat-lars-do
  rsch-3240
@@ -289,10 +289,10 @@ BEGIN:VEVENT
 SUMMARY:MA1
 DTSTART:20270122T190000Z
 DTEND:20270122T210000Z
-DTSTAMP:20261216T011121Z
+DTSTAMP:20261216T155917Z
 UID:7ac0e569f1e4@event-collector
-DESCRIPTION:Barabend\, Bar\nhttps://loch-wuppertal.de/programm/kalender/ch
- ristian-s-shamey-oliver-kotting-kuswolf-maik-ollhoff-3160
+DESCRIPTION:OFFEN:BAR. Barabend\, Bar\nhttps://loch-wuppertal.de/programm/
+ kalender/christian-s-shamey-oliver-kotting-kuswolf-maik-ollhoff-3160
 LOCATION:Loch\, Wuppertal
 URL:https://loch-wuppertal.de/programm/kalender/christian-s-shamey-oliver-
  kotting-kuswolf-maik-ollhoff-3160
@@ -301,10 +301,10 @@ BEGIN:VEVENT
 SUMMARY:GroovHer + Lumatraxx + Kiosk Force
 DTSTART:20270123T190000Z
 DTEND:20270123T210000Z
-DTSTAMP:20261216T011121Z
+DTSTAMP:20261216T155917Z
 UID:9a6083b901ea@event-collector
-DESCRIPTION:Barabend\, Musik\, Bar\nhttps://loch-wuppertal.de/programm/kal
- ender/groovher-lumatraxx-kiosk-force-3290
+DESCRIPTION:OFFEN:BAR. Barabend\, Musik\, Bar\nhttps://loch-wuppertal.de/p
+ rogramm/kalender/groovher-lumatraxx-kiosk-force-3290
 LOCATION:Loch\, Wuppertal
 URL:https://loch-wuppertal.de/programm/kalender/groovher-lumatraxx-kiosk-f
  orce-3290
@@ -313,7 +313,7 @@ BEGIN:VEVENT
 SUMMARY:Sundowner Collective – After Work Party
 DTSTART:20270128T180000Z
 DTEND:20270128T200000Z
-DTSTAMP:20261216T011121Z
+DTSTAMP:20261216T155917Z
 UID:56d069484319@event-collector
 DESCRIPTION:freestyling w/ inagee\nhttps://www.pelmke.de/veranstaltungen/s
  undowner-collective-after-work-party-freestyling-w-inagee-6/
@@ -325,10 +325,10 @@ BEGIN:VEVENT
 SUMMARY:ooase
 DTSTART:20270129T203000Z
 DTEND:20270129T223000Z
-DTSTAMP:20261216T011121Z
+DTSTAMP:20261216T155917Z
 UID:54a4b43a9920@event-collector
-DESCRIPTION:Barabend\, Musik\, Bar\nhttps://loch-wuppertal.de/programm/kal
- ender/ooase-3292
+DESCRIPTION:OFFEN:BAR. Barabend\, Musik\, Bar\nhttps://loch-wuppertal.de/p
+ rogramm/kalender/ooase-3292
 LOCATION:Loch\, Wuppertal
 URL:https://loch-wuppertal.de/programm/kalender/ooase-3292
 END:VEVENT
@@ -336,7 +336,7 @@ BEGIN:VEVENT
 SUMMARY:Skaboum
 DTSTART:20270130T190000Z
 DTEND:20270130T210000Z
-DTSTAMP:20261216T011121Z
+DTSTAMP:20261216T155917Z
 UID:2fb23f0d0d10@event-collector
 DESCRIPTION:Musik\nhttps://loch-wuppertal.de/programm/kalender/skaboum-322
  3
@@ -347,10 +347,10 @@ BEGIN:VEVENT
 SUMMARY:JVX
 DTSTART:20270130T203000Z
 DTEND:20270130T223000Z
-DTSTAMP:20261216T011121Z
+DTSTAMP:20261216T155917Z
 UID:b27ae24e4d0e@event-collector
-DESCRIPTION:Barabend\, Musik\, Bar\nhttps://loch-wuppertal.de/programm/kal
- ender/jvx-3293
+DESCRIPTION:OFFEN:BAR. Barabend\, Musik\, Bar\nhttps://loch-wuppertal.de/p
+ rogramm/kalender/jvx-3293
 LOCATION:Loch\, Wuppertal
 URL:https://loch-wuppertal.de/programm/kalender/jvx-3293
 END:VEVENT
@@ -358,7 +358,7 @@ BEGIN:VEVENT
 SUMMARY:Lions "Club Club" feat. DJ SOUL2BEAT
 DTSTART:20270204T180000Z
 DTEND:20270204T200000Z
-DTSTAMP:20261216T011121Z
+DTSTAMP:20261216T155917Z
 UID:a7d661a8c263@event-collector
 DESCRIPTION:House\nhttps://domicil-dortmund.de/index.php/programm-details/
  lions-club-club-feat-dj-soul2beat.html
@@ -370,7 +370,7 @@ BEGIN:VEVENT
 SUMMARY:Let's Party!
 DTSTART:20270205T183000Z
 DTEND:20270205T203000Z
-DTSTAMP:20261216T011121Z
+DTSTAMP:20261216T155917Z
 UID:665472019c4d@event-collector
 DESCRIPTION:https://theaterandervolme.de/event/lets-party-1/
 LOCATION:Theater an der Volme\, Hagen
@@ -380,7 +380,7 @@ BEGIN:VEVENT
 SUMMARY:Ballern Ratjada
 DTSTART:20270220T190000Z
 DTEND:20270220T210000Z
-DTSTAMP:20261216T011121Z
+DTSTAMP:20261216T155917Z
 UID:39ee13d299f1@event-collector
 DESCRIPTION:https://www.pelmke.de/veranstaltungen/ballern-ratjada-2/
 LOCATION:Pelmke\, Hagen
@@ -390,7 +390,7 @@ BEGIN:VEVENT
 SUMMARY:Sundowner Collective – After Work Party
 DTSTART:20270225T180000Z
 DTEND:20270225T200000Z
-DTSTAMP:20261216T011121Z
+DTSTAMP:20261216T155917Z
 UID:a2fd1a96a40d@event-collector
 DESCRIPTION:freestyling w/ inagee\nhttps://www.pelmke.de/veranstaltungen/s
  undowner-collective-after-work-party-freestyling-w-inagee-10/
@@ -402,7 +402,7 @@ BEGIN:VEVENT
 SUMMARY:Bunt oder Blau präsentiert: Nubiyan Twist
 DTSTART:20270225T190000Z
 DTEND:20270225T210000Z
-DTSTAMP:20261216T011121Z
+DTSTAMP:20261216T155917Z
 UID:ea0ac255ade5@event-collector
 DESCRIPTION:Dance\, Soul\, HipHop\, Afro\, Afrobeat\nhttps://domicil-dortm
  und.de/index.php/programm-details/nubiyan-twist-12345.html
@@ -414,7 +414,7 @@ BEGIN:VEVENT
 SUMMARY:Let's Party!
 DTSTART:20270320T183000Z
 DTEND:20270320T203000Z
-DTSTAMP:20261216T011121Z
+DTSTAMP:20261216T155917Z
 UID:47ee004f47bc@event-collector
 DESCRIPTION:https://theaterandervolme.de/event/lets-party-2/
 LOCATION:Theater an der Volme\, Hagen
@@ -424,7 +424,7 @@ BEGIN:VEVENT
 SUMMARY:Sundowner Collective – After Work Party
 DTSTART:20270325T180000Z
 DTEND:20270325T200000Z
-DTSTAMP:20261216T011121Z
+DTSTAMP:20261216T155917Z
 UID:8c7cca35467d@event-collector
 DESCRIPTION:freestyling w/ inagee\nhttps://www.pelmke.de/veranstaltungen/s
  undowner-collective-after-work-party-freestyling-w-inagee-11/
@@ -436,7 +436,7 @@ BEGIN:VEVENT
 SUMMARY:Sundowner Collective – After Work Party
 DTSTART:20270422T170000Z
 DTEND:20270422T190000Z
-DTSTAMP:20261216T011121Z
+DTSTAMP:20261216T155917Z
 UID:10a0dcf50e34@event-collector
 DESCRIPTION:freestyling w/ inagee\nhttps://www.pelmke.de/veranstaltungen/s
  undowner-collective-after-work-party-freestyling-w-inagee-13/
@@ -448,7 +448,7 @@ BEGIN:VEVENT
 SUMMARY:Sundowner Collective – After Work Party
 DTSTART:20270520T170000Z
 DTEND:20270520T190000Z
-DTSTAMP:20261216T011121Z
+DTSTAMP:20261216T155917Z
 UID:705e48be0a17@event-collector
 DESCRIPTION:freestyling w/ inagee\nhttps://www.pelmke.de/veranstaltungen/s
  undowner-collective-after-work-party-freestyling-w-inagee-14/
@@ -460,7 +460,7 @@ BEGIN:VEVENT
 SUMMARY:Sundowner Collective – After Work Party
 DTSTART:20270624T170000Z
 DTEND:20270624T190000Z
-DTSTAMP:20261216T011121Z
+DTSTAMP:20261216T155917Z
 UID:5144c0ed3e8a@event-collector
 DESCRIPTION:freestyling w/ inagee\nhttps://www.pelmke.de/veranstaltungen/s
  undowner-collective-after-work-party-freestyling-w-inagee-15/
@@ -472,7 +472,7 @@ BEGIN:VEVENT
 SUMMARY:Sundowner Collective – After Work Party
 DTSTART:20270923T170000Z
 DTEND:20270923T190000Z
-DTSTAMP:20261216T011121Z
+DTSTAMP:20261216T155917Z
 UID:517b6f49687c@event-collector
 DESCRIPTION:freestyling w/ inagee\nhttps://www.pelmke.de/veranstaltungen/s
  undowner-collective-after-work-party-freestyling-w-inagee-16/
@@ -484,7 +484,7 @@ BEGIN:VEVENT
 SUMMARY:Sundowner Collective – After Work Party
 DTSTART:20271028T170000Z
 DTEND:20271028T190000Z
-DTSTAMP:20261216T011121Z
+DTSTAMP:20261216T155917Z
 UID:a7645eda1305@event-collector
 DESCRIPTION:freestyling w/ inagee\nhttps://www.pelmke.de/veranstaltungen/s
  undowner-collective-after-work-party-freestyling-w-inagee-17/
@@ -496,7 +496,7 @@ BEGIN:VEVENT
 SUMMARY:Sundowner Collective – After Work Party
 DTSTART:20271125T180000Z
 DTEND:20271125T200000Z
-DTSTAMP:20261216T011121Z
+DTSTAMP:20261216T155917Z
 UID:5c283d41ed80@event-collector
 DESCRIPTION:freestyling w/ inagee\nhttps://www.pelmke.de/veranstaltungen/s
  undowner-collective-after-work-party-freestyling-w-inagee-12/
