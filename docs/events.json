@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T12:40:50+01:00",
+ "generated": "2026-12-18T12:17:35+01:00",
  "tags": [
   "konzert",
   "jam-session",
@@ -78,86 +78,6 @@
   }
  ],
  "events": [
-  {
-   "id": "7292292bb990",
-   "venue_id": "rottstr5",
-   "title": "Pop Up Theater in Wattenscheid: Die Wand",
-   "date": "2026-12-03",
-   "time": "19:00",
-   "time_known": true,
-   "tags": [
-    "theater"
-   ],
-   "genre": null,
-   "description": "Von Marlen Haushofer | Regie Alexander Ritter. Auswärts.",
-   "url": "https://rottstr5-theater.de/pop-up-theater-die-wand.html",
-   "location_override": "Wattenscheid",
-   "recurring": false,
-   "classified": true,
-   "first_seen": "2026-11-18T23:59:30+01:00",
-   "last_seen": "2026-12-03T06:00:29+01:00",
-   "gone": false
-  },
-  {
-   "id": "419819e47bc3",
-   "venue_id": "loch",
-   "title": "ANNA.LUCA // Small Friendly Giant",
-   "date": "2026-12-03",
-   "time": "20:00",
-   "time_known": true,
-   "tags": [
-    "konzert"
-   ],
-   "genre": "Jazz",
-   "description": "Musik",
-   "url": "https://loch-wuppertal.de/programm/kalender/anna-luca-small-friendly-giant-3094",
-   "location_override": null,
-   "recurring": false,
-   "classified": true,
-   "first_seen": "2026-11-19T23:31:50+01:00",
-   "last_seen": "2026-12-03T06:00:29+01:00",
-   "gone": false
-  },
-  {
-   "id": "242887ecaf3f",
-   "venue_id": "domicil",
-   "title": "Shining Hour - Duo-Konzert Frank Scheele & Peter H. Köcke",
-   "date": "2026-12-03",
-   "time": "20:00",
-   "time_known": true,
-   "tags": [
-    "konzert"
-   ],
-   "genre": "Jazz",
-   "description": "",
-   "url": "https://domicil-dortmund.de/programm-details/shining-hour-11975.html",
-   "location_override": null,
-   "recurring": false,
-   "classified": true,
-   "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-03T06:00:29+01:00",
-   "gone": false
-  },
-  {
-   "id": "fffd2d771fa3",
-   "venue_id": "werkhof",
-   "title": "4Music Night",
-   "date": "2026-12-03",
-   "time": "20:15",
-   "time_known": true,
-   "tags": [
-    "konzert"
-   ],
-   "genre": null,
-   "description": "Für leidenschaftliche Konzertbesucher, Musikliebhaber oder einfach für alle, die sich [...]",
-   "url": "https://werkhof-kulturzentrum.de/event/4-music-night-3/",
-   "location_override": null,
-   "recurring": false,
-   "classified": true,
-   "first_seen": "2026-11-19T02:01:43+01:00",
-   "last_seen": "2026-12-03T06:00:29+01:00",
-   "gone": false
-  },
   {
    "id": "008d26edf8b2",
    "venue_id": "pelmke",
@@ -1398,7 +1318,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T23:31:50+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -1418,7 +1338,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T00:25:38+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -1438,7 +1358,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -1458,7 +1378,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T00:25:38+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -1478,7 +1398,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T02:01:43+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -1492,13 +1412,13 @@
     "konzert"
    ],
    "genre": "Special",
-   "description": "Special",
+   "description": "",
    "url": "https://domicil-dortmund.de/programm-details/herbelicious.html",
    "location_override": null,
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -1513,13 +1433,13 @@
     "party"
    ],
    "genre": "Barabend",
-   "description": "OFFEN:BAR. Wort, Barabend, Musik, Bar",
+   "description": "OFFEN:BAR. Barabend, Musik, Bar",
    "url": "https://loch-wuppertal.de/programm/kalender/mauzmon-unbreakable-daani-3186",
    "location_override": null,
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T23:31:50+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -1540,7 +1460,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-12-08T17:43:11+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -1560,7 +1480,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T00:25:38+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -1581,7 +1501,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -1602,7 +1522,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T23:31:50+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -1616,13 +1536,13 @@
     "konzert"
    ],
    "genre": "Jazz",
-   "description": "Jazz",
+   "description": "",
    "url": "https://domicil-dortmund.de/programm-details/stefan-bauer-12338.html",
    "location_override": null,
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -1642,7 +1562,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T02:01:43+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -1662,7 +1582,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-12-02T00:52:41+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -1682,7 +1602,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T00:25:38+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -1696,13 +1616,13 @@
     "sonstiges"
    ],
    "genre": null,
-   "description": "Ägypten",
+   "description": "",
    "url": "https://www.pelmke.de/veranstaltungen/mit-pelmke-kulinarisch-um-die-welt-aegypten/",
    "location_override": null,
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -1722,7 +1642,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-12-11T22:57:51+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -1742,7 +1662,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-12-09T19:57:38+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -1757,13 +1677,13 @@
     "konzert"
    ],
    "genre": "Jazz",
-   "description": "Jazz",
+   "description": "",
    "url": "https://domicil-dortmund.de/programm-details/monday-night-session-12630.html",
    "location_override": null,
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -1784,7 +1704,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T23:31:50+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -1804,7 +1724,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-12-07T17:58:56+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -1824,7 +1744,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-12-11T22:57:51+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -1837,14 +1757,14 @@
    "tags": [
     "konzert"
    ],
-   "genre": "Jazz",
-   "description": "Jazz, Groove, Big Band, World Music",
+   "genre": "Jazz, Groove, Big Band, World Music",
+   "description": "",
    "url": "https://domicil-dortmund.de/programm-details/54-weihnachts-jazzmatinee-im-opernhaus.html",
    "location_override": null,
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -1859,13 +1779,13 @@
     "konzert"
    ],
    "genre": "Jazz",
-   "description": "Jazz",
+   "description": "",
    "url": "https://domicil-dortmund.de/programm-details/x-mas-jazz-session-12740.html",
    "location_override": null,
    "recurring": false,
    "classified": true,
    "first_seen": "2026-12-14T23:37:34+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -1885,7 +1805,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T02:01:43+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -1905,7 +1825,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-12-02T00:52:41+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -1925,7 +1845,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -1945,7 +1865,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T23:31:50+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -1960,13 +1880,13 @@
     "lesung"
    ],
    "genre": null,
-   "description": "",
+   "description": "musikalische Lesung mit Damian Copp & Sven Söhnchen",
    "url": "https://www.pelmke.de/veranstaltungen/drecksack-musikalische-lesung-mit-damian-copp-sven-soehnchen/",
    "location_override": null,
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-20T15:05:54+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -1986,7 +1906,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-12-09T19:57:38+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -2000,13 +1920,13 @@
     "jam-session"
    ],
    "genre": "Jazz",
-   "description": "Jazz",
+   "description": "",
    "url": "https://domicil-dortmund.de/programm-details/monday-night-session-12631.html",
    "location_override": null,
    "recurring": false,
    "classified": true,
    "first_seen": "2026-12-14T23:37:34+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -2026,7 +1946,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T23:59:29+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -2046,7 +1966,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T00:25:38+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -2060,13 +1980,13 @@
     "party"
    ],
    "genre": "Pop, Soul, Rock, House",
-   "description": "Pop, Soul, Rock, House",
+   "description": "",
    "url": "https://domicil-dortmund.de/programm-details/silvesterparty-11970.html",
    "location_override": null,
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -2087,7 +2007,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-21T14:28:13+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -2108,7 +2028,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-29T15:15:29+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -2128,7 +2048,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-12-07T17:58:56+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -2148,7 +2068,7 @@
    "recurring": true,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -2163,12 +2083,12 @@
    ],
    "genre": null,
    "description": "",
-   "url": "https://domicil-dortmund.de/index.php/programm-details/40-party-12073.html",
+   "url": "https://domicil-dortmund.de/programm-details/40-party-12073.html",
    "location_override": null,
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-20T15:05:54+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -2183,13 +2103,33 @@
     "konzert"
    ],
    "genre": "Jazz",
-   "description": "Jazz",
+   "description": "",
    "url": "https://domicil-dortmund.de/index.php/programm-details/monday-night-session-12632.html",
    "location_override": null,
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
+   "gone": false
+  },
+  {
+   "id": "c0157e67331f",
+   "venue_id": "domicil",
+   "title": "Folkwang Jazz feat. Hugo Read und Sebastian Gille Quartett",
+   "date": "2027-01-06",
+   "time": "20:00",
+   "time_known": true,
+   "tags": [
+    "konzert"
+   ],
+   "genre": null,
+   "description": "",
+   "url": "https://domicil-dortmund.de/index.php/programm-details/folkwang-jazz-12599.html",
+   "location_override": null,
+   "recurring": false,
+   "classified": true,
+   "first_seen": "2026-12-18T12:17:35+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -2209,7 +2149,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T02:01:43+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -2222,14 +2162,14 @@
    "tags": [
     "konzert"
    ],
-   "genre": "Jazz",
-   "description": "Jazz, Improvisation",
+   "genre": "Jazz, Improvisation",
+   "description": "",
    "url": "https://domicil-dortmund.de/index.php/programm-details/alexandra-lehmler-trio.html",
    "location_override": null,
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -2250,7 +2190,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-12-05T15:21:10+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -2270,7 +2210,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -2290,7 +2230,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T02:01:43+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -2311,7 +2251,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-29T15:15:29+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -2331,7 +2271,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-25T16:36:10+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -2351,7 +2291,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-12-16T02:10:06+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -2372,7 +2312,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-25T16:36:10+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -2393,7 +2333,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-12-11T22:57:51+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -2407,13 +2347,13 @@
     "konzert"
    ],
    "genre": "Jazz",
-   "description": "Jazz",
+   "description": "",
    "url": "https://domicil-dortmund.de/index.php/programm-details/westfalenjazzpreistr%C3%A4ger-leif-berger-quartett.html",
    "location_override": null,
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-26T16:14:30+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -2433,7 +2373,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T02:01:43+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -2453,7 +2393,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -2474,7 +2414,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-28T15:12:02+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -2494,7 +2434,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-12-14T23:37:34+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -2514,7 +2454,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-23T16:58:05+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -2534,7 +2474,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-12-14T23:37:34+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -2555,7 +2495,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-25T16:36:10+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -2576,7 +2516,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -2590,13 +2530,13 @@
     "sonstiges"
    ],
    "genre": null,
-   "description": "Winterküche",
+   "description": "",
    "url": "https://www.pelmke.de/veranstaltungen/mit-pelmke-kulinarisch-um-die-welt-winterkueche/",
    "location_override": null,
    "recurring": false,
    "classified": true,
    "first_seen": "2026-12-14T23:37:34+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -2616,7 +2556,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T02:01:43+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -2636,7 +2576,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T02:01:43+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -2656,7 +2596,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-12-14T23:37:34+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -2670,13 +2610,13 @@
     "lesung"
    ],
    "genre": null,
-   "description": "",
+   "description": "GEGEN DEN STROM",
    "url": "https://www.pelmke.de/veranstaltungen/ralf-stegner-gemeinsame-sicherheit-heute-gegen-den-strom/",
    "location_override": null,
    "recurring": false,
    "classified": true,
    "first_seen": "2026-12-08T17:43:11+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -2696,7 +2636,27 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
+   "gone": false
+  },
+  {
+   "id": "be87bbcff173",
+   "venue_id": "domicil",
+   "title": "Flinta* Session",
+   "date": "2027-01-20",
+   "time": "20:00",
+   "time_known": true,
+   "tags": [
+    "jam-session"
+   ],
+   "genre": null,
+   "description": "",
+   "url": "https://domicil-dortmund.de/index.php/programm-details/session-12609.html",
+   "location_override": null,
+   "recurring": false,
+   "classified": true,
+   "first_seen": "2026-12-18T12:17:35+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -2709,14 +2669,14 @@
    "tags": [
     "konzert"
    ],
-   "genre": "Avantgarde",
-   "description": "Avantgarde, Improvisation, Urban",
+   "genre": "Avantgarde, Improvisation, Urban",
+   "description": "",
    "url": "https://domicil-dortmund.de/index.php/programm-details/the-dorf-12381.html",
    "location_override": null,
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -2736,7 +2696,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -2756,7 +2716,27 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-12-14T23:37:34+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
+   "gone": false
+  },
+  {
+   "id": "33aee13693c3",
+   "venue_id": "domicil",
+   "title": "Aka String Trio",
+   "date": "2027-01-22",
+   "time": "20:00",
+   "time_known": true,
+   "tags": [
+    "konzert"
+   ],
+   "genre": null,
+   "description": "",
+   "url": "https://domicil-dortmund.de/index.php/programm-details/aka-string-trio.html",
+   "location_override": null,
+   "recurring": false,
+   "classified": true,
+   "first_seen": "2026-12-18T12:17:35+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -2776,7 +2756,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T02:01:43+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -2797,7 +2777,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-25T16:36:10+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -2818,7 +2798,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-12-16T02:10:06+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -2839,7 +2819,27 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-12-05T15:21:10+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
+   "gone": false
+  },
+  {
+   "id": "d35a12439047",
+   "venue_id": "domicil",
+   "title": "25 Jahre Firestarter - die Party",
+   "date": "2027-01-23",
+   "time": "21:00",
+   "time_known": true,
+   "tags": [
+    "party"
+   ],
+   "genre": null,
+   "description": "",
+   "url": "https://domicil-dortmund.de/index.php/programm-details/vermietung-party-chris-firestarter-ab-21-h.html",
+   "location_override": null,
+   "recurring": false,
+   "classified": true,
+   "first_seen": "2026-12-18T12:17:35+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -2859,7 +2859,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-12-05T15:21:10+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -2880,7 +2880,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-25T16:36:10+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -2901,7 +2901,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-22T14:20:49+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -2923,7 +2923,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -2936,14 +2936,14 @@
    "tags": [
     "konzert"
    ],
-   "genre": "Modern Jazz",
-   "description": "Jazz, Contemporary, Modern Jazz",
+   "genre": "Jazz, Contemporary, Modern Jazz",
+   "description": "",
    "url": "https://domicil-dortmund.de/index.php/programm-details/jorge-rossy-quartet-feat-jorge-rossy-milena-casado-robert-landfermann-cornelia-nilsson.html",
    "location_override": null,
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -2963,7 +2963,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T02:01:43+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -2983,7 +2983,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -3023,7 +3023,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -3037,13 +3037,13 @@
     "konzert"
    ],
    "genre": null,
-   "description": "",
+   "description": "Support: Neue Paranoia",
    "url": "https://www.pelmke.de/veranstaltungen/franks-white-canvas-support-neue-paranoia/",
    "location_override": null,
    "recurring": false,
    "classified": true,
    "first_seen": "2026-12-04T06:57:01+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -3063,7 +3063,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-12-05T15:21:10+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -3084,7 +3084,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-12-05T15:21:10+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -3104,7 +3104,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-12-16T02:10:06+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -3124,7 +3124,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-12-16T02:10:06+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -3145,7 +3145,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-26T16:14:30+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -3165,7 +3165,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T02:01:43+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -3186,7 +3186,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-28T15:12:02+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -3206,7 +3206,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-12-16T02:10:06+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -3226,7 +3226,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -3247,7 +3247,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-25T16:36:10+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -3262,13 +3262,13 @@
     "party"
    ],
    "genre": "House",
-   "description": "House",
+   "description": "",
    "url": "https://domicil-dortmund.de/index.php/programm-details/lions-club-club-feat-dj-soul2beat.html",
    "location_override": null,
    "recurring": false,
    "classified": true,
    "first_seen": "2026-12-11T22:57:51+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -3288,7 +3288,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -3308,7 +3308,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T02:01:43+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -3329,7 +3329,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -3349,7 +3349,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T23:31:50+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -3362,14 +3362,14 @@
    "tags": [
     "konzert"
    ],
-   "genre": "Experimental",
-   "description": "Experimental, Vocal Jazz",
+   "genre": "Experimental, Vocal Jazz",
+   "description": "",
    "url": "https://domicil-dortmund.de/index.php/programm-details/tamara-lukashenka-rilke.html",
    "location_override": null,
    "recurring": false,
    "classified": true,
    "first_seen": "2026-12-16T02:10:06+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -3389,7 +3389,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -3409,7 +3409,7 @@
    "recurring": true,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -3429,7 +3429,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-12-14T23:37:34+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -3471,7 +3471,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-12-11T22:57:51+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -3491,7 +3491,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T23:31:50+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -3511,7 +3511,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-21T14:28:13+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -3531,7 +3531,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -3551,7 +3551,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T02:01:43+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -3571,7 +3571,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -3585,13 +3585,13 @@
     "konzert"
    ],
    "genre": "Jazz",
-   "description": "Jazz",
+   "description": "",
    "url": "https://domicil-dortmund.de/index.php/programm-details/f%C3%B6rderpreis-jazz-domicil.html",
    "location_override": null,
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-23T16:58:05+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -3611,7 +3611,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -3631,7 +3631,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T02:01:43+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -3651,7 +3651,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-12-16T02:10:06+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -3671,7 +3671,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -3685,13 +3685,13 @@
     "konzert"
    ],
    "genre": "Pop",
-   "description": "Pop",
+   "description": "",
    "url": "https://domicil-dortmund.de/index.php/programm-details/das-dortmunder-rudelsingen-12457.html",
    "location_override": null,
    "recurring": false,
    "classified": true,
    "first_seen": "2026-12-16T02:10:06+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -3711,7 +3711,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -3724,14 +3724,14 @@
    "tags": [
     "konzert"
    ],
-   "genre": "Jazz",
-   "description": "Jazz, Electronics, Rock",
+   "genre": "Jazz, Electronics, Rock",
+   "description": "",
    "url": "https://domicil-dortmund.de/index.php/programm-details/eivind-aarset-12432.html",
    "location_override": null,
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T23:08:52+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -3751,7 +3751,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T23:31:50+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -3764,14 +3764,14 @@
    "tags": [
     "konzert"
    ],
-   "genre": "Avantgarde",
-   "description": "Avantgarde, Improvisation, Urban",
+   "genre": "Avantgarde, Improvisation, Urban",
+   "description": "",
    "url": "https://domicil-dortmund.de/index.php/programm-details/the-dorf-12382.html",
    "location_override": null,
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -3811,7 +3811,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -3832,7 +3832,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-12-02T00:52:41+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -3852,7 +3852,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -3872,7 +3872,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -3892,7 +3892,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -3912,7 +3912,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -3934,7 +3934,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -3954,7 +3954,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -3968,14 +3968,14 @@
     "konzert",
     "party"
    ],
-   "genre": "Afrobeat",
-   "description": "Dance, Soul, HipHop, Afro, Afrobeat",
+   "genre": "Dance, Soul, HipHop, Afro, Afrobeat",
+   "description": "",
    "url": "https://domicil-dortmund.de/index.php/programm-details/nubiyan-twist-12345.html",
    "location_override": null,
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -3995,7 +3995,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -4015,7 +4015,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T23:31:50+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -4056,7 +4056,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -4076,7 +4076,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T02:01:43+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -4096,7 +4096,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T23:31:50+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -4109,14 +4109,14 @@
    "tags": [
     "konzert"
    ],
-   "genre": "Indie-Pop",
-   "description": "Jazz, Groove, Indie-Pop",
+   "genre": "Jazz, Groove, Indie-Pop",
+   "description": "",
    "url": "https://domicil-dortmund.de/index.php/programm-details/opt2-girls-in-airports.html",
    "location_override": null,
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -4136,7 +4136,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T02:01:43+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -4156,7 +4156,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -4176,7 +4176,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T23:31:50+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -4196,7 +4196,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-12-05T15:21:10+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -4216,7 +4216,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -4236,7 +4236,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -4256,7 +4256,7 @@
    "recurring": true,
    "classified": true,
    "first_seen": "2026-12-06T15:25:12+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -4276,7 +4276,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -4296,7 +4296,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T23:31:50+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -4316,7 +4316,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -4336,7 +4336,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T02:01:43+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -4356,7 +4356,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T23:08:52+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -4376,7 +4376,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -4396,7 +4396,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T02:01:43+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -4436,7 +4436,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-12-05T15:21:10+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -4456,7 +4456,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-12-16T02:10:06+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -4476,7 +4476,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -4496,7 +4496,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T02:01:43+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -4516,7 +4516,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -4537,7 +4537,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T23:31:50+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -4557,7 +4557,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -4577,7 +4577,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T23:08:52+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -4598,7 +4598,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -4618,7 +4618,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -4638,7 +4638,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-21T14:28:13+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -4658,7 +4658,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T02:01:43+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -4678,7 +4678,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-26T16:14:30+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -4700,7 +4700,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -4713,14 +4713,14 @@
    "tags": [
     "konzert"
    ],
-   "genre": "Funk",
-   "description": "Jazz, Funk, Soul",
+   "genre": "Jazz, Funk, Soul",
+   "description": "",
    "url": "https://domicil-dortmund.de/index.php/programm-details/theodor.html",
    "location_override": null,
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -4733,14 +4733,14 @@
    "tags": [
     "konzert"
    ],
-   "genre": "Big Band",
-   "description": "Jazz, Big Band",
+   "genre": "Jazz, Big Band",
+   "description": "",
    "url": "https://domicil-dortmund.de/index.php/programm-details/1-orchestre-national-de-jazz.html",
    "location_override": null,
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T23:08:52+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -4760,7 +4760,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T02:01:43+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -4780,7 +4780,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T02:01:43+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -4794,13 +4794,13 @@
     "konzert"
    ],
    "genre": "Musik",
-   "description": "Salon Knallenfalls. Mehr erfahren",
+   "description": "Salon Knallenfalls. Musik",
    "url": "https://loch-wuppertal.de/programm/kalender/marvin-hoffmann-3213",
    "location_override": null,
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T23:31:50+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -4814,13 +4814,13 @@
     "konzert"
    ],
    "genre": "Special",
-   "description": "Special",
+   "description": "",
    "url": "https://domicil-dortmund.de/index.php/programm-details/fortuna-ehrenfeld.html",
    "location_override": null,
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -4840,7 +4840,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-12-16T02:10:06+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -4860,7 +4860,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -4880,7 +4880,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -4900,7 +4900,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T02:01:43+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -4920,7 +4920,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -4940,7 +4940,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-12-09T19:57:38+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -4960,7 +4960,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -4981,7 +4981,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T23:31:50+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -4995,13 +4995,13 @@
     "workshop"
    ],
    "genre": "KI",
-   "description": "",
+   "description": "GEGEN DEN STROM",
    "url": "https://www.pelmke.de/veranstaltungen/interaktiver-workshop-wer-denkt-wenn-die-ki-antwortet-gegen-den-strom/",
    "location_override": null,
    "recurring": false,
    "classified": true,
    "first_seen": "2026-12-10T21:52:40+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -5021,7 +5021,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-23T16:58:05+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -5043,7 +5043,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -5063,7 +5063,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -5083,7 +5083,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -5103,7 +5103,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T02:01:43+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -5123,7 +5123,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -5143,7 +5143,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T02:01:43+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -5163,7 +5163,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -5183,7 +5183,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-12-16T02:10:06+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -5203,7 +5203,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T23:31:50+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -5223,7 +5223,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T23:31:50+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -5245,7 +5245,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -5265,7 +5265,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T23:08:52+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -5285,7 +5285,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T02:01:43+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -5299,13 +5299,13 @@
     "lesung"
    ],
    "genre": null,
-   "description": "",
+   "description": "GEGEN DEN STROM",
    "url": "https://www.pelmke.de/veranstaltungen/daniel-marwecki-wuerdevoller-abstieg-gegen-den-strom/",
    "location_override": null,
    "recurring": false,
    "classified": true,
    "first_seen": "2026-12-08T17:43:11+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -5325,7 +5325,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -5339,13 +5339,13 @@
     "konzert"
    ],
    "genre": "Global Music",
-   "description": "Global Music",
+   "description": "",
    "url": "https://domicil-dortmund.de/index.php/programm-details/quadro-nuevo-12196.html",
    "location_override": null,
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -5359,14 +5359,14 @@
     "konzert",
     "workshop"
    ],
-   "genre": "HipHop",
-   "description": "HipHop, Groove",
+   "genre": "HipHop, Groove",
+   "description": "",
    "url": "https://domicil-dortmund.de/index.php/programm-details/soundzz-klangvokal-12636.html",
    "location_override": null,
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -5388,7 +5388,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -5408,7 +5408,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T02:01:43+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -5430,7 +5430,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -5452,7 +5452,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -5474,7 +5474,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -5494,7 +5494,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T02:01:43+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -5516,7 +5516,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   },
   {
@@ -5538,7 +5538,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-17T12:40:50+01:00",
+   "last_seen": "2026-12-18T12:17:35+01:00",
    "gone": false
   }
  ]
