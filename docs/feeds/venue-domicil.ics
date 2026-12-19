@@ -2,21 +2,11 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//event-collector//DE
 BEGIN:VEVENT
-SUMMARY:Herbelicious
-DTSTART:20261218T200000Z
-DTEND:20261218T220000Z
-DTSTAMP:20261218T111849Z
-UID:f538bbcb678c@event-collector
-DESCRIPTION:https://domicil-dortmund.de/programm-details/herbelicious.html
-LOCATION:domicil\, Dortmund
-URL:https://domicil-dortmund.de/programm-details/herbelicious.html
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Benny`s Long Shadow feat. Stefan Bauer\, Chris Bacas\, Mike Roelof
  s\, Yonga Sun
 DTSTART:20261219T190000Z
 DTEND:20261219T210000Z
-DTSTAMP:20261218T111849Z
+DTSTAMP:20261219T104711Z
 UID:b3b7be3a0e84@event-collector
 DESCRIPTION:https://domicil-dortmund.de/programm-details/stefan-bauer-1233
  8.html
@@ -27,7 +17,7 @@ BEGIN:VEVENT
 SUMMARY:Vinyl Shake: N.Elke & Bellbottom
 DTSTART:20261221T190000Z
 DTEND:20261221T210000Z
-DTSTAMP:20261218T111849Z
+DTSTAMP:20261219T104711Z
 UID:9078d384472b@event-collector
 DESCRIPTION:https://domicil-dortmund.de/programm-details/vinyl-shake-n-elk
  e-bellbottom.html
@@ -39,7 +29,7 @@ BEGIN:VEVENT
 SUMMARY:Monday Night Session
 DTSTART:20261221T193000Z
 DTEND:20261221T213000Z
-DTSTAMP:20261218T111849Z
+DTSTAMP:20261219T104711Z
 UID:966aa7f22c51@event-collector
 DESCRIPTION:https://domicil-dortmund.de/programm-details/monday-night-sess
  ion-12630.html
@@ -51,7 +41,7 @@ BEGIN:VEVENT
 SUMMARY:54. Weihnachts-Jazzmatinee im Opernhaus
 DTSTART:20261226T100000Z
 DTEND:20261226T120000Z
-DTSTAMP:20261218T111849Z
+DTSTAMP:20261219T104711Z
 UID:4d110bb33010@event-collector
 DESCRIPTION:https://domicil-dortmund.de/programm-details/54-weihnachts-jaz
  zmatinee-im-opernhaus.html
@@ -63,7 +53,7 @@ BEGIN:VEVENT
 SUMMARY:X-Mas Jazz Session
 DTSTART:20261226T180000Z
 DTEND:20261226T200000Z
-DTSTAMP:20261218T111849Z
+DTSTAMP:20261219T104711Z
 UID:9b01d58b7809@event-collector
 DESCRIPTION:https://domicil-dortmund.de/programm-details/x-mas-jazz-sessio
  n-12740.html
@@ -75,7 +65,7 @@ BEGIN:VEVENT
 SUMMARY:Vinyl Shake: Stefan & EKE
 DTSTART:20261228T190000Z
 DTEND:20261228T210000Z
-DTSTAMP:20261218T111849Z
+DTSTAMP:20261219T104711Z
 UID:739c1b973663@event-collector
 DESCRIPTION:https://domicil-dortmund.de/programm-details/vinyl-shake-stefa
  n-eke-12706.html
@@ -87,7 +77,7 @@ BEGIN:VEVENT
 SUMMARY:Monday Night Session
 DTSTART:20261228T193000Z
 DTEND:20261228T213000Z
-DTSTAMP:20261218T111849Z
+DTSTAMP:20261219T104711Z
 UID:af17f274350c@event-collector
 DESCRIPTION:https://domicil-dortmund.de/programm-details/monday-night-sess
  ion-12631.html
@@ -99,7 +89,7 @@ BEGIN:VEVENT
 SUMMARY:Silvesterparty im domicil
 DTSTART:20261231T200000Z
 DTEND:20261231T220000Z
-DTSTAMP:20261218T111849Z
+DTSTAMP:20261219T104711Z
 UID:951b1487dfa3@event-collector
 DESCRIPTION:https://domicil-dortmund.de/programm-details/silvesterparty-11
  970.html
@@ -110,7 +100,7 @@ BEGIN:VEVENT
 SUMMARY:40+ Party
 DTSTART:20270102T200000Z
 DTEND:20270102T220000Z
-DTSTAMP:20261218T111849Z
+DTSTAMP:20261219T104711Z
 UID:5bb1decb91ab@event-collector
 DESCRIPTION:https://domicil-dortmund.de/programm-details/40-party-12073.ht
  ml
@@ -121,7 +111,7 @@ BEGIN:VEVENT
 SUMMARY:Monday Night Session
 DTSTART:20270104T193000Z
 DTEND:20270104T213000Z
-DTSTAMP:20261218T111849Z
+DTSTAMP:20261219T104711Z
 UID:ae68356f137c@event-collector
 DESCRIPTION:https://domicil-dortmund.de/index.php/programm-details/monday-
  night-session-12632.html
@@ -133,7 +123,7 @@ BEGIN:VEVENT
 SUMMARY:Folkwang Jazz feat. Hugo Read und Sebastian Gille Quartett
 DTSTART:20270106T190000Z
 DTEND:20270106T210000Z
-DTSTAMP:20261218T111849Z
+DTSTAMP:20261219T104711Z
 UID:c0157e67331f@event-collector
 DESCRIPTION:https://domicil-dortmund.de/index.php/programm-details/folkwan
  g-jazz-12599.html
@@ -145,7 +135,7 @@ BEGIN:VEVENT
 SUMMARY:Alexandra Lehmler Trio
 DTSTART:20270108T190000Z
 DTEND:20270108T210000Z
-DTSTAMP:20261218T111849Z
+DTSTAMP:20261219T104711Z
 UID:9ac988a18d20@event-collector
 DESCRIPTION:https://domicil-dortmund.de/index.php/programm-details/alexand
  ra-lehmler-trio.html
@@ -157,7 +147,7 @@ BEGIN:VEVENT
 SUMMARY:Stevie's Call– The Jazz of Stevie Wonder
 DTSTART:20270109T190000Z
 DTEND:20270109T210000Z
-DTSTAMP:20261218T111849Z
+DTSTAMP:20261219T104711Z
 UID:f96714e480bc@event-collector
 DESCRIPTION:https://domicil-dortmund.de/index.php/programm-details/stevies
  -call-12283.html
@@ -169,7 +159,7 @@ BEGIN:VEVENT
 SUMMARY:SOUNDZZ Familienkonzert
 DTSTART:20270110T150000Z
 DTEND:20270110T170000Z
-DTSTAMP:20261218T111849Z
+DTSTAMP:20261219T104711Z
 UID:ae31f6a6a1ed@event-collector
 DESCRIPTION:https://domicil-dortmund.de/index.php/programm-details/soundzz
  -12643.html
@@ -181,7 +171,7 @@ BEGIN:VEVENT
 SUMMARY:Westfalenjazzpreis 2027: Leif Berger Quartett
 DTSTART:20270114T190000Z
 DTEND:20270114T210000Z
-DTSTAMP:20261218T111849Z
+DTSTAMP:20261219T104711Z
 UID:c1db9ce1bcc2@event-collector
 DESCRIPTION:https://domicil-dortmund.de/index.php/programm-details/westfal
  enjazzpreistr%C3%A4ger-leif-berger-quartett.html
@@ -193,7 +183,7 @@ BEGIN:VEVENT
 SUMMARY:27. Jazzfestival der TU Dortmund
 DTSTART:20270116T190000Z
 DTEND:20270116T210000Z
-DTSTAMP:20261218T111849Z
+DTSTAMP:20261219T104711Z
 UID:8786c670694e@event-collector
 DESCRIPTION:https://domicil-dortmund.de/index.php/programm-details/unijazz
  -festival-12408.html
@@ -205,7 +195,7 @@ BEGIN:VEVENT
 SUMMARY:Flinta* Session
 DTSTART:20270120T190000Z
 DTEND:20270120T210000Z
-DTSTAMP:20261218T111849Z
+DTSTAMP:20261219T104711Z
 UID:be87bbcff173@event-collector
 DESCRIPTION:https://domicil-dortmund.de/index.php/programm-details/session
  -12609.html
@@ -217,7 +207,7 @@ BEGIN:VEVENT
 SUMMARY:The Dorf
 DTSTART:20270121T190000Z
 DTEND:20270121T210000Z
-DTSTAMP:20261218T111849Z
+DTSTAMP:20261219T104711Z
 UID:8bd7eb276615@event-collector
 DESCRIPTION:https://domicil-dortmund.de/index.php/programm-details/the-dor
  f-12381.html
@@ -229,7 +219,7 @@ BEGIN:VEVENT
 SUMMARY:Aka String Trio
 DTSTART:20270122T190000Z
 DTEND:20270122T210000Z
-DTSTAMP:20261218T111849Z
+DTSTAMP:20261219T104711Z
 UID:33aee13693c3@event-collector
 DESCRIPTION:https://domicil-dortmund.de/index.php/programm-details/aka-str
  ing-trio.html
@@ -241,7 +231,7 @@ BEGIN:VEVENT
 SUMMARY:25 Jahre Firestarter - die Party
 DTSTART:20270123T200000Z
 DTEND:20270123T220000Z
-DTSTAMP:20261218T111849Z
+DTSTAMP:20261219T104711Z
 UID:d35a12439047@event-collector
 DESCRIPTION:https://domicil-dortmund.de/index.php/programm-details/vermiet
  ung-party-chris-firestarter-ab-21-h.html
@@ -254,7 +244,7 @@ SUMMARY:Jorge Rossy Vibes Quartet feat. Milena Casado\, Robert Landfermann
  \, Cornelia Nilsson
 DTSTART:20270128T190000Z
 DTEND:20270128T210000Z
-DTSTAMP:20261218T111849Z
+DTSTAMP:20261219T104711Z
 UID:e2a0b9c8bbe9@event-collector
 DESCRIPTION:https://domicil-dortmund.de/index.php/programm-details/jorge-r
  ossy-quartet-feat-jorge-rossy-milena-casado-robert-landfermann-cornelia-ni
@@ -268,7 +258,7 @@ BEGIN:VEVENT
 SUMMARY:Bunt oder Blau präsentiert: Schlakks
 DTSTART:20270129T190000Z
 DTEND:20270129T210000Z
-DTSTAMP:20261218T111849Z
+DTSTAMP:20261219T104711Z
 UID:07e65f5c0c32@event-collector
 DESCRIPTION:https://domicil-dortmund.de/index.php/programm-details/schlakk
  s.html
@@ -279,7 +269,7 @@ BEGIN:VEVENT
 SUMMARY:Lions "Club Club" feat. DJ SOUL2BEAT
 DTSTART:20270204T180000Z
 DTEND:20270204T200000Z
-DTSTAMP:20261218T111849Z
+DTSTAMP:20261219T104711Z
 UID:a7d661a8c263@event-collector
 DESCRIPTION:https://domicil-dortmund.de/index.php/programm-details/lions-c
  lub-club-feat-dj-soul2beat.html
@@ -291,7 +281,7 @@ BEGIN:VEVENT
 SUMMARY:Tamara Lukasheva: Rilke vertont.Solo
 DTSTART:20270205T190000Z
 DTEND:20270205T210000Z
-DTSTAMP:20261218T111849Z
+DTSTAMP:20261219T104711Z
 UID:5f9805fbcf95@event-collector
 DESCRIPTION:https://domicil-dortmund.de/index.php/programm-details/tamara-
  lukashenka-rilke.html
@@ -304,7 +294,7 @@ SUMMARY:Wortklub: Creative Couples mit Marcus Lobbes und Pia Maria Mackert
   / Musik: Ersatz
 DTSTART:20270211T190000Z
 DTEND:20270211T210000Z
-DTSTAMP:20261218T111849Z
+DTSTAMP:20261219T104711Z
 UID:0c9f12513905@event-collector
 DESCRIPTION:https://domicil-dortmund.de/index.php/programm-details/wortklu
  b-creative-couples-mit-markus-lobbes-u-a.html
@@ -316,7 +306,7 @@ BEGIN:VEVENT
 SUMMARY:Knobil
 DTSTART:20270212T190000Z
 DTEND:20270212T210000Z
-DTSTAMP:20261218T111849Z
+DTSTAMP:20261219T104711Z
 UID:4ab46e1d6d41@event-collector
 DESCRIPTION:https://domicil-dortmund.de/index.php/programm-details/knobil.
  html
@@ -327,7 +317,7 @@ BEGIN:VEVENT
 SUMMARY:7. domicil Förderpreis Jazz
 DTSTART:20270213T180000Z
 DTEND:20270213T200000Z
-DTSTAMP:20261218T111849Z
+DTSTAMP:20261219T104711Z
 UID:3d765d1b5231@event-collector
 DESCRIPTION:https://domicil-dortmund.de/index.php/programm-details/f%C3%B6
  rderpreis-jazz-domicil.html
@@ -339,7 +329,7 @@ BEGIN:VEVENT
 SUMMARY:SOUNDZZ Familienkonzert
 DTSTART:20270214T150000Z
 DTEND:20270214T170000Z
-DTSTAMP:20261218T111849Z
+DTSTAMP:20261219T104711Z
 UID:283489a1d0fa@event-collector
 DESCRIPTION:https://domicil-dortmund.de/index.php/programm-details/soundzz
  -familienkonzert-12741.html
@@ -351,7 +341,7 @@ BEGIN:VEVENT
 SUMMARY:Das Dortmunder Rudelsingen
 DTSTART:20270216T183000Z
 DTEND:20270216T203000Z
-DTSTAMP:20261218T111849Z
+DTSTAMP:20261219T104711Z
 UID:fa02a7c9d68d@event-collector
 DESCRIPTION:https://domicil-dortmund.de/index.php/programm-details/das-dor
  tmunder-rudelsingen-12457.html
@@ -363,7 +353,7 @@ BEGIN:VEVENT
 SUMMARY:Eivind Aarset 4tet "Strange Hands"
 DTSTART:20270217T190000Z
 DTEND:20270217T210000Z
-DTSTAMP:20261218T111849Z
+DTSTAMP:20261219T104711Z
 UID:9e56da880ecd@event-collector
 DESCRIPTION:https://domicil-dortmund.de/index.php/programm-details/eivind-
  aarset-12432.html
@@ -375,7 +365,7 @@ BEGIN:VEVENT
 SUMMARY:The Dorf
 DTSTART:20270218T190000Z
 DTEND:20270218T210000Z
-DTSTAMP:20261218T111849Z
+DTSTAMP:20261219T104711Z
 UID:683f3254c4d5@event-collector
 DESCRIPTION:https://domicil-dortmund.de/index.php/programm-details/the-dor
  f-12382.html
@@ -387,7 +377,7 @@ BEGIN:VEVENT
 SUMMARY:Nathan & Noah East
 DTSTART:20270220T190000Z
 DTEND:20270220T210000Z
-DTSTAMP:20261218T111849Z
+DTSTAMP:20261219T104711Z
 UID:02bb3236718a@event-collector
 DESCRIPTION:https://domicil-dortmund.de/index.php/programm-details/nathan-
  noah-east.html
@@ -400,7 +390,7 @@ SUMMARY:Wortklub: Güner Balci & Jacques Tilly - Schweigen ist keine Optio
  n
 DTSTART:20270223T183000Z
 DTEND:20270223T203000Z
-DTSTAMP:20261218T111849Z
+DTSTAMP:20261219T104711Z
 UID:db92d523b27b@event-collector
 DESCRIPTION:https://domicil-dortmund.de/index.php/programm-details/ersatzt
  emrin-f%C3%BCr-wortklub-17-11-26.html
@@ -412,7 +402,7 @@ BEGIN:VEVENT
 SUMMARY:Bunt oder Blau präsentiert: Nubiyan Twist
 DTSTART:20270225T190000Z
 DTEND:20270225T210000Z
-DTSTAMP:20261218T111849Z
+DTSTAMP:20261219T104711Z
 UID:ea0ac255ade5@event-collector
 DESCRIPTION:https://domicil-dortmund.de/index.php/programm-details/nubiyan
  -twist-12345.html
@@ -424,7 +414,7 @@ BEGIN:VEVENT
 SUMMARY:Girls In Airports
 DTSTART:20270304T190000Z
 DTEND:20270304T210000Z
-DTSTAMP:20261218T111849Z
+DTSTAMP:20261219T104711Z
 UID:75ca0e76528f@event-collector
 DESCRIPTION:https://domicil-dortmund.de/index.php/programm-details/opt2-gi
  rls-in-airports.html
@@ -436,7 +426,7 @@ BEGIN:VEVENT
 SUMMARY:Herbelicious präsentiert: Alfa Mist
 DTSTART:20270305T190000Z
 DTEND:20270305T210000Z
-DTSTAMP:20261218T111849Z
+DTSTAMP:20261219T104711Z
 UID:c1fefb4764d8@event-collector
 DESCRIPTION:https://domicil-dortmund.de/index.php/programm-details/alfa-mi
  st.html
@@ -447,7 +437,7 @@ BEGIN:VEVENT
 SUMMARY:Paul Wallfisch & Dana Schechter
 DTSTART:20270312T190000Z
 DTEND:20270312T210000Z
-DTSTAMP:20261218T111849Z
+DTSTAMP:20261219T104711Z
 UID:01adee834c47@event-collector
 DESCRIPTION:https://domicil-dortmund.de/index.php/programm-details/neuer-t
  ermin-paul-wallfisch-dana-schechter-12653.html
@@ -459,7 +449,7 @@ BEGIN:VEVENT
 SUMMARY:[entfällt?] Gregory Hutchinson - Kind of Now
 DTSTART:20270313T190000Z
 DTEND:20270313T210000Z
-DTSTAMP:20261218T111849Z
+DTSTAMP:20261219T104711Z
 UID:076546c7fdbc@event-collector
 DESCRIPTION:Konzert\nhttps://domicil-dortmund.de/index.php/programm-detail
  s/gregory-hutchinson-kind-of-now.html
@@ -471,7 +461,7 @@ BEGIN:VEVENT
 SUMMARY:SOUNDZZ Familienkonzert
 DTSTART:20270314T150000Z
 DTEND:20270314T170000Z
-DTSTAMP:20261218T111849Z
+DTSTAMP:20261219T104711Z
 UID:0b34ad4835ef@event-collector
 DESCRIPTION:https://domicil-dortmund.de/index.php/programm-details/soundzz
  -familienkonzert-12742.html
@@ -483,7 +473,7 @@ BEGIN:VEVENT
 SUMMARY:Joanna Duda Trio
 DTSTART:20270319T190000Z
 DTEND:20270319T210000Z
-DTSTAMP:20261218T111849Z
+DTSTAMP:20261219T104711Z
 UID:eb6aaafbe436@event-collector
 DESCRIPTION:https://domicil-dortmund.de/index.php/programm-details/melissa
  -aldana.html
@@ -495,7 +485,7 @@ BEGIN:VEVENT
 SUMMARY:Theodor
 DTSTART:20270331T180000Z
 DTEND:20270331T200000Z
-DTSTAMP:20261218T111849Z
+DTSTAMP:20261219T104711Z
 UID:ff5498528af7@event-collector
 DESCRIPTION:https://domicil-dortmund.de/index.php/programm-details/theodor
  .html
@@ -506,7 +496,7 @@ BEGIN:VEVENT
 SUMMARY:Orchestre National De Jazz: With Carla
 DTSTART:20270401T180000Z
 DTEND:20270401T200000Z
-DTSTAMP:20261218T111849Z
+DTSTAMP:20261219T104711Z
 UID:973582352d11@event-collector
 DESCRIPTION:https://domicil-dortmund.de/index.php/programm-details/1-orche
  stre-national-de-jazz.html
@@ -518,7 +508,7 @@ BEGIN:VEVENT
 SUMMARY:Fortuna Ehrenfeld
 DTSTART:20270409T180000Z
 DTEND:20270409T200000Z
-DTSTAMP:20261218T111849Z
+DTSTAMP:20261219T104711Z
 UID:390bd5f5941e@event-collector
 DESCRIPTION:https://domicil-dortmund.de/index.php/programm-details/fortuna
  -ehrenfeld.html
@@ -530,7 +520,7 @@ BEGIN:VEVENT
 SUMMARY:SOUNDZZ Familienkonzert
 DTSTART:20270411T140000Z
 DTEND:20270411T160000Z
-DTSTAMP:20261218T111849Z
+DTSTAMP:20261219T104711Z
 UID:6cf5ae83b952@event-collector
 DESCRIPTION:https://domicil-dortmund.de/index.php/programm-details/soundzz
  -familienkonzert-12743.html
@@ -542,7 +532,7 @@ BEGIN:VEVENT
 SUMMARY:Akkordeonale - Das internationale Akkordeon Festival
 DTSTART:20270420T180000Z
 DTEND:20270420T200000Z
-DTSTAMP:20261218T111849Z
+DTSTAMP:20261219T104711Z
 UID:78da61a7ae02@event-collector
 DESCRIPTION:https://domicil-dortmund.de/index.php/programm-details/akkorde
  onale-12358.html
@@ -555,7 +545,7 @@ SUMMARY:Benefiz-Konzert des Zonta-Clubs Dortmund: Dr. Soul & Marilyn Boadu
   Band
 DTSTART:20270507T180000Z
 DTEND:20270507T200000Z
-DTSTAMP:20261218T111849Z
+DTSTAMP:20261219T104711Z
 UID:0fde6b6e5d40@event-collector
 DESCRIPTION:https://domicil-dortmund.de/index.php/programm-details/f%C3%BC
  r-dr-soul-zonta-verlegung.html
@@ -567,7 +557,7 @@ BEGIN:VEVENT
 SUMMARY:SOUNDZZ Familienkonzert
 DTSTART:20270509T140000Z
 DTEND:20270509T160000Z
-DTSTAMP:20261218T111849Z
+DTSTAMP:20261219T104711Z
 UID:3ce54df7e128@event-collector
 DESCRIPTION:https://domicil-dortmund.de/index.php/programm-details/soundzz
  -familienkonzert-12744.html
@@ -579,7 +569,7 @@ BEGIN:VEVENT
 SUMMARY:Monika Roscher Big Band
 DTSTART:20270522T180000Z
 DTEND:20270522T200000Z
-DTSTAMP:20261218T111849Z
+DTSTAMP:20261219T104711Z
 UID:55b33b6623f9@event-collector
 DESCRIPTION:https://domicil-dortmund.de/index.php/programm-details/monika-
  roscher-big-band-12426.html
@@ -591,7 +581,7 @@ BEGIN:VEVENT
 SUMMARY:Quadro Nuevo
 DTSTART:20270612T180000Z
 DTEND:20270612T200000Z
-DTSTAMP:20261218T111849Z
+DTSTAMP:20261219T104711Z
 UID:f30775275d1b@event-collector
 DESCRIPTION:https://domicil-dortmund.de/index.php/programm-details/quadro-
  nuevo-12196.html
@@ -603,7 +593,7 @@ BEGIN:VEVENT
 SUMMARY:SOUNDZZ Familienkonzert / Klangvokal präsentiert: Beat Kinetics
 DTSTART:20270613T180000Z
 DTEND:20270613T200000Z
-DTSTAMP:20261218T111849Z
+DTSTAMP:20261219T104711Z
 UID:dfdf49e5d7ae@event-collector
 DESCRIPTION:https://domicil-dortmund.de/index.php/programm-details/soundzz
  -klangvokal-12636.html
