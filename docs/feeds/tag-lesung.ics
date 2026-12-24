@@ -5,7 +5,7 @@ BEGIN:VEVENT
 SUMMARY:Leselounge im Kinocafé
 DTSTART:20261227T140000Z
 DTEND:20261227T160000Z
-DTSTAMP:20261223T121926Z
+DTSTAMP:20261224T122817Z
 UID:64b3251aa67d@event-collector
 DESCRIPTION:https://www.pelmke.de/veranstaltungen/leselounge-im-kinocafe-6
  /
@@ -16,7 +16,7 @@ BEGIN:VEVENT
 SUMMARY:DRECKSACK – musikalische Lesung mit Damian Copp & Sven Söhnchen
 DTSTART:20261228T183000Z
 DTEND:20261228T203000Z
-DTSTAMP:20261223T121926Z
+DTSTAMP:20261224T122817Z
 UID:0e2bddbb4786@event-collector
 DESCRIPTION:musikalische Lesung mit Damian Copp & Sven Söhnchen\nhttps://
  www.pelmke.de/veranstaltungen/drecksack-musikalische-lesung-mit-damian-cop
@@ -29,7 +29,7 @@ BEGIN:VEVENT
 SUMMARY:Poetry Slam – moderiert von Jan Schmidt
 DTSTART:20270115T190000Z
 DTEND:20270115T210000Z
-DTSTAMP:20261223T121926Z
+DTSTAMP:20261224T122817Z
 UID:ab5ff32b56bf@event-collector
 DESCRIPTION:https://www.pelmke.de/veranstaltungen/poetry-slam-moderiert-vo
  n-jan-schmidt-2/
@@ -42,7 +42,7 @@ SUMMARY:Ralf Stegner – „Gemeinsame Sicherheit heute“ (GEGEN DEN STRO
  M)
 DTSTART:20270120T180000Z
 DTEND:20270120T200000Z
-DTSTAMP:20261223T121926Z
+DTSTAMP:20261224T122817Z
 UID:2d8d0c8f1408@event-collector
 DESCRIPTION:GEGEN DEN STROM\nhttps://www.pelmke.de/veranstaltungen/ralf-st
  egner-gemeinsame-sicherheit-heute-gegen-den-strom/
@@ -54,7 +54,7 @@ BEGIN:VEVENT
 SUMMARY:Leselounge im Kinocafé
 DTSTART:20270131T140000Z
 DTEND:20270131T160000Z
-DTSTAMP:20261223T121926Z
+DTSTAMP:20261224T122817Z
 UID:3d6e88fcd7a4@event-collector
 DESCRIPTION:https://www.pelmke.de/veranstaltungen/leselounge-im-kinocafe-9
  /
@@ -66,7 +66,7 @@ SUMMARY:Wortklub: Creative Couples mit Marcus Lobbes und Pia Maria Mackert
   / Musik: Ersatz
 DTSTART:20270211T190000Z
 DTEND:20270211T210000Z
-DTSTAMP:20261223T121926Z
+DTSTAMP:20261224T122817Z
 UID:0c9f12513905@event-collector
 DESCRIPTION:https://domicil-dortmund.de/index.php/programm-details/wortklu
  b-creative-couples-mit-markus-lobbes-u-a.html
@@ -79,7 +79,7 @@ SUMMARY:Wortklub: Güner Balci & Jacques Tilly - Schweigen ist keine Optio
  n
 DTSTART:20270223T183000Z
 DTEND:20270223T203000Z
-DTSTAMP:20261223T121926Z
+DTSTAMP:20261224T122817Z
 UID:db92d523b27b@event-collector
 DESCRIPTION:https://domicil-dortmund.de/index.php/programm-details/ersatzt
  emrin-f%C3%BCr-wortklub-17-11-26.html
@@ -91,7 +91,7 @@ BEGIN:VEVENT
 SUMMARY:TANKRED LERCH liest
 DTSTART:20270305T183000Z
 DTEND:20270305T203000Z
-DTSTAMP:20261223T121926Z
+DTSTAMP:20261224T122817Z
 UID:d55248ba030d@event-collector
 DESCRIPTION:https://theaterandervolme.de/event/tankred-lerch-liest/
 LOCATION:Theater an der Volme\, Hagen
@@ -101,7 +101,7 @@ BEGIN:VEVENT
 SUMMARY:Daniel Marwecki – „Würdevoller Abstieg“ (GEGEN DEN STROM)
 DTSTART:20270608T170000Z
 DTEND:20270608T190000Z
-DTSTAMP:20261223T121926Z
+DTSTAMP:20261224T122817Z
 UID:d13c5942f7c4@event-collector
 DESCRIPTION:GEGEN DEN STROM\nhttps://www.pelmke.de/veranstaltungen/daniel-
  marwecki-wuerdevoller-abstieg-gegen-den-strom/
@@ -113,7 +113,7 @@ BEGIN:VEVENT
 SUMMARY:Jan Philipp Zymny – „VILLAIN ERA“
 DTSTART:20270924T180000Z
 DTEND:20270924T200000Z
-DTSTAMP:20261223T121926Z
+DTSTAMP:20261224T122817Z
 UID:1b65c561d058@event-collector
 DESCRIPTION:https://www.pelmke.de/veranstaltungen/jan-philipp-zymny-villai
  n-era/
@@ -124,7 +124,7 @@ BEGIN:VEVENT
 SUMMARY:Jan Philipp Zymny – „VILLAIN ERA“
 DTSTART:20270925T180000Z
 DTEND:20270925T200000Z
-DTSTAMP:20261223T121926Z
+DTSTAMP:20261224T122817Z
 UID:83509c18a3c4@event-collector
 DESCRIPTION:https://www.pelmke.de/veranstaltungen/jan-philipp-zymny-villai
  n-era-2/
