@@ -5,7 +5,7 @@ BEGIN:VEVENT
 SUMMARY:Winter Rave
 DTSTART:20261225T220000Z
 DTEND:20261226T000000Z
-DTSTAMP:20261224T122817Z
+DTSTAMP:20261225T121337Z
 UID:9f2cdd5d0b62@event-collector
 DESCRIPTION:1. Weihnachtsfeiertag\nhttps://odonien.de/veranstaltungen/wint
  er-rave-weihnachten
@@ -16,7 +16,7 @@ BEGIN:VEVENT
 SUMMARY:EhrenKlub X-MAS #32
 DTSTART:20261226T220000Z
 DTEND:20261227T000000Z
-DTSTAMP:20261224T122817Z
+DTSTAMP:20261225T121337Z
 UID:acca70e34fac@event-collector
 DESCRIPTION:https://odonien.de/veranstaltungen/ehrenklub-32
 LOCATION:Odonien\, Köln
@@ -26,7 +26,7 @@ BEGIN:VEVENT
 SUMMARY:NYE · Odonien Records & klangheimlich
 DTSTART:20261231T220000Z
 DTEND:20270101T000000Z
-DTSTAMP:20261224T122817Z
+DTSTAMP:20261225T121337Z
 UID:18325519dd23@event-collector
 DESCRIPTION:Odonien Records & klangheimlich\nhttps://odonien.de/veranstalt
  ungen/silvester-odonien-records-klangheimlich
@@ -38,7 +38,7 @@ BEGIN:VEVENT
 SUMMARY:NYE - Afterhour
 DTSTART:20270101T070000Z
 DTEND:20270101T090000Z
-DTSTAMP:20261224T122817Z
+DTSTAMP:20261225T121337Z
 UID:62069020f927@event-collector
 DESCRIPTION:https://odonien.de/veranstaltungen/nye-afterhour-2027
 LOCATION:Odonien\, Köln
