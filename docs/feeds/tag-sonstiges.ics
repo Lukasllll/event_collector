@@ -5,7 +5,7 @@ BEGIN:VEVENT
 SUMMARY:F(L)OCHMARKT
 DTSTART:20270110T110000Z
 DTEND:20270110T130000Z
-DTSTAMP:20261225T121337Z
+DTSTAMP:20261226T114115Z
 UID:3d44dd904528@event-collector
 DESCRIPTION:Markt\nhttps://loch-wuppertal.de/programm/kalender/f-l-ochmark
  t-3214
@@ -16,7 +16,7 @@ BEGIN:VEVENT
 SUMMARY:Mit »Pelmke kulinarisch« um die Welt
 DTSTART:20270117T170000Z
 DTEND:20270117T190000Z
-DTSTAMP:20261225T121337Z
+DTSTAMP:20261226T114115Z
 UID:2f19eb849cab@event-collector
 DESCRIPTION:https://www.pelmke.de/veranstaltungen/mit-pelmke-kulinarisch-u
  m-die-welt-winterkueche/
@@ -28,7 +28,7 @@ BEGIN:VEVENT
 SUMMARY:Reset Pelmke
 DTSTART:20270119T183000Z
 DTEND:20270119T203000Z
-DTSTAMP:20261225T121337Z
+DTSTAMP:20261226T114115Z
 UID:d37cbd781d3a@event-collector
 DESCRIPTION:https://www.pelmke.de/veranstaltungen/reset-pelmke-23/
 LOCATION:Pelmke\, Hagen
@@ -38,7 +38,7 @@ BEGIN:VEVENT
 SUMMARY:SCHALL & LOCH Plattenbörse
 DTSTART:20270124T100000Z
 DTEND:20270124T120000Z
-DTSTAMP:20261225T121337Z
+DTSTAMP:20261226T114115Z
 UID:86d4c88ac243@event-collector
 DESCRIPTION:Talsounds. Markt\nhttps://loch-wuppertal.de/programm/kalender/
  schall-loch-plattenboerse-3224
@@ -50,7 +50,7 @@ BEGIN:VEVENT
 SUMMARY:Kleidertauschbörse
 DTSTART:20270130T180000Z
 DTEND:20270130T200000Z
-DTSTAMP:20261225T121337Z
+DTSTAMP:20261226T114115Z
 UID:fe428f5738da@event-collector
 DESCRIPTION:https://www.pelmke.de/veranstaltungen/kleidertauschboerse-4/
 LOCATION:Pelmke\, Hagen
@@ -60,7 +60,7 @@ BEGIN:VEVENT
 SUMMARY:Nightflow Markt – Nachttrödel
 DTSTART:20270306T170000Z
 DTEND:20270306T190000Z
-DTSTAMP:20261225T121337Z
+DTSTAMP:20261226T114115Z
 UID:f6269084ad8b@event-collector
 DESCRIPTION:https://www.pelmke.de/veranstaltungen/nightflow-markt-nachttro
  edel-5/

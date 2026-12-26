@@ -5,7 +5,7 @@ BEGIN:VEVENT
 SUMMARY:Das Beste kommt zum Schluss
 DTSTART:20261231T170000Z
 DTEND:20261231T190000Z
-DTSTAMP:20261225T121337Z
+DTSTAMP:20261226T114115Z
 UID:971434666363@event-collector
 DESCRIPTION:https://theaterandervolme.de/event/das-beste-kommt-zum-schluss
  /
@@ -16,7 +16,7 @@ BEGIN:VEVENT
 SUMMARY:Das Beste kommt zum Schluss
 DTSTART:20261231T200000Z
 DTEND:20261231T220000Z
-DTSTAMP:20261225T121337Z
+DTSTAMP:20261226T114115Z
 UID:7b9f10b712c0@event-collector
 DESCRIPTION:https://theaterandervolme.de/event/das-beste-kommt-zum-schluss
  -2/
@@ -27,7 +27,7 @@ BEGIN:VEVENT
 SUMMARY:Die Physiker – am 15.01.2027
 DTSTART:20270115T180000Z
 DTEND:20270115T200000Z
-DTSTAMP:20261225T121337Z
+DTSTAMP:20261226T114115Z
 UID:c6412bb52fc5@event-collector
 DESCRIPTION:DIE PHYSIKER – Friedrich Dürrenmatts zeitlos aktueller Klas
  siker Drei Physiker. [...]\nhttps://werkhof-kulturzentrum.de/event/die-phy
@@ -39,7 +39,7 @@ BEGIN:VEVENT
 SUMMARY:Der Mörder war es!
 DTSTART:20270115T183000Z
 DTEND:20270115T203000Z
-DTSTAMP:20261225T121337Z
+DTSTAMP:20261226T114115Z
 UID:7b856d941a90@event-collector
 DESCRIPTION:https://theaterandervolme.de/event/der-moerder-war-es-4-4-2/
 LOCATION:Theater an der Volme\, Hagen
@@ -49,7 +49,7 @@ BEGIN:VEVENT
 SUMMARY:Die Heinz-Erhardt-Schau
 DTSTART:20270117T170000Z
 DTEND:20270117T190000Z
-DTSTAMP:20261225T121337Z
+DTSTAMP:20261226T114115Z
 UID:97736d34b300@event-collector
 DESCRIPTION:https://theaterandervolme.de/event/die-heinz-erhardt-schau-10-
  4/
@@ -60,7 +60,7 @@ BEGIN:VEVENT
 SUMMARY:Die Physiker – am 17.01.2027
 DTSTART:20270117T180000Z
 DTEND:20270117T200000Z
-DTSTAMP:20261225T121337Z
+DTSTAMP:20261226T114115Z
 UID:534b475df5e7@event-collector
 DESCRIPTION:DIE PHYSIKER – Friedrich Dürrenmatts zeitlos aktueller Klas
  siker Drei Physiker. [...]\nhttps://werkhof-kulturzentrum.de/event/die-phy
@@ -72,7 +72,7 @@ BEGIN:VEVENT
 SUMMARY:Die Physiker – am 19.01.2027
 DTSTART:20270119T180000Z
 DTEND:20270119T200000Z
-DTSTAMP:20261225T121337Z
+DTSTAMP:20261226T114115Z
 UID:410a6da75a84@event-collector
 DESCRIPTION:DIE PHYSIKER – Friedrich Dürrenmatts zeitlos aktueller Klas
  siker Drei Physiker. [...]\nhttps://werkhof-kulturzentrum.de/event/die-phy
@@ -84,7 +84,7 @@ BEGIN:VEVENT
 SUMMARY:Pott Comedy
 DTSTART:20270120T183000Z
 DTEND:20270120T203000Z
-DTSTAMP:20261225T121337Z
+DTSTAMP:20261226T114115Z
 UID:943a00d022f3@event-collector
 DESCRIPTION:https://theaterandervolme.de/event/pott-comedy/
 LOCATION:Theater an der Volme\, Hagen
@@ -94,7 +94,7 @@ BEGIN:VEVENT
 SUMMARY:FROSTBEULEN & FAMILIENGLÜCK
 DTSTART:20270122T183000Z
 DTEND:20270122T203000Z
-DTSTAMP:20261225T121337Z
+DTSTAMP:20261226T114115Z
 UID:71405855fa07@event-collector
 DESCRIPTION:https://theaterandervolme.de/event/frostbeulen-familienglueck-
  3-3/
@@ -105,7 +105,7 @@ BEGIN:VEVENT
 SUMMARY:Lilith-Kollektiv: Irgendwas mit Liebe
 DTSTART:20270122T183000Z
 DTEND:20270122T203000Z
-DTSTAMP:20261225T121337Z
+DTSTAMP:20261226T114115Z
 UID:d431e86560d9@event-collector
 DESCRIPTION:https://www.pelmke.de/veranstaltungen/lilith-kollektiv-irgendw
  as-mit-liebe/
@@ -117,7 +117,7 @@ BEGIN:VEVENT
 SUMMARY:Ein Bett im Kornfeld
 DTSTART:20270129T183000Z
 DTEND:20270129T203000Z
-DTSTAMP:20261225T121337Z
+DTSTAMP:20261226T114115Z
 UID:b03e075f7810@event-collector
 DESCRIPTION:https://theaterandervolme.de/event/ein-bett-im-kornfeld-1/
 LOCATION:Theater an der Volme\, Hagen
@@ -127,7 +127,7 @@ BEGIN:VEVENT
 SUMMARY:Auf der Vespa nach Rimini
 DTSTART:20270131T170000Z
 DTEND:20270131T190000Z
-DTSTAMP:20261225T121337Z
+DTSTAMP:20261226T114115Z
 UID:db524eb169d4@event-collector
 DESCRIPTION:https://theaterandervolme.de/event/auf-der-vespa-nach-rimini-1
  4-4-3/
@@ -138,7 +138,7 @@ BEGIN:VEVENT
 SUMMARY:Sketch Comedy Club 2.0
 DTSTART:20270206T183000Z
 DTEND:20270206T203000Z
-DTSTAMP:20261225T121337Z
+DTSTAMP:20261226T114115Z
 UID:92e46ee49212@event-collector
 DESCRIPTION:https://theaterandervolme.de/event/sketch-comedy-club-2-0-2-2-
  2/
@@ -149,7 +149,7 @@ BEGIN:VEVENT
 SUMMARY:QUICHOTTE „Guter Dinge“
 DTSTART:20270206T190000Z
 DTEND:20270206T210000Z
-DTSTAMP:20261225T121337Z
+DTSTAMP:20261226T114115Z
 UID:438efb4dbac9@event-collector
 DESCRIPTION:Vorgezogen auf den 06.02.27\nhttps://www.pelmke.de/veranstaltu
  ngen/quichotte-guter-dinge/
@@ -160,7 +160,7 @@ BEGIN:VEVENT
 SUMMARY:FROSTBEULEN & FAMILIENGLÜCK
 DTSTART:20270212T183000Z
 DTEND:20270212T203000Z
-DTSTAMP:20261225T121337Z
+DTSTAMP:20261226T114115Z
 UID:ba08278d7aee@event-collector
 DESCRIPTION:https://theaterandervolme.de/event/frostbeulen-familienglueck-
  3-1/
@@ -171,7 +171,7 @@ BEGIN:VEVENT
 SUMMARY:Honig im Kopf
 DTSTART:20270213T183000Z
 DTEND:20270213T203000Z
-DTSTAMP:20261225T121337Z
+DTSTAMP:20261226T114115Z
 UID:006d3c2fca4f@event-collector
 DESCRIPTION:https://theaterandervolme.de/event/honig-im-kopf/
 LOCATION:Theater an der Volme\, Hagen
@@ -181,7 +181,7 @@ BEGIN:VEVENT
 SUMMARY:Irgendwas mit Liebe
 DTSTART:20270214T170000Z
 DTEND:20270214T190000Z
-DTSTAMP:20261225T121337Z
+DTSTAMP:20261226T114115Z
 UID:6d1ec8b432da@event-collector
 DESCRIPTION:https://theaterandervolme.de/event/irgendwas-mit-liebe/
 LOCATION:Theater an der Volme\, Hagen
@@ -191,7 +191,7 @@ BEGIN:VEVENT
 SUMMARY:Pott Comedy
 DTSTART:20270217T183000Z
 DTEND:20270217T203000Z
-DTSTAMP:20261225T121337Z
+DTSTAMP:20261226T114115Z
 UID:f1a2c2227a7e@event-collector
 DESCRIPTION:https://theaterandervolme.de/event/pott-comedy-2/
 LOCATION:Theater an der Volme\, Hagen
@@ -201,7 +201,7 @@ BEGIN:VEVENT
 SUMMARY:Achtsam morden!
 DTSTART:20270220T183000Z
 DTEND:20270220T203000Z
-DTSTAMP:20261225T121337Z
+DTSTAMP:20261226T114115Z
 UID:8eba9aca8585@event-collector
 DESCRIPTION:Premiere\nhttps://theaterandervolme.de/event/achtsam-morden/
 LOCATION:Theater an der Volme\, Hagen
@@ -211,7 +211,7 @@ BEGIN:VEVENT
 SUMMARY:Achtsam morden!
 DTSTART:20270221T183000Z
 DTEND:20270221T203000Z
-DTSTAMP:20261225T121337Z
+DTSTAMP:20261226T114115Z
 UID:7afce702c70a@event-collector
 DESCRIPTION:https://theaterandervolme.de/event/achtsam-morden-3/
 LOCATION:Theater an der Volme\, Hagen
@@ -221,7 +221,7 @@ BEGIN:VEVENT
 SUMMARY:Hagen Weltweit Show
 DTSTART:20270225T183000Z
 DTEND:20270225T203000Z
-DTSTAMP:20261225T121337Z
+DTSTAMP:20261226T114115Z
 UID:d614b6c80ec6@event-collector
 DESCRIPTION:Wenn das Kaff zum Kosmos wird.\nhttps://theaterandervolme.de/e
  vent/martin-quilitz-praesentiert-westfalen-weltweit-geschichten-ueber-west
@@ -234,7 +234,7 @@ BEGIN:VEVENT
 SUMMARY:Der Mörder war es!
 DTSTART:20270226T183000Z
 DTEND:20270226T203000Z
-DTSTAMP:20261225T121337Z
+DTSTAMP:20261226T114115Z
 UID:38a835d30a09@event-collector
 DESCRIPTION:https://theaterandervolme.de/event/der-moerder-war-es-4-4-3/
 LOCATION:Theater an der Volme\, Hagen
@@ -244,7 +244,7 @@ BEGIN:VEVENT
 SUMMARY:[entfällt?] QUICHOTTE „Guter Dinge“
 DTSTART:20270226T190000Z
 DTEND:20270226T210000Z
-DTSTAMP:20261225T121337Z
+DTSTAMP:20261226T114115Z
 UID:391b60045fed@event-collector
 DESCRIPTION:https://www.pelmke.de/veranstaltungen/quichotte-guter-dinge/
 LOCATION:Pelmke\, Hagen
@@ -254,7 +254,7 @@ BEGIN:VEVENT
 SUMMARY:Deutschland\, mon amour
 DTSTART:20270227T183000Z
 DTEND:20270227T203000Z
-DTSTAMP:20261225T121337Z
+DTSTAMP:20261226T114115Z
 UID:fc3298eb5782@event-collector
 DESCRIPTION:https://theaterandervolme.de/event/deutschland-mon-amour/
 LOCATION:Theater an der Volme\, Hagen
@@ -264,7 +264,7 @@ BEGIN:VEVENT
 SUMMARY:FROSTBEULEN & FAMILIENGLÜCK
 DTSTART:20270306T183000Z
 DTEND:20270306T203000Z
-DTSTAMP:20261225T121337Z
+DTSTAMP:20261226T114115Z
 UID:8c70b24b33a3@event-collector
 DESCRIPTION:https://theaterandervolme.de/event/frostbeulen-familienglueck-
  3-2/
@@ -275,7 +275,7 @@ BEGIN:VEVENT
 SUMMARY:Auf der Vespa nach Rimini
 DTSTART:20270307T170000Z
 DTEND:20270307T190000Z
-DTSTAMP:20261225T121337Z
+DTSTAMP:20261226T114115Z
 UID:59bb80d6f83a@event-collector
 DESCRIPTION:https://theaterandervolme.de/event/auf-der-vespa-nach-rimini-1
  4-4-1/
@@ -286,7 +286,7 @@ BEGIN:VEVENT
 SUMMARY:Ein Bett im Kornfeld
 DTSTART:20270312T183000Z
 DTEND:20270312T203000Z
-DTSTAMP:20261225T121337Z
+DTSTAMP:20261226T114115Z
 UID:200be40d9c66@event-collector
 DESCRIPTION:https://theaterandervolme.de/event/ein-bett-im-kornfeld-2/
 LOCATION:Theater an der Volme\, Hagen
@@ -296,7 +296,7 @@ BEGIN:VEVENT
 SUMMARY:Marx & Engels intim
 DTSTART:20270313T183000Z
 DTEND:20270313T203000Z
-DTSTAMP:20261225T121337Z
+DTSTAMP:20261226T114115Z
 UID:bf74bfb9e26e@event-collector
 DESCRIPTION:https://theaterandervolme.de/event/marx-engels-intim/
 LOCATION:Theater an der Volme\, Hagen
@@ -306,7 +306,7 @@ BEGIN:VEVENT
 SUMMARY:Achtsam morden!
 DTSTART:20270314T170000Z
 DTEND:20270314T190000Z
-DTSTAMP:20261225T121337Z
+DTSTAMP:20261226T114115Z
 UID:88fe00f6f91c@event-collector
 DESCRIPTION:https://theaterandervolme.de/event/achtsam-morden-1/
 LOCATION:Theater an der Volme\, Hagen
@@ -316,7 +316,7 @@ BEGIN:VEVENT
 SUMMARY:Pott Comedy
 DTSTART:20270317T183000Z
 DTEND:20270317T203000Z
-DTSTAMP:20261225T121337Z
+DTSTAMP:20261226T114115Z
 UID:b618e42bf6af@event-collector
 DESCRIPTION:https://theaterandervolme.de/event/pott-comedy-3/
 LOCATION:Theater an der Volme\, Hagen
@@ -326,7 +326,7 @@ BEGIN:VEVENT
 SUMMARY:Abdul Kader Chahin
 DTSTART:20270318T190000Z
 DTEND:20270318T210000Z
-DTSTAMP:20261225T121337Z
+DTSTAMP:20261226T114115Z
 UID:2a2831ae7f12@event-collector
 DESCRIPTION:Comedy\nhttps://loch-wuppertal.de/programm/kalender/abdul-kade
  r-chahin-2748
@@ -337,7 +337,7 @@ BEGIN:VEVENT
 SUMMARY:Der letzte der feurigen Liebhaber
 DTSTART:20270319T183000Z
 DTEND:20270319T203000Z
-DTSTAMP:20261225T121337Z
+DTSTAMP:20261226T114115Z
 UID:0240530bb77e@event-collector
 DESCRIPTION:Premiere\nhttps://theaterandervolme.de/event/der-letzte-der-fe
  urigen-liebhaber/
@@ -348,7 +348,7 @@ BEGIN:VEVENT
 SUMMARY:Der letzte der feurigen Liebhaber
 DTSTART:20270321T170000Z
 DTEND:20270321T190000Z
-DTSTAMP:20261225T121337Z
+DTSTAMP:20261226T114115Z
 UID:60a10a951892@event-collector
 DESCRIPTION:https://theaterandervolme.de/event/der-letzte-der-feurigen-lie
  bhaber-2/
@@ -360,7 +360,7 @@ BEGIN:VEVENT
 SUMMARY:Pott Comedy
 DTSTART:20270414T173000Z
 DTEND:20270414T193000Z
-DTSTAMP:20261225T121337Z
+DTSTAMP:20261226T114115Z
 UID:0db92e8f4bc7@event-collector
 DESCRIPTION:https://theaterandervolme.de/event/pott-comedy-4/
 LOCATION:Theater an der Volme\, Hagen
@@ -370,7 +370,7 @@ BEGIN:VEVENT
 SUMMARY:Der letzte der feurigen Liebhaber
 DTSTART:20270416T173000Z
 DTEND:20270416T193000Z
-DTSTAMP:20261225T121337Z
+DTSTAMP:20261226T114115Z
 UID:ce9eb4013161@event-collector
 DESCRIPTION:https://theaterandervolme.de/event/der-letzte-der-feurigen-lie
  bhaber-2-2/
@@ -382,7 +382,7 @@ BEGIN:VEVENT
 SUMMARY:Achtsam morden!
 DTSTART:20270417T173000Z
 DTEND:20270417T193000Z
-DTSTAMP:20261225T121337Z
+DTSTAMP:20261226T114115Z
 UID:cc824eecb924@event-collector
 DESCRIPTION:https://theaterandervolme.de/event/achtsam-morden-2/
 LOCATION:Theater an der Volme\, Hagen
@@ -392,7 +392,7 @@ BEGIN:VEVENT
 SUMMARY:Auf der Vespa nach Rimini
 DTSTART:20270418T160000Z
 DTEND:20270418T180000Z
-DTSTAMP:20261225T121337Z
+DTSTAMP:20261226T114115Z
 UID:bc66f77d0eaf@event-collector
 DESCRIPTION:https://theaterandervolme.de/event/auf-der-vespa-nach-rimini-1
  4-4-2/
@@ -403,7 +403,7 @@ BEGIN:VEVENT
 SUMMARY:Rebecca Pap
 DTSTART:20270418T180000Z
 DTEND:20270418T200000Z
-DTSTAMP:20261225T121337Z
+DTSTAMP:20261226T114115Z
 UID:78f519e4a7a8@event-collector
 DESCRIPTION:Comedy\nhttps://loch-wuppertal.de/programm/kalender/rebecca-pa
  p-3109
@@ -414,7 +414,7 @@ BEGIN:VEVENT
 SUMMARY:Er kam\, sah und sie siegte
 DTSTART:20270423T173000Z
 DTEND:20270423T193000Z
-DTSTAMP:20261225T121337Z
+DTSTAMP:20261226T114115Z
 UID:a082e94aa6ab@event-collector
 DESCRIPTION:https://theaterandervolme.de/event/er-kam-sah-und-sie-siegte-2
  -2-2/
@@ -425,7 +425,7 @@ BEGIN:VEVENT
 SUMMARY:Der Mörder war es!
 DTSTART:20270424T173000Z
 DTEND:20270424T193000Z
-DTSTAMP:20261225T121337Z
+DTSTAMP:20261226T114115Z
 UID:b1ed7f306a75@event-collector
 DESCRIPTION:https://theaterandervolme.de/event/der-moerder-war-es-4-4-1/
 LOCATION:Theater an der Volme\, Hagen
@@ -435,7 +435,7 @@ BEGIN:VEVENT
 SUMMARY:Achtsam morden!
 DTSTART:20270430T173000Z
 DTEND:20270430T193000Z
-DTSTAMP:20261225T121337Z
+DTSTAMP:20261226T114115Z
 UID:beecb9da7dbd@event-collector
 DESCRIPTION:https://theaterandervolme.de/event/achtsam-morden-2-2/
 LOCATION:Theater an der Volme\, Hagen
@@ -445,7 +445,7 @@ BEGIN:VEVENT
 SUMMARY:Jan Philipp Zymny – „VILLAIN ERA“
 DTSTART:20270924T180000Z
 DTEND:20270924T200000Z
-DTSTAMP:20261225T121337Z
+DTSTAMP:20261226T114115Z
 UID:1b65c561d058@event-collector
 DESCRIPTION:https://www.pelmke.de/veranstaltungen/jan-philipp-zymny-villai
  n-era/
@@ -456,7 +456,7 @@ BEGIN:VEVENT
 SUMMARY:Jan Philipp Zymny – „VILLAIN ERA“
 DTSTART:20270925T180000Z
 DTEND:20270925T200000Z
-DTSTAMP:20261225T121337Z
+DTSTAMP:20261226T114115Z
 UID:83509c18a3c4@event-collector
 DESCRIPTION:https://www.pelmke.de/veranstaltungen/jan-philipp-zymny-villai
  n-era-2/
