@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T15:15:39+01:00",
+ "generated": "2026-12-29T14:30:47+01:00",
  "tags": [
   "konzert",
   "jam-session",
@@ -78,47 +78,6 @@
   }
  ],
  "events": [
-  {
-   "id": "c44ac24df017",
-   "venue_id": "domicil",
-   "title": "Vinyl Shake: Jaques Bovy & Sugarfoot",
-   "date": "2026-12-14",
-   "time": "20:00",
-   "time_known": true,
-   "tags": [
-    "party"
-   ],
-   "genre": null,
-   "description": "DJ Lounge",
-   "url": "https://domicil-dortmund.de/programm-details/vinyl-shake-jaques-bovy-sugarfoot.html",
-   "location_override": null,
-   "recurring": false,
-   "classified": true,
-   "first_seen": "2026-12-09T19:57:38+01:00",
-   "last_seen": "2026-12-14T23:37:34+01:00",
-   "gone": false
-  },
-  {
-   "id": "9a8b22a13ca0",
-   "venue_id": "domicil",
-   "title": "Monday Night Session",
-   "date": "2026-12-14",
-   "time": "20:30",
-   "time_known": true,
-   "tags": [
-    "jam-session",
-    "konzert"
-   ],
-   "genre": "Jazz",
-   "description": "Session",
-   "url": "https://domicil-dortmund.de/programm-details/monday-night-session-12629.html",
-   "location_override": null,
-   "recurring": false,
-   "classified": true,
-   "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-14T23:37:34+01:00",
-   "gone": false
-  },
   {
    "id": "f4475d9d227f",
    "venue_id": "domicil",
@@ -930,7 +889,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T23:59:29+01:00",
-   "last_seen": "2026-12-28T15:15:39+01:00",
+   "last_seen": "2026-12-29T14:30:47+01:00",
    "gone": false
   },
   {
@@ -950,7 +909,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T00:25:38+01:00",
-   "last_seen": "2026-12-28T15:15:39+01:00",
+   "last_seen": "2026-12-29T14:30:47+01:00",
    "gone": false
   },
   {
@@ -1052,7 +1011,7 @@
    "recurring": true,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-28T15:15:39+01:00",
+   "last_seen": "2026-12-29T14:30:47+01:00",
    "gone": false
   },
   {
@@ -1133,7 +1092,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T02:01:43+01:00",
-   "last_seen": "2026-12-28T15:15:39+01:00",
+   "last_seen": "2026-12-29T14:30:47+01:00",
    "gone": false
   },
   {
@@ -1214,7 +1173,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T02:01:43+01:00",
-   "last_seen": "2026-12-28T15:15:39+01:00",
+   "last_seen": "2026-12-29T14:30:47+01:00",
    "gone": false
   },
   {
@@ -1357,7 +1316,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T02:01:43+01:00",
-   "last_seen": "2026-12-28T15:15:39+01:00",
+   "last_seen": "2026-12-29T14:30:47+01:00",
    "gone": false
   },
   {
@@ -1377,7 +1336,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-28T15:15:39+01:00",
+   "last_seen": "2026-12-29T14:30:47+01:00",
    "gone": false
   },
   {
@@ -1500,7 +1459,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-28T15:15:39+01:00",
+   "last_seen": "2026-12-29T14:30:47+01:00",
    "gone": false
   },
   {
@@ -1540,7 +1499,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T02:01:43+01:00",
-   "last_seen": "2026-12-28T15:15:39+01:00",
+   "last_seen": "2026-12-29T14:30:47+01:00",
    "gone": false
   },
   {
@@ -1560,7 +1519,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T02:01:43+01:00",
-   "last_seen": "2026-12-28T15:15:39+01:00",
+   "last_seen": "2026-12-29T14:30:47+01:00",
    "gone": false
   },
   {
@@ -1620,7 +1579,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-28T15:15:39+01:00",
+   "last_seen": "2026-12-29T14:30:47+01:00",
    "gone": false
   },
   {
@@ -1680,7 +1639,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-28T15:15:39+01:00",
+   "last_seen": "2026-12-29T14:30:47+01:00",
    "gone": false
   },
   {
@@ -1740,7 +1699,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T02:01:43+01:00",
-   "last_seen": "2026-12-28T15:15:39+01:00",
+   "last_seen": "2026-12-29T14:30:47+01:00",
    "gone": false
   },
   {
@@ -1947,7 +1906,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T02:01:43+01:00",
-   "last_seen": "2026-12-28T15:15:39+01:00",
+   "last_seen": "2026-12-29T14:30:47+01:00",
    "gone": false
   },
   {
@@ -1967,7 +1926,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-28T15:15:39+01:00",
+   "last_seen": "2026-12-29T14:30:47+01:00",
    "gone": false
   },
   {
@@ -2149,7 +2108,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T02:01:43+01:00",
-   "last_seen": "2026-12-28T15:15:39+01:00",
+   "last_seen": "2026-12-29T14:30:47+01:00",
    "gone": false
   },
   {
@@ -2210,7 +2169,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-28T15:15:39+01:00",
+   "last_seen": "2026-12-29T14:30:47+01:00",
    "gone": false
   },
   {
@@ -2272,7 +2231,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-28T15:15:39+01:00",
+   "last_seen": "2026-12-29T14:30:47+01:00",
    "gone": false
   },
   {
@@ -2292,7 +2251,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T02:01:43+01:00",
-   "last_seen": "2026-12-28T15:15:39+01:00",
+   "last_seen": "2026-12-29T14:30:47+01:00",
    "gone": false
   },
   {
@@ -2313,7 +2272,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-28T15:15:39+01:00",
+   "last_seen": "2026-12-29T14:30:47+01:00",
    "gone": false
   },
   {
@@ -2373,7 +2332,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-28T15:15:39+01:00",
+   "last_seen": "2026-12-29T14:30:47+01:00",
    "gone": false
   },
   {
@@ -2393,7 +2352,7 @@
    "recurring": true,
    "classified": true,
    "first_seen": "2026-11-19T01:03:32+01:00",
-   "last_seen": "2026-12-28T15:15:39+01:00",
+   "last_seen": "2026-12-29T14:30:47+01:00",
    "gone": false
   },
   {
@@ -2515,7 +2474,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-28T15:15:39+01:00",
+   "last_seen": "2026-12-29T14:30:47+01:00",
    "gone": false
   },
   {
@@ -2535,7 +2494,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T02:01:43+01:00",
-   "last_seen": "2026-12-28T15:15:39+01:00",
+   "last_seen": "2026-12-29T14:30:47+01:00",
    "gone": false
   },
   {
@@ -2595,7 +2554,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-28T15:15:39+01:00",
+   "last_seen": "2026-12-29T14:30:47+01:00",
    "gone": false
   },
   {
@@ -2615,7 +2574,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T02:01:43+01:00",
-   "last_seen": "2026-12-28T15:15:39+01:00",
+   "last_seen": "2026-12-29T14:30:47+01:00",
    "gone": false
   },
   {
@@ -2655,7 +2614,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-28T15:15:39+01:00",
+   "last_seen": "2026-12-29T14:30:47+01:00",
    "gone": false
   },
   {
@@ -2695,7 +2654,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-28T15:15:39+01:00",
+   "last_seen": "2026-12-29T14:30:47+01:00",
    "gone": false
   },
   {
@@ -2795,7 +2754,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-28T15:15:39+01:00",
+   "last_seen": "2026-12-29T14:30:47+01:00",
    "gone": false
   },
   {
@@ -2836,7 +2795,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-28T15:15:39+01:00",
+   "last_seen": "2026-12-29T14:30:47+01:00",
    "gone": false
   },
   {
@@ -2876,7 +2835,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-28T15:15:39+01:00",
+   "last_seen": "2026-12-29T14:30:47+01:00",
    "gone": false
   },
   {
@@ -2938,7 +2897,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-28T15:15:39+01:00",
+   "last_seen": "2026-12-29T14:30:47+01:00",
    "gone": false
   },
   {
@@ -2979,7 +2938,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-28T15:15:39+01:00",
+   "last_seen": "2026-12-29T14:30:47+01:00",
    "gone": false
   },
   {
@@ -3040,7 +2999,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-28T15:15:39+01:00",
+   "last_seen": "2026-12-29T14:30:47+01:00",
    "gone": false
   },
   {
@@ -3060,7 +3019,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T02:01:43+01:00",
-   "last_seen": "2026-12-28T15:15:39+01:00",
+   "last_seen": "2026-12-29T14:30:47+01:00",
    "gone": false
   },
   {
@@ -3120,7 +3079,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T02:01:43+01:00",
-   "last_seen": "2026-12-28T15:15:39+01:00",
+   "last_seen": "2026-12-29T14:30:47+01:00",
    "gone": false
   },
   {
@@ -3140,7 +3099,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-28T15:15:39+01:00",
+   "last_seen": "2026-12-29T14:30:47+01:00",
    "gone": false
   },
   {
@@ -3220,7 +3179,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-28T15:15:39+01:00",
+   "last_seen": "2026-12-29T14:30:47+01:00",
    "gone": false
   },
   {
@@ -3240,7 +3199,7 @@
    "recurring": true,
    "classified": true,
    "first_seen": "2026-12-06T15:25:12+01:00",
-   "last_seen": "2026-12-28T15:15:39+01:00",
+   "last_seen": "2026-12-29T14:30:47+01:00",
    "gone": false
   },
   {
@@ -3260,7 +3219,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-28T15:15:39+01:00",
+   "last_seen": "2026-12-29T14:30:47+01:00",
    "gone": false
   },
   {
@@ -3300,7 +3259,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-28T15:15:39+01:00",
+   "last_seen": "2026-12-29T14:30:47+01:00",
    "gone": false
   },
   {
@@ -3320,7 +3279,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T02:01:43+01:00",
-   "last_seen": "2026-12-28T15:15:39+01:00",
+   "last_seen": "2026-12-29T14:30:47+01:00",
    "gone": false
   },
   {
@@ -3360,7 +3319,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-28T15:15:39+01:00",
+   "last_seen": "2026-12-29T14:30:47+01:00",
    "gone": false
   },
   {
@@ -3380,7 +3339,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T02:01:43+01:00",
-   "last_seen": "2026-12-28T15:15:39+01:00",
+   "last_seen": "2026-12-29T14:30:47+01:00",
    "gone": false
   },
   {
@@ -3460,7 +3419,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-28T15:15:39+01:00",
+   "last_seen": "2026-12-29T14:30:47+01:00",
    "gone": false
   },
   {
@@ -3480,7 +3439,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T02:01:43+01:00",
-   "last_seen": "2026-12-28T15:15:39+01:00",
+   "last_seen": "2026-12-29T14:30:47+01:00",
    "gone": false
   },
   {
@@ -3500,7 +3459,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-28T15:15:39+01:00",
+   "last_seen": "2026-12-29T14:30:47+01:00",
    "gone": false
   },
   {
@@ -3541,7 +3500,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-28T15:15:39+01:00",
+   "last_seen": "2026-12-29T14:30:47+01:00",
    "gone": false
   },
   {
@@ -3582,7 +3541,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-28T15:15:39+01:00",
+   "last_seen": "2026-12-29T14:30:47+01:00",
    "gone": false
   },
   {
@@ -3602,7 +3561,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-28T15:15:39+01:00",
+   "last_seen": "2026-12-29T14:30:47+01:00",
    "gone": false
   },
   {
@@ -3642,7 +3601,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T02:01:43+01:00",
-   "last_seen": "2026-12-28T15:15:39+01:00",
+   "last_seen": "2026-12-29T14:30:47+01:00",
    "gone": false
   },
   {
@@ -3744,7 +3703,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T02:01:43+01:00",
-   "last_seen": "2026-12-28T15:15:39+01:00",
+   "last_seen": "2026-12-29T14:30:47+01:00",
    "gone": false
   },
   {
@@ -3764,7 +3723,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T02:01:43+01:00",
-   "last_seen": "2026-12-28T15:15:39+01:00",
+   "last_seen": "2026-12-29T14:30:47+01:00",
    "gone": false
   },
   {
@@ -3844,7 +3803,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-28T15:15:39+01:00",
+   "last_seen": "2026-12-29T14:30:47+01:00",
    "gone": false
   },
   {
@@ -3864,7 +3823,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-28T15:15:39+01:00",
+   "last_seen": "2026-12-29T14:30:47+01:00",
    "gone": false
   },
   {
@@ -3884,7 +3843,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T02:01:43+01:00",
-   "last_seen": "2026-12-28T15:15:39+01:00",
+   "last_seen": "2026-12-29T14:30:47+01:00",
    "gone": false
   },
   {
@@ -3904,7 +3863,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-28T15:15:39+01:00",
+   "last_seen": "2026-12-29T14:30:47+01:00",
    "gone": false
   },
   {
@@ -3944,7 +3903,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-28T15:15:39+01:00",
+   "last_seen": "2026-12-29T14:30:47+01:00",
    "gone": false
   },
   {
@@ -4047,7 +4006,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-28T15:15:39+01:00",
+   "last_seen": "2026-12-29T14:30:47+01:00",
    "gone": false
   },
   {
@@ -4067,7 +4026,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-28T15:15:39+01:00",
+   "last_seen": "2026-12-29T14:30:47+01:00",
    "gone": false
   },
   {
@@ -4087,7 +4046,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T02:01:43+01:00",
-   "last_seen": "2026-12-28T15:15:39+01:00",
+   "last_seen": "2026-12-29T14:30:47+01:00",
    "gone": false
   },
   {
@@ -4107,7 +4066,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-27T16:04:17+01:00",
-   "last_seen": "2026-12-28T15:15:39+01:00",
+   "last_seen": "2026-12-29T14:30:47+01:00",
    "gone": false
   },
   {
@@ -4127,7 +4086,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T02:01:43+01:00",
-   "last_seen": "2026-12-28T15:15:39+01:00",
+   "last_seen": "2026-12-29T14:30:47+01:00",
    "gone": false
   },
   {
@@ -4269,7 +4228,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T02:01:43+01:00",
-   "last_seen": "2026-12-28T15:15:39+01:00",
+   "last_seen": "2026-12-29T14:30:47+01:00",
    "gone": false
   },
   {
@@ -4392,7 +4351,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T02:01:43+01:00",
-   "last_seen": "2026-12-28T15:15:39+01:00",
+   "last_seen": "2026-12-29T14:30:47+01:00",
    "gone": false
   },
   {
@@ -4478,7 +4437,7 @@
    "recurring": false,
    "classified": true,
    "first_seen": "2026-11-19T02:01:43+01:00",
-   "last_seen": "2026-12-28T15:15:39+01:00",
+   "last_seen": "2026-12-29T14:30:47+01:00",
    "gone": false
   },
   {
