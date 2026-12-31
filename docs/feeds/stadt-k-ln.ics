@@ -5,7 +5,7 @@ BEGIN:VEVENT
 SUMMARY:NYE · Odonien Records & klangheimlich
 DTSTART:20261231T220000Z
 DTEND:20270101T000000Z
-DTSTAMP:20261230T125021Z
+DTSTAMP:20261231T130630Z
 UID:18325519dd23@event-collector
 DESCRIPTION:Odonien Records & klangheimlich\nhttps://odonien.de/veranstalt
  ungen/silvester-odonien-records-klangheimlich
@@ -17,7 +17,7 @@ BEGIN:VEVENT
 SUMMARY:NYE - Afterhour
 DTSTART:20270101T070000Z
 DTEND:20270101T090000Z
-DTSTAMP:20261230T125021Z
+DTSTAMP:20261231T130630Z
 UID:62069020f927@event-collector
 DESCRIPTION:https://odonien.de/veranstaltungen/nye-afterhour-2027
 LOCATION:Odonien\, Köln
