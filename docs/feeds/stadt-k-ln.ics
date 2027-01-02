@@ -1,14 +1,4 @@
 BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//event-collector//DE
-BEGIN:VEVENT
-SUMMARY:NYE - Afterhour
-DTSTART:20270101T070000Z
-DTEND:20270101T090000Z
-DTSTAMP:20270101T133956Z
-UID:62069020f927@event-collector
-DESCRIPTION:https://odonien.de/veranstaltungen/nye-afterhour-2027
-LOCATION:Odonien\, Köln
-URL:https://odonien.de/veranstaltungen/nye-afterhour-2027
-END:VEVENT
 END:VCALENDAR
